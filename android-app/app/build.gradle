@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.epidash.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.epidash.app'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+
+        def appUrl = System.getenv('EPIDASH_APP_URL') ?: 'http://192.168.1.5:8501'
+        buildConfigField 'String', 'APP_URL', '"' + appUrl.replace('"', '\\"') + '"'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}

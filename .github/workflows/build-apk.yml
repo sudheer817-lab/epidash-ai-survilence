@@ -1,0 +1,50 @@
+name: Build EPIDASH APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      app_url:
+        description: 'EPIDASH public or LAN URL'
+        required: true
+        default: 'http://192.168.1.5:8501'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Download Gradle
+        run: |
+          curl -fsSL https://services.gradle.org/distributions/gradle-8.7-bin.zip -o /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp
+
+      - name: Generate Gradle wrapper
+        working-directory: android-app
+        env:
+          EPIDASH_APP_URL: ${{ inputs.app_url }}
+        run: /tmp/gradle-8.7/bin/gradle wrapper --gradle-version 8.7
+
+      - name: Build debug APK
+        working-directory: android-app
+        env:
+          EPIDASH_APP_URL: ${{ inputs.app_url }}
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-v1
+          name: EPIDASH Android APK
+          files: android-app/app/build/outputs/apk/debug/app-debug.apk
+          fail_on_unmatched_files: true
