@@ -1,0 +1,3675 @@
+date,district,disease,cases,deaths
+2010-12-13,Ahmedabad,Acute Diarrhoeal Disease,240,0
+2011-02-07,Ahmedabad,Acute Diarrhoeal Disease,10,0
+2012-08-20,Ahmedabad,Acute Diarrhoeal Disease,136,0
+2012-10-01,Ahmedabad,Acute Diarrhoeal Disease,14,0
+2013-04-08,Ahmedabad,Acute Diarrhoeal Disease,67,0
+2013-07-15,Ahmedabad,Acute Diarrhoeal Disease,25,0
+2014-01-06,Ahmedabad,Acute Diarrhoeal Disease,33,0
+2014-07-07,Ahmedabad,Acute Diarrhoeal Disease,37,0
+2019-06-24,Ahmedabad,Acute Diarrhoeal Disease,34,0
+2022-02-14,Ahmedabad,Acute Diarrhoeal Disease,67,0
+2012-09-17,Amritsar,Acute Diarrhoeal Disease,20,0
+2013-07-29,Amritsar,Acute Diarrhoeal Disease,15,0
+2016-05-23,Amritsar,Acute Diarrhoeal Disease,43,0
+2010-04-12,Bengaluru,Acute Diarrhoeal Disease,79,1
+2010-10-11,Bengaluru,Acute Diarrhoeal Disease,16,0
+2011-06-13,Bengaluru,Acute Diarrhoeal Disease,52,0
+2012-05-14,Bengaluru,Acute Diarrhoeal Disease,14,0
+2013-05-20,Bengaluru,Acute Diarrhoeal Disease,25,0
+2013-07-15,Bengaluru,Acute Diarrhoeal Disease,56,0
+2013-12-23,Bengaluru,Acute Diarrhoeal Disease,64,0
+2015-10-05,Bengaluru,Acute Diarrhoeal Disease,30,0
+2016-03-07,Bengaluru,Acute Diarrhoeal Disease,4,1
+2018-05-21,Bengaluru,Acute Diarrhoeal Disease,54,0
+2021-10-18,Bengaluru,Acute Diarrhoeal Disease,171,0
+2010-07-26,Bhopal,Acute Diarrhoeal Disease,29,0
+2011-04-11,Bhopal,Acute Diarrhoeal Disease,25,2
+2012-10-22,Bhopal,Acute Diarrhoeal Disease,15,0
+2013-04-15,Bhopal,Acute Diarrhoeal Disease,24,0
+2013-07-08,Bhopal,Acute Diarrhoeal Disease,15,0
+2013-07-29,Bhopal,Acute Diarrhoeal Disease,70,1
+2013-09-02,Bhopal,Acute Diarrhoeal Disease,12,0
+2014-09-01,Bhopal,Acute Diarrhoeal Disease,72,0
+2015-04-13,Bhopal,Acute Diarrhoeal Disease,12,0
+2015-07-27,Bhopal,Acute Diarrhoeal Disease,14,0
+2016-07-18,Bhopal,Acute Diarrhoeal Disease,31,0
+2016-08-15,Bhopal,Acute Diarrhoeal Disease,17,0
+2022-06-06,Bhopal,Acute Diarrhoeal Disease,32,0
+2009-07-13,Bhubaneswar,Acute Diarrhoeal Disease,21,1
+2010-03-01,Bhubaneswar,Acute Diarrhoeal Disease,57,0
+2015-06-29,Bhubaneswar,Acute Diarrhoeal Disease,24,0
+2015-11-30,Bhubaneswar,Acute Diarrhoeal Disease,29,0
+2016-04-25,Bhubaneswar,Acute Diarrhoeal Disease,18,0
+2016-09-19,Bhubaneswar,Acute Diarrhoeal Disease,47,0
+2016-09-26,Bhubaneswar,Acute Diarrhoeal Disease,63,0
+2016-10-10,Bhubaneswar,Acute Diarrhoeal Disease,11,0
+2016-10-31,Bhubaneswar,Acute Diarrhoeal Disease,15,0
+2016-11-14,Bhubaneswar,Acute Diarrhoeal Disease,30,0
+2016-11-28,Bhubaneswar,Acute Diarrhoeal Disease,22,0
+2016-12-12,Bhubaneswar,Acute Diarrhoeal Disease,11,0
+2018-01-29,Bhubaneswar,Acute Diarrhoeal Disease,20,0
+2018-08-06,Bhubaneswar,Acute Diarrhoeal Disease,9,0
+2019-08-26,Bhubaneswar,Acute Diarrhoeal Disease,16,1
+2019-09-16,Bhubaneswar,Acute Diarrhoeal Disease,9,1
+2022-06-06,Bhubaneswar,Acute Diarrhoeal Disease,7,0
+2017-01-23,Chandigarh,Acute Diarrhoeal Disease,246,0
+2017-03-06,Chandigarh,Acute Diarrhoeal Disease,64,0
+2018-01-08,Chandigarh,Acute Diarrhoeal Disease,31,0
+2018-06-11,Chandigarh,Acute Diarrhoeal Disease,141,0
+2011-06-06,Coimbatore,Acute Diarrhoeal Disease,66,0
+2011-08-22,Coimbatore,Acute Diarrhoeal Disease,20,0
+2014-06-16,Coimbatore,Acute Diarrhoeal Disease,44,0
+2014-06-23,Coimbatore,Acute Diarrhoeal Disease,17,0
+2014-07-07,Coimbatore,Acute Diarrhoeal Disease,15,0
+2009-08-24,Dehradun,Acute Diarrhoeal Disease,143,0
+2013-04-15,Dehradun,Acute Diarrhoeal Disease,29,0
+2013-06-10,Dehradun,Acute Diarrhoeal Disease,15,0
+2013-07-01,Dehradun,Acute Diarrhoeal Disease,45,2
+2019-07-15,Dehradun,Acute Diarrhoeal Disease,29,0
+2021-09-06,Dehradun,Acute Diarrhoeal Disease,10,1
+2021-09-27,Dehradun,Acute Diarrhoeal Disease,25,0
+2013-06-17,Delhi,Acute Diarrhoeal Disease,190,2
+2014-09-15,Delhi,Acute Diarrhoeal Disease,21,0
+2015-01-19,Delhi,Acute Diarrhoeal Disease,17,0
+2015-07-27,Delhi,Acute Diarrhoeal Disease,21,0
+2016-01-04,Delhi,Acute Diarrhoeal Disease,13,0
+2016-03-21,Delhi,Acute Diarrhoeal Disease,47,0
+2016-10-17,Delhi,Acute Diarrhoeal Disease,25,0
+2011-06-27,Gaya,Acute Diarrhoeal Disease,20,0
+2011-07-18,Gaya,Acute Diarrhoeal Disease,42,0
+2011-07-25,Gaya,Acute Diarrhoeal Disease,12,0
+2011-08-08,Gaya,Acute Diarrhoeal Disease,17,0
+2011-08-15,Gaya,Acute Diarrhoeal Disease,52,0
+2012-06-18,Gaya,Acute Diarrhoeal Disease,54,0
+2012-07-09,Gaya,Acute Diarrhoeal Disease,25,0
+2012-07-16,Gaya,Acute Diarrhoeal Disease,25,0
+2012-07-30,Gaya,Acute Diarrhoeal Disease,31,3
+2012-08-13,Gaya,Acute Diarrhoeal Disease,62,2
+2013-04-15,Gaya,Acute Diarrhoeal Disease,24,0
+2013-06-03,Gaya,Acute Diarrhoeal Disease,72,1
+2014-06-02,Gaya,Acute Diarrhoeal Disease,90,1
+2016-04-25,Gaya,Acute Diarrhoeal Disease,88,0
+2010-04-26,Guntur,Acute Diarrhoeal Disease,45,0
+2018-01-29,Guntur,Acute Diarrhoeal Disease,7,2
+2018-02-26,Guntur,Acute Diarrhoeal Disease,168,0
+2018-03-05,Guntur,Acute Diarrhoeal Disease,1987,4
+2018-03-26,Guntur,Acute Diarrhoeal Disease,21,0
+2018-04-09,Guntur,Acute Diarrhoeal Disease,19,0
+2018-05-28,Guntur,Acute Diarrhoeal Disease,35,0
+2018-06-11,Guntur,Acute Diarrhoeal Disease,53,0
+2019-05-13,Guntur,Acute Diarrhoeal Disease,23,2
+2019-09-23,Guntur,Acute Diarrhoeal Disease,38,0
+2009-06-29,Guwahati,Acute Diarrhoeal Disease,5,1
+2009-10-12,Guwahati,Acute Diarrhoeal Disease,31,0
+2010-08-09,Guwahati,Acute Diarrhoeal Disease,70,0
+2010-09-20,Guwahati,Acute Diarrhoeal Disease,21,0
+2012-12-03,Guwahati,Acute Diarrhoeal Disease,27,0
+2014-06-02,Guwahati,Acute Diarrhoeal Disease,84,1
+2014-07-07,Guwahati,Acute Diarrhoeal Disease,208,2
+2014-12-15,Guwahati,Acute Diarrhoeal Disease,20,0
+2015-02-09,Guwahati,Acute Diarrhoeal Disease,13,0
+2015-11-30,Guwahati,Acute Diarrhoeal Disease,31,0
+2016-06-06,Guwahati,Acute Diarrhoeal Disease,13,0
+2016-08-29,Guwahati,Acute Diarrhoeal Disease,53,0
+2016-09-19,Guwahati,Acute Diarrhoeal Disease,22,0
+2017-08-21,Guwahati,Acute Diarrhoeal Disease,16,0
+2017-09-04,Guwahati,Acute Diarrhoeal Disease,25,0
+2017-10-09,Guwahati,Acute Diarrhoeal Disease,34,0
+2018-04-02,Guwahati,Acute Diarrhoeal Disease,41,0
+2018-04-30,Guwahati,Acute Diarrhoeal Disease,11,0
+2019-04-29,Guwahati,Acute Diarrhoeal Disease,13,0
+2019-12-30,Guwahati,Acute Diarrhoeal Disease,58,0
+2020-10-19,Guwahati,Acute Diarrhoeal Disease,21,0
+2010-05-03,Hyderabad,Acute Diarrhoeal Disease,242,0
+2011-03-28,Hyderabad,Acute Diarrhoeal Disease,168,0
+2013-07-29,Hyderabad,Acute Diarrhoeal Disease,147,1
+2013-09-09,Hyderabad,Acute Diarrhoeal Disease,80,0
+2015-06-29,Hyderabad,Acute Diarrhoeal Disease,55,0
+2016-07-04,Hyderabad,Acute Diarrhoeal Disease,100,0
+2018-10-22,Hyderabad,Acute Diarrhoeal Disease,27,0
+2022-04-04,Hyderabad,Acute Diarrhoeal Disease,95,0
+2009-08-03,Indore,Acute Diarrhoeal Disease,70,0
+2009-06-15,Jaipur,Acute Diarrhoeal Disease,152,0
+2009-07-20,Jaipur,Acute Diarrhoeal Disease,74,0
+2009-07-27,Jaipur,Acute Diarrhoeal Disease,15,1
+2010-06-21,Jaipur,Acute Diarrhoeal Disease,20,0
+2010-08-09,Jaipur,Acute Diarrhoeal Disease,190,0
+2012-04-02,Jaipur,Acute Diarrhoeal Disease,81,0
+2016-06-06,Jaipur,Acute Diarrhoeal Disease,16,0
+2019-01-28,Jaipur,Acute Diarrhoeal Disease,100,0
+2016-06-06,Jodhpur,Acute Diarrhoeal Disease,24,0
+2014-04-21,Kochi,Acute Diarrhoeal Disease,15,0
+2015-04-20,Kochi,Acute Diarrhoeal Disease,156,0
+2015-06-15,Kochi,Acute Diarrhoeal Disease,156,0
+2015-11-02,Kochi,Acute Diarrhoeal Disease,260,0
+2015-12-07,Kochi,Acute Diarrhoeal Disease,86,0
+2015-12-28,Kochi,Acute Diarrhoeal Disease,15,0
+2016-10-10,Kochi,Acute Diarrhoeal Disease,17,0
+2016-12-05,Kochi,Acute Diarrhoeal Disease,17,0
+2017-03-27,Kochi,Acute Diarrhoeal Disease,35,0
+2018-05-14,Kochi,Acute Diarrhoeal Disease,37,0
+2020-12-28,Kochi,Acute Diarrhoeal Disease,92,0
+2021-01-25,Kochi,Acute Diarrhoeal Disease,23,0
+2021-02-22,Kochi,Acute Diarrhoeal Disease,26,0
+2021-03-08,Kochi,Acute Diarrhoeal Disease,37,0
+2021-03-22,Kochi,Acute Diarrhoeal Disease,19,0
+2021-04-05,Kochi,Acute Diarrhoeal Disease,50,0
+2021-10-25,Kochi,Acute Diarrhoeal Disease,61,0
+2021-12-06,Kochi,Acute Diarrhoeal Disease,15,0
+2021-12-13,Kochi,Acute Diarrhoeal Disease,24,0
+2021-12-20,Kochi,Acute Diarrhoeal Disease,14,0
+2022-02-21,Kochi,Acute Diarrhoeal Disease,42,0
+2022-03-07,Kochi,Acute Diarrhoeal Disease,16,0
+2022-03-21,Kochi,Acute Diarrhoeal Disease,21,0
+2022-05-09,Kochi,Acute Diarrhoeal Disease,65,0
+2010-04-12,Kolkata,Acute Diarrhoeal Disease,121,0
+2010-06-28,Kolkata,Acute Diarrhoeal Disease,24,0
+2011-05-30,Kolkata,Acute Diarrhoeal Disease,327,3
+2011-09-19,Kolkata,Acute Diarrhoeal Disease,493,0
+2012-02-13,Kolkata,Acute Diarrhoeal Disease,76,0
+2013-07-08,Kolkata,Acute Diarrhoeal Disease,32,3
+2014-09-22,Kolkata,Acute Diarrhoeal Disease,17,0
+2016-04-25,Kolkata,Acute Diarrhoeal Disease,35,0
+2018-03-12,Kolkata,Acute Diarrhoeal Disease,6,0
+2021-04-05,Kolkata,Acute Diarrhoeal Disease,31,0
+2021-09-06,Kolkata,Acute Diarrhoeal Disease,42,0
+2010-02-08,Kozhikode,Acute Diarrhoeal Disease,13,0
+2012-02-13,Kozhikode,Acute Diarrhoeal Disease,17,0
+2022-05-02,Kozhikode,Acute Diarrhoeal Disease,100,0
+2022-05-23,Kozhikode,Acute Diarrhoeal Disease,42,0
+2009-10-19,Lucknow,Acute Diarrhoeal Disease,47,0
+2010-04-19,Lucknow,Acute Diarrhoeal Disease,43,1
+2012-07-09,Lucknow,Acute Diarrhoeal Disease,26,1
+2012-07-16,Lucknow,Acute Diarrhoeal Disease,30,2
+2012-07-23,Lucknow,Acute Diarrhoeal Disease,20,0
+2012-08-06,Lucknow,Acute Diarrhoeal Disease,29,0
+2013-04-08,Lucknow,Acute Diarrhoeal Disease,12,0
+2014-03-31,Lucknow,Acute Diarrhoeal Disease,11,0
+2014-12-22,Lucknow,Acute Diarrhoeal Disease,17,0
+2015-07-06,Lucknow,Acute Diarrhoeal Disease,17,0
+2015-08-31,Lucknow,Acute Diarrhoeal Disease,12,0
+2015-09-14,Lucknow,Acute Diarrhoeal Disease,19,0
+2015-09-28,Lucknow,Acute Diarrhoeal Disease,10,0
+2016-06-20,Lucknow,Acute Diarrhoeal Disease,10,0
+2021-08-16,Lucknow,Acute Diarrhoeal Disease,73,0
+2021-10-11,Lucknow,Acute Diarrhoeal Disease,12,0
+2021-10-25,Lucknow,Acute Diarrhoeal Disease,20,0
+2009-07-27,Ludhiana,Acute Diarrhoeal Disease,50,1
+2010-01-04,Ludhiana,Acute Diarrhoeal Disease,104,0
+2010-08-23,Ludhiana,Acute Diarrhoeal Disease,94,6
+2012-09-03,Ludhiana,Acute Diarrhoeal Disease,23,0
+2014-05-12,Ludhiana,Acute Diarrhoeal Disease,11,1
+2018-06-18,Ludhiana,Acute Diarrhoeal Disease,154,3
+2011-01-24,Madurai,Acute Diarrhoeal Disease,10,0
+2011-02-07,Madurai,Acute Diarrhoeal Disease,15,1
+2011-05-23,Madurai,Acute Diarrhoeal Disease,9,0
+2012-07-16,Madurai,Acute Diarrhoeal Disease,61,0
+2014-01-20,Madurai,Acute Diarrhoeal Disease,45,0
+2014-07-28,Madurai,Acute Diarrhoeal Disease,20,0
+2015-08-10,Madurai,Acute Diarrhoeal Disease,11,0
+2015-08-24,Madurai,Acute Diarrhoeal Disease,46,0
+2016-10-17,Madurai,Acute Diarrhoeal Disease,35,0
+2017-07-03,Madurai,Acute Diarrhoeal Disease,33,0
+2019-02-11,Madurai,Acute Diarrhoeal Disease,41,0
+2021-10-18,Madurai,Acute Diarrhoeal Disease,21,0
+2009-09-28,Mumbai,Acute Diarrhoeal Disease,13,0
+2010-06-28,Mumbai,Acute Diarrhoeal Disease,25,0
+2010-09-06,Mumbai,Acute Diarrhoeal Disease,41,1
+2010-10-18,Mumbai,Acute Diarrhoeal Disease,38,0
+2010-10-25,Mumbai,Acute Diarrhoeal Disease,42,0
+2010-12-27,Mumbai,Acute Diarrhoeal Disease,17,0
+2011-06-13,Mumbai,Acute Diarrhoeal Disease,37,0
+2011-07-11,Mumbai,Acute Diarrhoeal Disease,45,0
+2011-09-26,Mumbai,Acute Diarrhoeal Disease,11,0
+2012-07-02,Mumbai,Acute Diarrhoeal Disease,26,0
+2012-07-30,Mumbai,Acute Diarrhoeal Disease,20,0
+2012-10-29,Mumbai,Acute Diarrhoeal Disease,18,0
+2013-07-29,Mumbai,Acute Diarrhoeal Disease,20,0
+2013-10-07,Mumbai,Acute Diarrhoeal Disease,18,0
+2013-10-14,Mumbai,Acute Diarrhoeal Disease,24,0
+2013-11-11,Mumbai,Acute Diarrhoeal Disease,14,0
+2014-10-27,Mumbai,Acute Diarrhoeal Disease,388,0
+2015-02-16,Mumbai,Acute Diarrhoeal Disease,45,0
+2015-06-29,Mumbai,Acute Diarrhoeal Disease,38,0
+2015-09-21,Mumbai,Acute Diarrhoeal Disease,27,0
+2015-12-07,Mumbai,Acute Diarrhoeal Disease,14,0
+2016-06-06,Mumbai,Acute Diarrhoeal Disease,389,0
+2016-06-27,Mumbai,Acute Diarrhoeal Disease,25,0
+2016-07-18,Mumbai,Acute Diarrhoeal Disease,36,0
+2018-10-22,Mumbai,Acute Diarrhoeal Disease,30,0
+2011-04-11,Mysuru,Acute Diarrhoeal Disease,28,0
+2011-04-18,Mysuru,Acute Diarrhoeal Disease,26,0
+2014-04-07,Mysuru,Acute Diarrhoeal Disease,33,0
+2015-11-23,Mysuru,Acute Diarrhoeal Disease,65,0
+2016-01-04,Mysuru,Acute Diarrhoeal Disease,40,0
+2017-04-24,Mysuru,Acute Diarrhoeal Disease,40,0
+2019-03-25,Mysuru,Acute Diarrhoeal Disease,61,0
+2019-11-04,Mysuru,Acute Diarrhoeal Disease,68,0
+2020-01-13,Mysuru,Acute Diarrhoeal Disease,37,0
+2022-05-30,Mysuru,Acute Diarrhoeal Disease,41,0
+2010-02-22,Nagpur,Acute Diarrhoeal Disease,81,0
+2010-03-08,Nagpur,Acute Diarrhoeal Disease,115,0
+2012-08-27,Nagpur,Acute Diarrhoeal Disease,40,0
+2014-01-20,Nagpur,Acute Diarrhoeal Disease,71,0
+2014-05-26,Nagpur,Acute Diarrhoeal Disease,14,0
+2015-05-04,Nagpur,Acute Diarrhoeal Disease,45,0
+2015-05-25,Nagpur,Acute Diarrhoeal Disease,64,0
+2015-06-01,Nagpur,Acute Diarrhoeal Disease,67,0
+2015-06-15,Nagpur,Acute Diarrhoeal Disease,16,0
+2015-08-17,Nagpur,Acute Diarrhoeal Disease,31,0
+2016-03-14,Nagpur,Acute Diarrhoeal Disease,15,0
+2016-05-09,Nagpur,Acute Diarrhoeal Disease,55,0
+2016-05-23,Nagpur,Acute Diarrhoeal Disease,194,0
+2016-05-30,Nagpur,Acute Diarrhoeal Disease,224,0
+2017-06-19,Nagpur,Acute Diarrhoeal Disease,100,0
+2017-10-30,Nagpur,Acute Diarrhoeal Disease,27,0
+2018-07-09,Nagpur,Acute Diarrhoeal Disease,65,0
+2018-08-13,Nagpur,Acute Diarrhoeal Disease,24,0
+2018-11-26,Nagpur,Acute Diarrhoeal Disease,91,0
+2019-08-05,Nagpur,Acute Diarrhoeal Disease,27,0
+2022-05-30,Nagpur,Acute Diarrhoeal Disease,41,0
+2022-06-13,Nagpur,Acute Diarrhoeal Disease,47,0
+2013-05-13,Panaji,Acute Diarrhoeal Disease,74,0
+2018-02-05,Panaji,Acute Diarrhoeal Disease,46,0
+2018-09-03,Panaji,Acute Diarrhoeal Disease,35,0
+2019-02-04,Panaji,Acute Diarrhoeal Disease,19,0
+2010-08-23,Patna,Acute Diarrhoeal Disease,15,1
+2011-07-25,Patna,Acute Diarrhoeal Disease,7,2
+2011-08-29,Patna,Acute Diarrhoeal Disease,16,0
+2012-07-23,Patna,Acute Diarrhoeal Disease,14,1
+2015-07-27,Patna,Acute Diarrhoeal Disease,28,0
+2016-04-11,Patna,Acute Diarrhoeal Disease,38,0
+2016-09-26,Patna,Acute Diarrhoeal Disease,5,1
+2017-08-14,Patna,Acute Diarrhoeal Disease,20,0
+2010-03-01,Pune,Acute Diarrhoeal Disease,131,0
+2011-05-23,Pune,Acute Diarrhoeal Disease,141,0
+2011-06-20,Pune,Acute Diarrhoeal Disease,311,0
+2013-03-11,Pune,Acute Diarrhoeal Disease,75,0
+2013-10-14,Pune,Acute Diarrhoeal Disease,50,0
+2014-08-25,Pune,Acute Diarrhoeal Disease,36,0
+2015-02-09,Pune,Acute Diarrhoeal Disease,55,0
+2015-03-30,Pune,Acute Diarrhoeal Disease,7,0
+2015-05-11,Pune,Acute Diarrhoeal Disease,10,0
+2015-06-22,Pune,Acute Diarrhoeal Disease,154,0
+2015-07-20,Pune,Acute Diarrhoeal Disease,36,0
+2015-09-21,Pune,Acute Diarrhoeal Disease,35,0
+2015-10-26,Pune,Acute Diarrhoeal Disease,65,0
+2016-05-30,Pune,Acute Diarrhoeal Disease,32,0
+2019-09-23,Pune,Acute Diarrhoeal Disease,45,0
+2022-05-16,Pune,Acute Diarrhoeal Disease,97,0
+2009-08-03,Raipur,Acute Diarrhoeal Disease,11,0
+2011-07-18,Raipur,Acute Diarrhoeal Disease,38,0
+2011-08-08,Raipur,Acute Diarrhoeal Disease,67,0
+2011-08-29,Raipur,Acute Diarrhoeal Disease,103,0
+2011-09-19,Raipur,Acute Diarrhoeal Disease,114,0
+2012-07-09,Raipur,Acute Diarrhoeal Disease,168,0
+2012-08-13,Raipur,Acute Diarrhoeal Disease,54,0
+2013-04-22,Raipur,Acute Diarrhoeal Disease,26,0
+2014-09-15,Raipur,Acute Diarrhoeal Disease,81,0
+2014-09-29,Raipur,Acute Diarrhoeal Disease,41,0
+2015-06-29,Raipur,Acute Diarrhoeal Disease,17,0
+2015-07-06,Raipur,Acute Diarrhoeal Disease,208,0
+2015-07-27,Raipur,Acute Diarrhoeal Disease,117,0
+2015-10-12,Raipur,Acute Diarrhoeal Disease,31,0
+2016-07-11,Raipur,Acute Diarrhoeal Disease,26,0
+2016-08-15,Raipur,Acute Diarrhoeal Disease,31,2
+2019-06-17,Raipur,Acute Diarrhoeal Disease,39,0
+2012-07-09,Ranchi,Acute Diarrhoeal Disease,18,1
+2013-08-19,Ranchi,Acute Diarrhoeal Disease,15,0
+2013-09-16,Ranchi,Acute Diarrhoeal Disease,35,0
+2013-10-07,Ranchi,Acute Diarrhoeal Disease,20,0
+2014-08-11,Ranchi,Acute Diarrhoeal Disease,24,0
+2016-07-18,Ranchi,Acute Diarrhoeal Disease,13,0
+2019-08-19,Ranchi,Acute Diarrhoeal Disease,13,0
+2021-06-28,Ranchi,Acute Diarrhoeal Disease,8,0
+2022-05-16,Ranchi,Acute Diarrhoeal Disease,21,0
+2011-07-25,Srinagar,Acute Diarrhoeal Disease,27,0
+2020-10-26,Srinagar,Acute Diarrhoeal Disease,35,0
+2010-05-31,Surat,Acute Diarrhoeal Disease,15,0
+2010-08-09,Surat,Acute Diarrhoeal Disease,24,0
+2010-09-06,Surat,Acute Diarrhoeal Disease,20,0
+2011-01-03,Surat,Acute Diarrhoeal Disease,12,0
+2011-01-31,Surat,Acute Diarrhoeal Disease,17,0
+2011-02-28,Surat,Acute Diarrhoeal Disease,34,0
+2011-03-07,Surat,Acute Diarrhoeal Disease,32,0
+2011-05-30,Surat,Acute Diarrhoeal Disease,15,0
+2011-12-05,Surat,Acute Diarrhoeal Disease,40,0
+2012-03-26,Surat,Acute Diarrhoeal Disease,34,0
+2012-12-10,Surat,Acute Diarrhoeal Disease,26,0
+2013-03-04,Surat,Acute Diarrhoeal Disease,32,0
+2013-08-26,Surat,Acute Diarrhoeal Disease,32,0
+2014-04-07,Surat,Acute Diarrhoeal Disease,38,0
+2014-07-28,Surat,Acute Diarrhoeal Disease,26,0
+2014-11-03,Surat,Acute Diarrhoeal Disease,37,0
+2015-06-08,Surat,Acute Diarrhoeal Disease,77,0
+2015-07-13,Surat,Acute Diarrhoeal Disease,15,0
+2015-08-03,Surat,Acute Diarrhoeal Disease,61,0
+2016-03-28,Surat,Acute Diarrhoeal Disease,16,0
+2016-05-16,Surat,Acute Diarrhoeal Disease,204,0
+2016-07-04,Surat,Acute Diarrhoeal Disease,11,0
+2016-07-18,Surat,Acute Diarrhoeal Disease,31,0
+2017-09-11,Surat,Acute Diarrhoeal Disease,18,0
+2018-02-26,Surat,Acute Diarrhoeal Disease,77,0
+2018-06-18,Surat,Acute Diarrhoeal Disease,12,0
+2018-08-27,Surat,Acute Diarrhoeal Disease,54,0
+2019-08-19,Surat,Acute Diarrhoeal Disease,43,0
+2019-10-14,Surat,Acute Diarrhoeal Disease,88,0
+2021-05-24,Surat,Acute Diarrhoeal Disease,108,6
+2021-12-06,Surat,Acute Diarrhoeal Disease,22,0
+2021-12-13,Surat,Acute Diarrhoeal Disease,10,0
+2017-10-02,Thiruvananthapuram,Acute Diarrhoeal Disease,86,0
+2018-01-01,Thiruvananthapuram,Acute Diarrhoeal Disease,21,0
+2018-01-15,Thiruvananthapuram,Acute Diarrhoeal Disease,112,0
+2022-02-14,Thiruvananthapuram,Acute Diarrhoeal Disease,5,0
+2022-04-18,Thiruvananthapuram,Acute Diarrhoeal Disease,6,0
+2022-05-02,Thiruvananthapuram,Acute Diarrhoeal Disease,10,0
+2022-05-23,Thiruvananthapuram,Acute Diarrhoeal Disease,11,0
+2022-06-06,Thiruvananthapuram,Acute Diarrhoeal Disease,9,0
+2010-03-29,Tirupati,Acute Diarrhoeal Disease,14,0
+2010-04-26,Tirupati,Acute Diarrhoeal Disease,30,0
+2010-05-17,Tirupati,Acute Diarrhoeal Disease,81,0
+2010-06-14,Tirupati,Acute Diarrhoeal Disease,25,3
+2010-07-26,Tirupati,Acute Diarrhoeal Disease,9,0
+2010-11-08,Tirupati,Acute Diarrhoeal Disease,12,0
+2010-11-15,Tirupati,Acute Diarrhoeal Disease,12,0
+2011-06-20,Tirupati,Acute Diarrhoeal Disease,51,0
+2011-10-31,Tirupati,Acute Diarrhoeal Disease,45,0
+2011-11-21,Tirupati,Acute Diarrhoeal Disease,43,0
+2012-06-04,Tirupati,Acute Diarrhoeal Disease,21,1
+2012-06-25,Tirupati,Acute Diarrhoeal Disease,24,0
+2012-09-10,Tirupati,Acute Diarrhoeal Disease,70,1
+2013-01-28,Tirupati,Acute Diarrhoeal Disease,29,0
+2013-02-11,Tirupati,Acute Diarrhoeal Disease,82,0
+2013-03-18,Tirupati,Acute Diarrhoeal Disease,21,0
+2013-04-15,Tirupati,Acute Diarrhoeal Disease,16,0
+2013-04-29,Tirupati,Acute Diarrhoeal Disease,44,0
+2013-11-18,Tirupati,Acute Diarrhoeal Disease,15,0
+2014-06-16,Tirupati,Acute Diarrhoeal Disease,19,0
+2014-07-21,Tirupati,Acute Diarrhoeal Disease,14,0
+2014-11-24,Tirupati,Acute Diarrhoeal Disease,22,2
+2015-03-23,Tirupati,Acute Diarrhoeal Disease,82,0
+2015-03-30,Tirupati,Acute Diarrhoeal Disease,18,0
+2015-05-04,Tirupati,Acute Diarrhoeal Disease,23,0
+2015-05-25,Tirupati,Acute Diarrhoeal Disease,32,0
+2015-06-08,Tirupati,Acute Diarrhoeal Disease,55,1
+2016-01-25,Tirupati,Acute Diarrhoeal Disease,52,0
+2016-06-20,Tirupati,Acute Diarrhoeal Disease,75,1
+2016-07-25,Tirupati,Acute Diarrhoeal Disease,11,0
+2016-08-01,Tirupati,Acute Diarrhoeal Disease,32,0
+2016-09-26,Tirupati,Acute Diarrhoeal Disease,12,0
+2018-02-05,Tirupati,Acute Diarrhoeal Disease,42,0
+2019-06-17,Tirupati,Acute Diarrhoeal Disease,35,0
+2010-07-26,Varanasi,Acute Diarrhoeal Disease,34,0
+2016-08-15,Varanasi,Acute Diarrhoeal Disease,2,1
+2017-06-19,Varanasi,Acute Diarrhoeal Disease,16,2
+2010-03-29,Vijayawada,Acute Diarrhoeal Disease,19,0
+2011-02-21,Vijayawada,Acute Diarrhoeal Disease,132,0
+2011-04-25,Vijayawada,Acute Diarrhoeal Disease,106,3
+2011-12-12,Vijayawada,Acute Diarrhoeal Disease,48,0
+2013-04-15,Vijayawada,Acute Diarrhoeal Disease,102,0
+2014-03-24,Vijayawada,Acute Diarrhoeal Disease,31,0
+2014-12-08,Vijayawada,Acute Diarrhoeal Disease,25,0
+2015-11-09,Vijayawada,Acute Diarrhoeal Disease,25,0
+2018-04-02,Vijayawada,Acute Diarrhoeal Disease,28,0
+2022-04-25,Vijayawada,Acute Diarrhoeal Disease,30,0
+2009-08-17,Visakhapatnam,Acute Diarrhoeal Disease,26,0
+2010-03-15,Visakhapatnam,Acute Diarrhoeal Disease,36,0
+2010-10-04,Visakhapatnam,Acute Diarrhoeal Disease,27,0
+2010-10-18,Visakhapatnam,Acute Diarrhoeal Disease,56,0
+2010-11-01,Visakhapatnam,Acute Diarrhoeal Disease,20,0
+2011-09-05,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2012-06-04,Visakhapatnam,Acute Diarrhoeal Disease,55,1
+2012-09-10,Visakhapatnam,Acute Diarrhoeal Disease,11,0
+2012-11-05,Visakhapatnam,Acute Diarrhoeal Disease,55,0
+2012-11-12,Visakhapatnam,Acute Diarrhoeal Disease,54,0
+2012-11-26,Visakhapatnam,Acute Diarrhoeal Disease,24,0
+2012-12-03,Visakhapatnam,Acute Diarrhoeal Disease,36,0
+2013-06-03,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2013-10-21,Visakhapatnam,Acute Diarrhoeal Disease,11,0
+2013-11-11,Visakhapatnam,Acute Diarrhoeal Disease,30,0
+2014-04-07,Visakhapatnam,Acute Diarrhoeal Disease,14,2
+2015-06-08,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2015-09-14,Visakhapatnam,Acute Diarrhoeal Disease,52,0
+2015-10-19,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2016-01-04,Visakhapatnam,Acute Diarrhoeal Disease,20,0
+2016-05-23,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2016-06-20,Visakhapatnam,Acute Diarrhoeal Disease,41,0
+2019-01-28,Visakhapatnam,Acute Diarrhoeal Disease,23,0
+2019-02-25,Visakhapatnam,Acute Diarrhoeal Disease,133,0
+2019-05-13,Visakhapatnam,Acute Diarrhoeal Disease,16,0
+2020-01-27,Visakhapatnam,Acute Diarrhoeal Disease,13,0
+2010-04-19,Warangal,Acute Diarrhoeal Disease,30,0
+2010-05-31,Warangal,Acute Diarrhoeal Disease,50,0
+2010-06-28,Warangal,Acute Diarrhoeal Disease,20,0
+2010-07-26,Warangal,Acute Diarrhoeal Disease,30,2
+2010-08-09,Warangal,Acute Diarrhoeal Disease,50,0
+2010-08-16,Warangal,Acute Diarrhoeal Disease,25,0
+2010-09-06,Warangal,Acute Diarrhoeal Disease,51,0
+2010-10-25,Warangal,Acute Diarrhoeal Disease,13,0
+2011-08-01,Warangal,Acute Diarrhoeal Disease,20,0
+2011-08-08,Warangal,Acute Diarrhoeal Disease,54,0
+2011-09-05,Warangal,Acute Diarrhoeal Disease,17,0
+2012-07-16,Warangal,Acute Diarrhoeal Disease,92,0
+2017-12-11,Warangal,Acute Diarrhoeal Disease,44,0
+2020-02-17,Warangal,Acute Diarrhoeal Disease,55,0
+2011-08-22,Gaya,Acute Encephalitis Syndrome,201,48
+2012-05-28,Gaya,Acute Encephalitis Syndrome,32,17
+2013-02-04,Guwahati,Acute Encephalitis Syndrome,57,7
+2011-08-08,Nagpur,Acute Encephalitis Syndrome,2,2
+2019-08-12,Nagpur,Acute Encephalitis Syndrome,1,1
+2017-10-02,Pune,Acute Encephalitis Syndrome,9,0
+2020-04-27,Ahmedabad,COVID-19,1636,104
+2020-05-04,Ahmedabad,COVID-19,2001,173
+2020-05-11,Ahmedabad,COVID-19,2602,143
+2020-05-18,Ahmedabad,COVID-19,1860,173
+2020-05-25,Ahmedabad,COVID-19,1900,145
+2020-06-01,Ahmedabad,COVID-19,2105,173
+2020-06-08,Ahmedabad,COVID-19,2355,172
+2020-06-15,Ahmedabad,COVID-19,2197,145
+2020-06-22,Ahmedabad,COVID-19,1643,91
+2020-06-29,Ahmedabad,COVID-19,1412,61
+2020-07-06,Ahmedabad,COVID-19,1203,35
+2020-07-13,Ahmedabad,COVID-19,1280,28
+2020-07-20,Ahmedabad,COVID-19,1317,28
+2020-07-27,Ahmedabad,COVID-19,1126,28
+2020-08-03,Ahmedabad,COVID-19,1080,30
+2020-08-10,Ahmedabad,COVID-19,1106,26
+2020-08-17,Ahmedabad,COVID-19,1193,26
+2020-08-24,Ahmedabad,COVID-19,1149,27
+2020-08-31,Ahmedabad,COVID-19,1178,22
+2020-09-07,Ahmedabad,COVID-19,1201,24
+2020-09-14,Ahmedabad,COVID-19,1217,24
+2020-09-21,Ahmedabad,COVID-19,1304,21
+2020-09-28,Ahmedabad,COVID-19,1378,22
+2020-10-05,Ahmedabad,COVID-19,1302,24
+2020-10-12,Ahmedabad,COVID-19,1284,24
+2020-10-19,Ahmedabad,COVID-19,1245,17
+2020-10-26,Ahmedabad,COVID-19,1236,14
+2020-11-02,Ahmedabad,COVID-19,1232,15
+2020-11-09,Ahmedabad,COVID-19,1420,18
+2020-11-16,Ahmedabad,COVID-19,1966,31
+2020-11-23,Ahmedabad,COVID-19,2456,79
+2020-11-30,Ahmedabad,COVID-19,2265,72
+2020-12-07,Ahmedabad,COVID-19,1931,54
+2020-12-14,Ahmedabad,COVID-19,1624,37
+2020-12-21,Ahmedabad,COVID-19,1381,27
+2020-12-28,Ahmedabad,COVID-19,1129,19
+2021-01-04,Ahmedabad,COVID-19,946,13
+2021-01-11,Ahmedabad,COVID-19,799,10
+2021-01-18,Ahmedabad,COVID-19,672,8
+2021-01-25,Ahmedabad,COVID-19,552,8
+2021-02-01,Ahmedabad,COVID-19,364,4
+2021-02-08,Ahmedabad,COVID-19,359,6
+2021-02-15,Ahmedabad,COVID-19,376,3
+2021-02-22,Ahmedabad,COVID-19,620,5
+2021-03-01,Ahmedabad,COVID-19,801,5
+2021-03-08,Ahmedabad,COVID-19,1052,5
+2021-03-15,Ahmedabad,COVID-19,2232,11
+2021-03-22,Ahmedabad,COVID-19,3907,11
+2021-03-29,Ahmedabad,COVID-19,4432,25
+2021-04-05,Ahmedabad,COVID-19,7692,76
+2021-04-12,Ahmedabad,COVID-19,19308,175
+2021-04-19,Ahmedabad,COVID-19,36098,170
+2021-04-26,Ahmedabad,COVID-19,37706,176
+2021-05-03,Ahmedabad,COVID-19,27864,141
+2021-05-10,Ahmedabad,COVID-19,19777,112
+2021-05-17,Ahmedabad,COVID-19,8813,68
+2021-05-24,Ahmedabad,COVID-19,2613,47
+2021-05-31,Ahmedabad,COVID-19,1427,29
+2021-06-07,Ahmedabad,COVID-19,612,17
+2021-06-14,Ahmedabad,COVID-19,312,12
+2021-06-21,Ahmedabad,COVID-19,193,7
+2021-06-28,Ahmedabad,COVID-19,133,8
+2021-07-05,Ahmedabad,COVID-19,84,2
+2021-07-12,Ahmedabad,COVID-19,48,1
+2021-07-19,Ahmedabad,COVID-19,43,0
+2021-07-26,Ahmedabad,COVID-19,42,0
+2021-08-02,Ahmedabad,COVID-19,32,0
+2021-08-09,Ahmedabad,COVID-19,44,0
+2021-08-16,Ahmedabad,COVID-19,28,0
+2021-08-23,Ahmedabad,COVID-19,23,0
+2021-08-30,Ahmedabad,COVID-19,21,0
+2021-09-06,Ahmedabad,COVID-19,32,0
+2021-09-13,Ahmedabad,COVID-19,22,0
+2021-09-20,Ahmedabad,COVID-19,23,0
+2021-09-27,Ahmedabad,COVID-19,34,0
+2021-10-04,Ahmedabad,COVID-19,31,0
+2021-10-11,Ahmedabad,COVID-19,29,0
+2021-10-18,Ahmedabad,COVID-19,21,0
+2021-10-25,Ahmedabad,COVID-19,22,0
+2020-04-27,Amritsar,COVID-19,204,0
+2020-05-04,Amritsar,COVID-19,78,1
+2020-05-11,Amritsar,COVID-19,9,1
+2020-05-18,Amritsar,COVID-19,14,2
+2020-05-25,Amritsar,COVID-19,58,1
+2020-06-01,Amritsar,COVID-19,92,1
+2020-06-08,Amritsar,COVID-19,144,9
+2020-06-15,Amritsar,COVID-19,145,14
+2020-06-22,Amritsar,COVID-19,125,8
+2020-06-29,Amritsar,COVID-19,74,9
+2020-07-06,Amritsar,COVID-19,105,5
+2020-07-13,Amritsar,COVID-19,191,11
+2020-07-20,Amritsar,COVID-19,286,4
+2020-07-27,Amritsar,COVID-19,417,15
+2020-08-03,Amritsar,COVID-19,407,13
+2020-08-10,Amritsar,COVID-19,411,14
+2020-08-17,Amritsar,COVID-19,505,14
+2020-08-24,Amritsar,COVID-19,640,30
+2020-08-31,Amritsar,COVID-19,854,42
+2020-09-07,Amritsar,COVID-19,1698,57
+2020-09-14,Amritsar,COVID-19,1699,44
+2020-09-21,Amritsar,COVID-19,1374,50
+2020-09-28,Amritsar,COVID-19,925,38
+2020-10-05,Amritsar,COVID-19,686,22
+2020-10-12,Amritsar,COVID-19,280,21
+2020-10-19,Amritsar,COVID-19,266,16
+2020-10-26,Amritsar,COVID-19,193,10
+2020-11-02,Amritsar,COVID-19,197,8
+2020-11-09,Amritsar,COVID-19,219,10
+2020-11-16,Amritsar,COVID-19,332,5
+2020-11-23,Amritsar,COVID-19,424,16
+2020-11-30,Amritsar,COVID-19,445,17
+2020-12-07,Amritsar,COVID-19,431,16
+2020-12-14,Amritsar,COVID-19,267,11
+2020-12-21,Amritsar,COVID-19,196,12
+2020-12-28,Amritsar,COVID-19,160,9
+2021-01-04,Amritsar,COVID-19,123,6
+2021-01-11,Amritsar,COVID-19,150,4
+2021-01-18,Amritsar,COVID-19,106,7
+2021-01-25,Amritsar,COVID-19,93,6
+2021-02-01,Amritsar,COVID-19,101,3
+2021-02-08,Amritsar,COVID-19,91,2
+2021-02-15,Amritsar,COVID-19,175,3
+2021-02-22,Amritsar,COVID-19,330,6
+2021-03-01,Amritsar,COVID-19,426,7
+2021-03-08,Amritsar,COVID-19,701,17
+2021-03-15,Amritsar,COVID-19,1233,21
+2021-03-22,Amritsar,COVID-19,1932,22
+2021-03-29,Amritsar,COVID-19,2187,48
+2021-04-05,Amritsar,COVID-19,2001,51
+2021-04-12,Amritsar,COVID-19,2809,58
+2021-04-19,Amritsar,COVID-19,3142,66
+2021-04-26,Amritsar,COVID-19,2916,100
+2021-05-03,Amritsar,COVID-19,4160,127
+2021-05-10,Amritsar,COVID-19,3236,116
+2021-05-17,Amritsar,COVID-19,2357,116
+2021-05-24,Amritsar,COVID-19,1704,106
+2021-05-31,Amritsar,COVID-19,898,40
+2021-06-07,Amritsar,COVID-19,721,49
+2021-06-14,Amritsar,COVID-19,319,15
+2021-06-21,Amritsar,COVID-19,199,6
+2021-06-28,Amritsar,COVID-19,145,10
+2021-07-05,Amritsar,COVID-19,121,7
+2021-07-12,Amritsar,COVID-19,55,3
+2021-07-19,Amritsar,COVID-19,43,4
+2021-07-26,Amritsar,COVID-19,29,1
+2021-08-02,Amritsar,COVID-19,29,2
+2021-08-09,Amritsar,COVID-19,55,2
+2021-08-16,Amritsar,COVID-19,45,0
+2021-08-23,Amritsar,COVID-19,30,0
+2021-08-30,Amritsar,COVID-19,23,0
+2021-09-06,Amritsar,COVID-19,12,1
+2021-09-13,Amritsar,COVID-19,24,0
+2021-09-20,Amritsar,COVID-19,13,1
+2021-09-27,Amritsar,COVID-19,23,0
+2021-10-04,Amritsar,COVID-19,8,4
+2021-10-11,Amritsar,COVID-19,8,0
+2021-10-18,Amritsar,COVID-19,18,1
+2021-10-25,Amritsar,COVID-19,23,2
+2020-04-27,Bengaluru,COVID-19,20,1
+2020-05-04,Bengaluru,COVID-19,28,1
+2020-05-11,Bengaluru,COVID-19,39,0
+2020-05-18,Bengaluru,COVID-19,52,3
+2020-05-25,Bengaluru,COVID-19,91,0
+2020-06-01,Bengaluru,COVID-19,116,5
+2020-06-08,Bengaluru,COVID-19,215,17
+2020-06-15,Bengaluru,COVID-19,582,32
+2020-06-22,Bengaluru,COVID-19,2042,24
+2020-06-29,Bengaluru,COVID-19,6266,57
+2020-07-06,Bengaluru,COVID-19,8807,129
+2020-07-13,Bengaluru,COVID-19,13388,393
+2020-07-20,Bengaluru,COVID-19,13678,224
+2020-07-27,Bengaluru,COVID-19,14048,186
+2020-08-03,Bengaluru,COVID-19,14684,163
+2020-08-10,Bengaluru,COVID-19,15626,204
+2020-08-17,Bengaluru,COVID-19,18064,224
+2020-08-24,Bengaluru,COVID-19,19388,270
+2020-08-31,Bengaluru,COVID-19,20318,225
+2020-09-07,Bengaluru,COVID-19,23081,273
+2020-09-14,Bengaluru,COVID-19,24098,221
+2020-09-21,Bengaluru,COVID-19,26087,179
+2020-09-28,Bengaluru,COVID-19,29193,231
+2020-10-05,Bengaluru,COVID-19,31517,277
+2020-10-12,Bengaluru,COVID-19,25983,181
+2020-10-19,Bengaluru,COVID-19,18233,209
+2020-10-26,Bengaluru,COVID-19,12863,140
+2020-11-02,Bengaluru,COVID-19,10691,82
+2020-11-09,Bengaluru,COVID-19,7953,47
+2020-11-16,Bengaluru,COVID-19,6385,65
+2020-11-23,Bengaluru,COVID-19,5625,63
+2020-11-30,Bengaluru,COVID-19,4734,52
+2020-12-07,Bengaluru,COVID-19,4505,50
+2020-12-14,Bengaluru,COVID-19,4339,35
+2020-12-21,Bengaluru,COVID-19,3731,31
+2020-12-28,Bengaluru,COVID-19,3058,27
+2021-01-04,Bengaluru,COVID-19,2924,20
+2021-01-11,Bengaluru,COVID-19,2378,14
+2021-01-18,Bengaluru,COVID-19,2174,18
+2021-01-25,Bengaluru,COVID-19,1753,13
+2021-02-01,Bengaluru,COVID-19,1679,13
+2021-02-08,Bengaluru,COVID-19,1451,24
+2021-02-15,Bengaluru,COVID-19,1746,23
+2021-02-22,Bengaluru,COVID-19,1875,28
+2021-03-01,Bengaluru,COVID-19,2388,20
+2021-03-08,Bengaluru,COVID-19,3414,20
+2021-03-15,Bengaluru,COVID-19,6233,30
+2021-03-22,Bengaluru,COVID-19,10501,32
+2021-03-29,Bengaluru,COVID-19,18858,68
+2021-04-05,Bengaluru,COVID-19,34951,166
+2021-04-12,Bengaluru,COVID-19,64653,308
+2021-04-19,Bengaluru,COVID-19,107021,677
+2021-04-26,Bengaluru,COVID-19,143636,801
+2021-05-03,Bengaluru,COVID-19,153601,1456
+2021-05-10,Bengaluru,COVID-19,100165,1426
+2021-05-17,Bengaluru,COVID-19,68494,1733
+2021-05-24,Bengaluru,COVID-19,39685,1888
+2021-05-31,Bengaluru,COVID-19,23889,1771
+2021-06-07,Bengaluru,COVID-19,13562,432
+2021-06-14,Bengaluru,COVID-19,8571,138
+2021-06-21,Bengaluru,COVID-19,6171,136
+2021-06-28,Bengaluru,COVID-19,4231,87
+2021-07-05,Bengaluru,COVID-19,3717,68
+2021-07-12,Bengaluru,COVID-19,2811,60
+2021-07-19,Bengaluru,COVID-19,2571,36
+2021-07-26,Bengaluru,COVID-19,2988,48
+2021-08-02,Bengaluru,COVID-19,2738,34
+2021-08-09,Bengaluru,COVID-19,2416,23
+2021-08-16,Bengaluru,COVID-19,2134,22
+2021-08-23,Bengaluru,COVID-19,2250,24
+2021-08-30,Bengaluru,COVID-19,2195,41
+2021-09-06,Bengaluru,COVID-19,1944,29
+2021-09-13,Bengaluru,COVID-19,2055,36
+2021-09-20,Bengaluru,COVID-19,2010,43
+2021-09-27,Bengaluru,COVID-19,1602,32
+2021-10-04,Bengaluru,COVID-19,1221,24
+2021-10-11,Bengaluru,COVID-19,1105,22
+2021-10-18,Bengaluru,COVID-19,1289,34
+2021-10-25,Bengaluru,COVID-19,1165,37
+2020-04-27,Bhopal,COVID-19,117,6
+2020-05-04,Bhopal,COVID-19,211,15
+2020-05-11,Bhopal,COVID-19,249,8
+2020-05-18,Bhopal,COVID-19,249,7
+2020-05-25,Bhopal,COVID-19,226,12
+2020-06-01,Bhopal,COVID-19,305,7
+2020-06-08,Bhopal,COVID-19,423,8
+2020-06-15,Bhopal,COVID-19,309,11
+2020-06-22,Bhopal,COVID-19,236,11
+2020-06-29,Bhopal,COVID-19,305,15
+2020-07-06,Bhopal,COVID-19,457,12
+2020-07-13,Bhopal,COVID-19,719,13
+2020-07-20,Bhopal,COVID-19,1093,24
+2020-07-27,Bhopal,COVID-19,1313,26
+2020-08-03,Bhopal,COVID-19,1054,30
+2020-08-10,Bhopal,COVID-19,689,25
+2020-08-17,Bhopal,COVID-19,914,23
+2020-08-24,Bhopal,COVID-19,1023,18
+2020-08-31,Bhopal,COVID-19,1327,26
+2020-09-07,Bhopal,COVID-19,1553,18
+2020-09-14,Bhopal,COVID-19,1687,34
+2020-09-21,Bhopal,COVID-19,1848,21
+2020-09-28,Bhopal,COVID-19,1643,23
+2020-10-05,Bhopal,COVID-19,1463,24
+2020-10-12,Bhopal,COVID-19,2542,22
+2020-10-19,Bhopal,COVID-19,1333,21
+2020-10-26,Bhopal,COVID-19,1143,12
+2020-11-02,Bhopal,COVID-19,1262,8
+2020-11-09,Bhopal,COVID-19,1435,9
+2020-11-16,Bhopal,COVID-19,1809,7
+2020-11-23,Bhopal,COVID-19,2320,12
+2020-11-30,Bhopal,COVID-19,2221,12
+2020-12-07,Bhopal,COVID-19,2014,12
+2020-12-14,Bhopal,COVID-19,1371,14
+2020-12-21,Bhopal,COVID-19,1351,14
+2020-12-28,Bhopal,COVID-19,1099,14
+2021-01-04,Bhopal,COVID-19,1156,7
+2021-01-11,Bhopal,COVID-19,679,7
+2021-01-18,Bhopal,COVID-19,541,7
+2021-01-25,Bhopal,COVID-19,431,7
+2021-02-01,Bhopal,COVID-19,405,3
+2021-02-08,Bhopal,COVID-19,316,3
+2021-02-15,Bhopal,COVID-19,361,1
+2021-02-22,Bhopal,COVID-19,465,0
+2021-03-01,Bhopal,COVID-19,573,1
+2021-03-08,Bhopal,COVID-19,681,2
+2021-03-15,Bhopal,COVID-19,1774,4
+2021-03-22,Bhopal,COVID-19,2877,4
+2021-03-29,Bhopal,COVID-19,3519,7
+2021-04-05,Bhopal,COVID-19,4621,10
+2021-04-12,Bhopal,COVID-19,10443,28
+2021-04-19,Bhopal,COVID-19,12166,38
+2021-04-26,Bhopal,COVID-19,12398,34
+2021-05-03,Bhopal,COVID-19,11198,49
+2021-05-10,Bhopal,COVID-19,8876,51
+2021-05-17,Bhopal,COVID-19,4499,63
+2021-05-24,Bhopal,COVID-19,2920,24
+2021-05-31,Bhopal,COVID-19,1324,19
+2021-06-07,Bhopal,COVID-19,744,14
+2021-06-14,Bhopal,COVID-19,318,6
+2021-06-21,Bhopal,COVID-19,92,0
+2021-06-28,Bhopal,COVID-19,64,0
+2021-07-05,Bhopal,COVID-19,56,0
+2021-07-12,Bhopal,COVID-19,34,0
+2021-07-19,Bhopal,COVID-19,29,0
+2021-07-26,Bhopal,COVID-19,15,0
+2021-08-02,Bhopal,COVID-19,14,0
+2021-08-09,Bhopal,COVID-19,20,0
+2021-08-16,Bhopal,COVID-19,15,0
+2021-08-23,Bhopal,COVID-19,11,0
+2021-08-30,Bhopal,COVID-19,22,0
+2021-09-06,Bhopal,COVID-19,12,0
+2021-09-13,Bhopal,COVID-19,7,0
+2021-09-20,Bhopal,COVID-19,17,0
+2021-09-27,Bhopal,COVID-19,14,0
+2021-10-04,Bhopal,COVID-19,35,0
+2021-10-11,Bhopal,COVID-19,27,0
+2021-10-18,Bhopal,COVID-19,17,0
+2021-10-25,Bhopal,COVID-19,38,0
+2020-04-27,Bhubaneswar,COVID-19,1,0
+2020-05-04,Bhubaneswar,COVID-19,3,1
+2020-05-11,Bhubaneswar,COVID-19,9,0
+2020-05-18,Bhubaneswar,COVID-19,18,1
+2020-05-25,Bhubaneswar,COVID-19,61,1
+2020-06-01,Bhubaneswar,COVID-19,106,1
+2020-06-08,Bhubaneswar,COVID-19,111,1
+2020-06-15,Bhubaneswar,COVID-19,89,0
+2020-06-22,Bhubaneswar,COVID-19,342,1
+2020-06-29,Bhubaneswar,COVID-19,185,2
+2020-07-06,Bhubaneswar,COVID-19,336,5
+2020-07-13,Bhubaneswar,COVID-19,665,6
+2020-07-20,Bhubaneswar,COVID-19,1065,5
+2020-07-27,Bhubaneswar,COVID-19,1666,11
+2020-08-03,Bhubaneswar,COVID-19,1742,8
+2020-08-10,Bhubaneswar,COVID-19,2205,10
+2020-08-17,Bhubaneswar,COVID-19,3244,10
+2020-08-24,Bhubaneswar,COVID-19,4252,8
+2020-08-31,Bhubaneswar,COVID-19,5269,13
+2020-09-07,Bhubaneswar,COVID-19,4581,17
+2020-09-14,Bhubaneswar,COVID-19,4793,12
+2020-09-21,Bhubaneswar,COVID-19,5109,22
+2020-09-28,Bhubaneswar,COVID-19,4298,23
+2020-10-05,Bhubaneswar,COVID-19,3369,24
+2020-10-12,Bhubaneswar,COVID-19,2379,22
+2020-10-19,Bhubaneswar,COVID-19,1597,17
+2020-10-26,Bhubaneswar,COVID-19,1296,18
+2020-11-02,Bhubaneswar,COVID-19,1050,18
+2020-11-09,Bhubaneswar,COVID-19,649,19
+2020-11-16,Bhubaneswar,COVID-19,590,9
+2020-11-23,Bhubaneswar,COVID-19,377,17
+2020-11-30,Bhubaneswar,COVID-19,314,10
+2020-12-07,Bhubaneswar,COVID-19,296,7
+2020-12-14,Bhubaneswar,COVID-19,278,3
+2020-12-21,Bhubaneswar,COVID-19,227,7
+2020-12-28,Bhubaneswar,COVID-19,134,6
+2021-01-04,Bhubaneswar,COVID-19,108,2
+2021-01-11,Bhubaneswar,COVID-19,80,6
+2021-01-18,Bhubaneswar,COVID-19,49,1
+2021-01-25,Bhubaneswar,COVID-19,48,0
+2021-02-01,Bhubaneswar,COVID-19,48,1
+2021-02-08,Bhubaneswar,COVID-19,45,0
+2021-02-15,Bhubaneswar,COVID-19,24,1
+2021-02-22,Bhubaneswar,COVID-19,53,0
+2021-03-01,Bhubaneswar,COVID-19,65,1
+2021-03-08,Bhubaneswar,COVID-19,49,1
+2021-03-15,Bhubaneswar,COVID-19,71,1
+2021-03-22,Bhubaneswar,COVID-19,259,0
+2021-03-29,Bhubaneswar,COVID-19,347,1
+2021-04-05,Bhubaneswar,COVID-19,1006,0
+2021-04-12,Bhubaneswar,COVID-19,2926,0
+2021-04-19,Bhubaneswar,COVID-19,6256,3
+2021-04-26,Bhubaneswar,COVID-19,9288,19
+2021-05-03,Bhubaneswar,COVID-19,10239,23
+2021-05-10,Bhubaneswar,COVID-19,11261,22
+2021-05-17,Bhubaneswar,COVID-19,10634,27
+2021-05-24,Bhubaneswar,COVID-19,8131,30
+2021-05-31,Bhubaneswar,COVID-19,7831,30
+2021-06-07,Bhubaneswar,COVID-19,5148,39
+2021-06-14,Bhubaneswar,COVID-19,3980,34
+2021-06-21,Bhubaneswar,COVID-19,3526,56
+2021-06-28,Bhubaneswar,COVID-19,3274,58
+2021-07-05,Bhubaneswar,COVID-19,3397,74
+2021-07-12,Bhubaneswar,COVID-19,3093,141
+2021-07-19,Bhubaneswar,COVID-19,3240,160
+2021-07-26,Bhubaneswar,COVID-19,3034,96
+2021-08-02,Bhubaneswar,COVID-19,2702,133
+2021-08-09,Bhubaneswar,COVID-19,2616,99
+2021-08-16,Bhubaneswar,COVID-19,2363,28
+2021-08-23,Bhubaneswar,COVID-19,2050,19
+2021-08-30,Bhubaneswar,COVID-19,1898,33
+2021-09-06,Bhubaneswar,COVID-19,1827,10
+2021-09-13,Bhubaneswar,COVID-19,1729,12
+2021-09-20,Bhubaneswar,COVID-19,1742,7
+2021-09-27,Bhubaneswar,COVID-19,1581,9
+2021-10-04,Bhubaneswar,COVID-19,1754,13
+2021-10-11,Bhubaneswar,COVID-19,1704,12
+2021-10-18,Bhubaneswar,COVID-19,1615,6
+2021-10-25,Bhubaneswar,COVID-19,1492,8
+2020-04-27,Chandigarh,COVID-19,61,1
+2020-05-04,Chandigarh,COVID-19,76,2
+2020-05-11,Chandigarh,COVID-19,18,0
+2020-05-18,Chandigarh,COVID-19,71,1
+2020-05-25,Chandigarh,COVID-19,31,0
+2020-06-01,Chandigarh,COVID-19,21,1
+2020-06-08,Chandigarh,COVID-19,38,0
+2020-06-15,Chandigarh,COVID-19,54,1
+2020-06-22,Chandigarh,COVID-19,25,0
+2020-06-29,Chandigarh,COVID-19,35,0
+2020-07-06,Chandigarh,COVID-19,93,2
+2020-07-13,Chandigarh,COVID-19,158,4
+2020-07-20,Chandigarh,COVID-19,170,1
+2020-07-27,Chandigarh,COVID-19,230,6
+2020-08-03,Chandigarh,COVID-19,398,6
+2020-08-10,Chandigarh,COVID-19,587,4
+2020-08-17,Chandigarh,COVID-19,816,8
+2020-08-24,Chandigarh,COVID-19,1237,15
+2020-08-31,Chandigarh,COVID-19,1608,19
+2020-09-07,Chandigarh,COVID-19,2228,19
+2020-09-14,Chandigarh,COVID-19,2091,30
+2020-09-21,Chandigarh,COVID-19,1471,27
+2020-09-28,Chandigarh,COVID-19,892,27
+2020-10-05,Chandigarh,COVID-19,721,17
+2020-10-12,Chandigarh,COVID-19,480,17
+2020-10-19,Chandigarh,COVID-19,392,10
+2020-10-26,Chandigarh,COVID-19,438,8
+2020-11-02,Chandigarh,COVID-19,658,8
+2020-11-09,Chandigarh,COVID-19,670,14
+2020-11-16,Chandigarh,COVID-19,867,12
+2020-11-23,Chandigarh,COVID-19,671,16
+2020-11-30,Chandigarh,COVID-19,685,15
+2020-12-07,Chandigarh,COVID-19,611,10
+2020-12-14,Chandigarh,COVID-19,435,7
+2020-12-21,Chandigarh,COVID-19,413,7
+2020-12-28,Chandigarh,COVID-19,395,5
+2021-01-04,Chandigarh,COVID-19,414,7
+2021-01-11,Chandigarh,COVID-19,242,3
+2021-01-18,Chandigarh,COVID-19,181,4
+2021-01-25,Chandigarh,COVID-19,207,0
+2021-02-01,Chandigarh,COVID-19,182,6
+2021-02-08,Chandigarh,COVID-19,131,6
+2021-02-15,Chandigarh,COVID-19,187,3
+2021-02-22,Chandigarh,COVID-19,345,3
+2021-03-01,Chandigarh,COVID-19,548,3
+2021-03-08,Chandigarh,COVID-19,778,3
+2021-03-15,Chandigarh,COVID-19,1363,4
+2021-03-22,Chandigarh,COVID-19,1735,15
+2021-03-29,Chandigarh,COVID-19,2000,6
+2021-04-05,Chandigarh,COVID-19,2549,16
+2021-04-12,Chandigarh,COVID-19,3191,14
+2021-04-19,Chandigarh,COVID-19,4758,22
+2021-04-26,Chandigarh,COVID-19,5614,61
+2021-05-03,Chandigarh,COVID-19,5901,72
+2021-05-10,Chandigarh,COVID-19,5160,67
+2021-05-17,Chandigarh,COVID-19,3122,67
+2021-05-24,Chandigarh,COVID-19,1433,43
+2021-05-31,Chandigarh,COVID-19,737,27
+2021-06-07,Chandigarh,COVID-19,451,20
+2021-06-14,Chandigarh,COVID-19,320,14
+2021-06-21,Chandigarh,COVID-19,194,1
+2021-06-28,Chandigarh,COVID-19,104,1
+2021-07-05,Chandigarh,COVID-19,103,1
+2021-07-12,Chandigarh,COVID-19,58,0
+2021-07-19,Chandigarh,COVID-19,38,0
+2021-07-26,Chandigarh,COVID-19,27,2
+2021-08-02,Chandigarh,COVID-19,24,0
+2021-08-09,Chandigarh,COVID-19,51,0
+2021-08-16,Chandigarh,COVID-19,3037,1
+2021-08-23,Chandigarh,COVID-19,27,1
+2021-08-30,Chandigarh,COVID-19,28,1
+2021-09-06,Chandigarh,COVID-19,33,3
+2021-09-13,Chandigarh,COVID-19,27,1
+2021-09-20,Chandigarh,COVID-19,29,1
+2021-09-27,Chandigarh,COVID-19,27,0
+2021-10-04,Chandigarh,COVID-19,42,1
+2021-10-11,Chandigarh,COVID-19,23,0
+2021-10-18,Chandigarh,COVID-19,21,0
+2021-10-25,Chandigarh,COVID-19,28,0
+2020-04-27,Chennai,COVID-19,935,5
+2020-05-04,Chennai,COVID-19,2371,12
+2020-05-11,Chennai,COVID-19,2927,25
+2020-05-18,Chennai,COVID-19,3821,27
+2020-05-25,Chennai,COVID-19,4217,51
+2020-06-01,Chennai,COVID-19,7350,81
+2020-06-08,Chennai,COVID-19,9747,131
+2020-06-15,Chennai,COVID-19,9276,254
+2020-06-22,Chennai,COVID-19,12590,208
+2020-06-29,Chennai,COVID-19,14492,245
+2020-07-06,Chennai,COVID-19,9084,199
+2020-07-13,Chennai,COVID-19,8521,181
+2020-07-20,Chennai,COVID-19,8836,577
+2020-07-27,Chennai,COVID-19,7256,146
+2020-08-03,Chennai,COVID-19,7166,145
+2020-08-10,Chennai,COVID-19,7533,152
+2020-08-17,Chennai,COVID-19,8739,127
+2020-08-24,Chennai,COVID-19,9047,148
+2020-08-31,Chennai,COVID-19,7218,133
+2020-09-07,Chennai,COVID-19,6930,114
+2020-09-14,Chennai,COVID-19,7055,82
+2020-09-21,Chennai,COVID-19,7784,108
+2020-09-28,Chennai,COVID-19,9350,108
+2020-10-05,Chennai,COVID-19,9241,141
+2020-10-12,Chennai,COVID-19,7981,105
+2020-10-19,Chennai,COVID-19,5677,72
+2020-10-26,Chennai,COVID-19,4861,70
+2020-11-02,Chennai,COVID-19,4329,54
+2020-11-09,Chennai,COVID-19,3806,49
+2020-11-16,Chennai,COVID-19,3346,51
+2020-11-23,Chennai,COVID-19,2962,31
+2020-11-30,Chennai,COVID-19,2566,28
+2020-12-07,Chennai,COVID-19,2319,42
+2020-12-14,Chennai,COVID-19,2397,37
+2020-12-21,Chennai,COVID-19,2128,39
+2020-12-28,Chennai,COVID-19,1848,30
+2021-01-04,Chennai,COVID-19,1566,22
+2021-01-11,Chennai,COVID-19,1274,20
+2021-01-18,Chennai,COVID-19,1121,20
+2021-01-25,Chennai,COVID-19,1091,17
+2021-02-01,Chennai,COVID-19,1030,12
+2021-02-08,Chennai,COVID-19,1018,9
+2021-02-15,Chennai,COVID-19,1011,15
+2021-02-22,Chennai,COVID-19,1187,15
+2021-03-01,Chennai,COVID-19,1446,11
+2021-03-08,Chennai,COVID-19,1842,14
+2021-03-15,Chennai,COVID-19,2803,19
+2021-03-22,Chennai,COVID-19,4716,33
+2021-03-29,Chennai,COVID-19,7421,38
+2021-04-05,Chennai,COVID-19,11366,56
+2021-04-12,Chennai,COVID-19,18310,76
+2021-04-19,Chennai,COVID-19,26463,167
+2021-04-26,Chennai,COVID-19,36067,253
+2021-05-03,Chennai,COVID-19,44623,389
+2021-05-10,Chennai,COVID-19,47802,555
+2021-05-17,Chennai,COVID-19,40319,618
+2021-05-24,Chennai,COVID-19,23220,629
+2021-05-31,Chennai,COVID-19,14698,467
+2021-06-07,Chennai,COVID-19,8381,351
+2021-06-14,Chennai,COVID-19,4202,220
+2021-06-21,Chennai,COVID-19,2521,115
+2021-06-28,Chennai,COVID-19,1700,61
+2021-07-05,Chennai,COVID-19,1612,34
+2021-07-12,Chennai,COVID-19,1162,40
+2021-07-19,Chennai,COVID-19,918,14
+2021-07-26,Chennai,COVID-19,1202,8
+2021-08-02,Chennai,COVID-19,1341,20
+2021-08-09,Chennai,COVID-19,1527,21
+2021-08-16,Chennai,COVID-19,1361,20
+2021-08-23,Chennai,COVID-19,1231,18
+2021-08-30,Chennai,COVID-19,1197,13
+2021-09-06,Chennai,COVID-19,1270,17
+2021-09-13,Chennai,COVID-19,1452,22
+2021-09-20,Chennai,COVID-19,1383,15
+2021-09-27,Chennai,COVID-19,1310,27
+2021-10-04,Chennai,COVID-19,1213,17
+2021-10-11,Chennai,COVID-19,1162,18
+2021-10-18,Chennai,COVID-19,1019,8
+2021-10-25,Chennai,COVID-19,880,12
+2020-04-27,Coimbatore,COVID-19,5,1
+2020-05-04,Coimbatore,COVID-19,0,0
+2020-05-11,Coimbatore,COVID-19,0,0
+2020-05-18,Coimbatore,COVID-19,0,0
+2020-05-25,Coimbatore,COVID-19,0,0
+2020-06-01,Coimbatore,COVID-19,16,0
+2020-06-08,Coimbatore,COVID-19,15,0
+2020-06-15,Coimbatore,COVID-19,92,0
+2020-06-22,Coimbatore,COVID-19,192,0
+2020-06-29,Coimbatore,COVID-19,281,0
+2020-07-06,Coimbatore,COVID-19,520,8
+2020-07-13,Coimbatore,COVID-19,782,11
+2020-07-20,Coimbatore,COVID-19,1416,19
+2020-07-27,Coimbatore,COVID-19,1771,32
+2020-08-03,Coimbatore,COVID-19,1440,54
+2020-08-10,Coimbatore,COVID-19,2297,60
+2020-08-17,Coimbatore,COVID-19,2784,52
+2020-08-24,Coimbatore,COVID-19,3143,57
+2020-08-31,Coimbatore,COVID-19,4061,34
+2020-09-07,Coimbatore,COVID-19,3201,25
+2020-09-14,Coimbatore,COVID-19,3758,29
+2020-09-21,Coimbatore,COVID-19,4400,36
+2020-09-28,Coimbatore,COVID-19,3775,44
+2020-10-05,Coimbatore,COVID-19,3028,29
+2020-10-12,Coimbatore,COVID-19,2701,32
+2020-10-19,Coimbatore,COVID-19,2012,14
+2020-10-26,Coimbatore,COVID-19,1674,20
+2020-11-02,Coimbatore,COVID-19,1590,19
+2020-11-09,Coimbatore,COVID-19,1314,10
+2020-11-16,Coimbatore,COVID-19,1127,13
+2020-11-23,Coimbatore,COVID-19,1037,13
+2020-11-30,Coimbatore,COVID-19,998,7
+2020-12-07,Coimbatore,COVID-19,864,10
+2020-12-14,Coimbatore,COVID-19,825,8
+2020-12-21,Coimbatore,COVID-19,721,8
+2020-12-28,Coimbatore,COVID-19,585,10
+2021-01-04,Coimbatore,COVID-19,564,6
+2021-01-11,Coimbatore,COVID-19,493,1
+2021-01-18,Coimbatore,COVID-19,399,6
+2021-01-25,Coimbatore,COVID-19,363,3
+2021-02-01,Coimbatore,COVID-19,417,3
+2021-02-08,Coimbatore,COVID-19,351,4
+2021-02-15,Coimbatore,COVID-19,308,1
+2021-02-22,Coimbatore,COVID-19,295,4
+2021-03-01,Coimbatore,COVID-19,324,1
+2021-03-08,Coimbatore,COVID-19,389,1
+2021-03-15,Coimbatore,COVID-19,664,1
+2021-03-22,Coimbatore,COVID-19,1126,3
+2021-03-29,Coimbatore,COVID-19,1895,5
+2021-04-05,Coimbatore,COVID-19,3044,5
+2021-04-12,Coimbatore,COVID-19,4197,8
+2021-04-19,Coimbatore,COVID-19,5825,7
+2021-04-26,Coimbatore,COVID-19,7899,12
+2021-05-03,Coimbatore,COVID-19,13981,33
+2021-05-10,Coimbatore,COVID-19,20433,113
+2021-05-17,Coimbatore,COVID-19,23329,148
+2021-05-24,Coimbatore,COVID-19,28142,215
+2021-05-31,Coimbatore,COVID-19,21020,271
+2021-06-07,Coimbatore,COVID-19,15517,229
+2021-06-14,Coimbatore,COVID-19,8953,153
+2021-06-21,Coimbatore,COVID-19,5335,122
+2021-06-28,Coimbatore,COVID-19,3587,59
+2021-07-05,Coimbatore,COVID-19,3628,38
+2021-07-12,Coimbatore,COVID-19,1826,25
+2021-07-19,Coimbatore,COVID-19,1300,26
+2021-07-26,Coimbatore,COVID-19,1414,20
+2021-08-02,Coimbatore,COVID-19,1587,15
+2021-08-09,Coimbatore,COVID-19,1633,25
+2021-08-16,Coimbatore,COVID-19,1441,19
+2021-08-23,Coimbatore,COVID-19,1469,23
+2021-08-30,Coimbatore,COVID-19,1490,20
+2021-09-06,Coimbatore,COVID-19,1563,17
+2021-09-13,Coimbatore,COVID-19,1475,20
+2021-09-20,Coimbatore,COVID-19,1513,13
+2021-09-27,Coimbatore,COVID-19,1234,13
+2021-10-04,Coimbatore,COVID-19,1015,17
+2021-10-11,Coimbatore,COVID-19,965,22
+2021-10-18,Coimbatore,COVID-19,943,19
+2021-10-25,Coimbatore,COVID-19,869,15
+2020-04-27,Dehradun,COVID-19,5,1
+2020-05-04,Dehradun,COVID-19,2,0
+2020-05-11,Dehradun,COVID-19,10,0
+2020-05-18,Dehradun,COVID-19,30,2
+2020-05-25,Dehradun,COVID-19,159,0
+2020-06-01,Dehradun,COVID-19,135,6
+2020-06-08,Dehradun,COVID-19,106,7
+2020-06-15,Dehradun,COVID-19,131,0
+2020-06-22,Dehradun,COVID-19,71,5
+2020-06-29,Dehradun,COVID-19,77,4
+2020-07-06,Dehradun,COVID-19,117,2
+2020-07-13,Dehradun,COVID-19,236,2
+2020-07-20,Dehradun,COVID-19,330,8
+2020-07-27,Dehradun,COVID-19,300,11
+2020-08-03,Dehradun,COVID-19,294,27
+2020-08-10,Dehradun,COVID-19,397,10
+2020-08-17,Dehradun,COVID-19,557,16
+2020-08-24,Dehradun,COVID-19,951,27
+2020-08-31,Dehradun,COVID-19,1440,42
+2020-09-07,Dehradun,COVID-19,2209,30
+2020-09-14,Dehradun,COVID-19,3100,39
+2020-09-21,Dehradun,COVID-19,1895,44
+2020-09-28,Dehradun,COVID-19,1366,30
+2020-10-05,Dehradun,COVID-19,1211,69
+2020-10-12,Dehradun,COVID-19,963,150
+2020-10-19,Dehradun,COVID-19,644,35
+2020-10-26,Dehradun,COVID-19,530,24
+2020-11-02,Dehradun,COVID-19,771,13
+2020-11-09,Dehradun,COVID-19,902,21
+2020-11-16,Dehradun,COVID-19,1134,15
+2020-11-23,Dehradun,COVID-19,1087,37
+2020-11-30,Dehradun,COVID-19,1439,35
+2020-12-07,Dehradun,COVID-19,1656,44
+2020-12-14,Dehradun,COVID-19,1272,37
+2020-12-21,Dehradun,COVID-19,1251,43
+2020-12-28,Dehradun,COVID-19,787,17
+2021-01-04,Dehradun,COVID-19,611,31
+2021-01-11,Dehradun,COVID-19,482,27
+2021-01-18,Dehradun,COVID-19,364,13
+2021-01-25,Dehradun,COVID-19,243,9
+2021-02-01,Dehradun,COVID-19,172,18
+2021-02-08,Dehradun,COVID-19,138,6
+2021-02-15,Dehradun,COVID-19,0,4
+2021-02-22,Dehradun,COVID-19,169,2
+2021-03-01,Dehradun,COVID-19,118,2
+2021-03-08,Dehradun,COVID-19,115,5
+2021-03-15,Dehradun,COVID-19,245,1
+2021-03-22,Dehradun,COVID-19,627,2
+2021-03-29,Dehradun,COVID-19,1100,13
+2021-04-05,Dehradun,COVID-19,2781,22
+2021-04-12,Dehradun,COVID-19,6550,59
+2021-04-19,Dehradun,COVID-19,10099,142
+2021-04-26,Dehradun,COVID-19,15549,378
+2021-05-03,Dehradun,COVID-19,20537,495
+2021-05-10,Dehradun,COVID-19,12758,434
+2021-05-17,Dehradun,COVID-19,5443,388
+2021-05-24,Dehradun,COVID-19,2638,244
+2021-05-31,Dehradun,COVID-19,1287,142
+2021-06-07,Dehradun,COVID-19,722,137
+2021-06-14,Dehradun,COVID-19,473,43
+2021-06-21,Dehradun,COVID-19,349,18
+2021-06-28,Dehradun,COVID-19,473,14
+2021-07-05,Dehradun,COVID-19,93,4
+2021-07-12,Dehradun,COVID-19,70,3
+2021-07-19,Dehradun,COVID-19,53,0
+2021-07-26,Dehradun,COVID-19,74,0
+2021-08-02,Dehradun,COVID-19,48,2
+2021-08-09,Dehradun,COVID-19,53,2
+2021-08-16,Dehradun,COVID-19,36,2
+2021-08-23,Dehradun,COVID-19,36,0
+2021-08-30,Dehradun,COVID-19,57,0
+2021-09-06,Dehradun,COVID-19,24,1
+2021-09-13,Dehradun,COVID-19,45,0
+2021-09-20,Dehradun,COVID-19,31,3
+2021-09-27,Dehradun,COVID-19,28,0
+2021-10-04,Dehradun,COVID-19,40,0
+2021-10-11,Dehradun,COVID-19,28,0
+2021-10-18,Dehradun,COVID-19,35,2
+2021-10-25,Dehradun,COVID-19,30,0
+2020-04-27,Delhi,COVID-19,1631,10
+2020-05-04,Delhi,COVID-19,2374,9
+2020-05-11,Delhi,COVID-19,2832,75
+2020-05-18,Delhi,COVID-19,3663,113
+2020-05-25,Delhi,COVID-19,6426,212
+2020-06-01,Delhi,COVID-19,9092,339
+2020-06-08,Delhi,COVID-19,12246,515
+2020-06-15,Delhi,COVID-19,18564,848
+2020-06-22,Delhi,COVID-19,23331,448
+2020-06-29,Delhi,COVID-19,16367,444
+2020-07-06,Delhi,COVID-19,13050,304
+2020-07-13,Delhi,COVID-19,10299,257
+2020-07-20,Delhi,COVID-19,7813,199
+2020-07-27,Delhi,COVID-19,7071,177
+2020-08-03,Delhi,COVID-19,7750,107
+2020-08-10,Delhi,COVID-19,7153,85
+2020-08-17,Delhi,COVID-19,8886,104
+2020-08-24,Delhi,COVID-19,11924,126
+2020-08-31,Delhi,COVID-19,18059,141
+2020-09-07,Delhi,COVID-19,26855,177
+2020-09-14,Delhi,COVID-19,28407,238
+2020-09-21,Delhi,COVID-19,24403,253
+2020-09-28,Delhi,COVID-19,19499,275
+2020-10-05,Delhi,COVID-19,18726,259
+2020-10-12,Delhi,COVID-19,21678,240
+2020-10-19,Delhi,COVID-19,25639,249
+2020-10-26,Delhi,COVID-19,35714,304
+2020-11-02,Delhi,COVID-19,46159,427
+2020-11-09,Delhi,COVID-19,46876,625
+2020-11-16,Delhi,COVID-19,44458,777
+2020-11-23,Delhi,COVID-19,36785,675
+2020-11-30,Delhi,COVID-19,25602,577
+2020-12-07,Delhi,COVID-19,15204,371
+2020-12-14,Delhi,COVID-19,9551,263
+2020-12-21,Delhi,COVID-19,5846,176
+2020-12-28,Delhi,COVID-19,4021,132
+2021-01-04,Delhi,COVID-19,3328,93
+2021-01-11,Delhi,COVID-19,2229,68
+2021-01-18,Delhi,COVID-19,1495,62
+2021-01-25,Delhi,COVID-19,1172,45
+2021-02-01,Delhi,COVID-19,939,26
+2021-02-08,Delhi,COVID-19,911,12
+2021-02-15,Delhi,COVID-19,954,9
+2021-02-22,Delhi,COVID-19,1389,10
+2021-03-01,Delhi,COVID-19,1812,11
+2021-03-08,Delhi,COVID-19,2595,20
+2021-03-15,Delhi,COVID-19,4288,15
+2021-03-22,Delhi,COVID-19,9731,50
+2021-03-29,Delhi,COVID-19,18699,75
+2021-04-05,Delhi,COVID-19,48783,202
+2021-04-12,Delhi,COVID-19,128263,838
+2021-04-19,Delhi,COVID-19,174255,2127
+2021-04-26,Delhi,COVID-19,167231,2718
+2021-05-03,Delhi,COVID-19,128621,2378
+2021-05-10,Delhi,COVID-19,70300,2162
+2021-05-17,Delhi,COVID-19,23001,1696
+2021-05-24,Delhi,COVID-19,8724,949
+2021-05-31,Delhi,COVID-19,3652,440
+2021-06-07,Delhi,COVID-19,1895,232
+2021-06-14,Delhi,COVID-19,1153,91
+2021-06-21,Delhi,COVID-19,1642,51
+2021-06-28,Delhi,COVID-19,620,30
+2021-07-05,Delhi,COVID-19,529,20
+2021-07-12,Delhi,COVID-19,446,12
+2021-07-19,Delhi,COVID-19,381,16
+2021-07-26,Delhi,COVID-19,440,11
+2021-08-02,Delhi,COVID-19,411,12
+2021-08-09,Delhi,COVID-19,330,3
+2021-08-16,Delhi,COVID-19,226,10
+2021-08-23,Delhi,COVID-19,399,1
+2021-08-30,Delhi,COVID-19,243,2
+2021-09-06,Delhi,COVID-19,274,1
+2021-09-13,Delhi,COVID-19,264,2
+2021-09-20,Delhi,COVID-19,217,0
+2021-09-27,Delhi,COVID-19,252,3
+2021-10-04,Delhi,COVID-19,229,1
+2021-10-11,Delhi,COVID-19,195,0
+2021-10-18,Delhi,COVID-19,213,2
+2021-10-25,Delhi,COVID-19,267,0
+2020-04-27,Gaya,COVID-19,0,0
+2020-05-04,Gaya,COVID-19,2,0
+2020-05-11,Gaya,COVID-19,0,0
+2020-05-18,Gaya,COVID-19,36,0
+2020-05-25,Gaya,COVID-19,35,0
+2020-06-01,Gaya,COVID-19,38,0
+2020-06-08,Gaya,COVID-19,18,0
+2020-06-15,Gaya,COVID-19,37,2
+2020-06-22,Gaya,COVID-19,27,0
+2020-06-29,Gaya,COVID-19,76,1
+2020-07-06,Gaya,COVID-19,130,0
+2020-07-13,Gaya,COVID-19,421,10
+2020-07-20,Gaya,COVID-19,757,1
+2020-07-27,Gaya,COVID-19,717,8
+2020-08-03,Gaya,COVID-19,573,6
+2020-08-10,Gaya,COVID-19,835,9
+2020-08-17,Gaya,COVID-19,469,5
+2020-08-24,Gaya,COVID-19,405,0
+2020-08-31,Gaya,COVID-19,327,0
+2020-09-07,Gaya,COVID-19,223,2
+2020-09-14,Gaya,COVID-19,209,0
+2020-09-21,Gaya,COVID-19,240,1
+2020-09-28,Gaya,COVID-19,249,0
+2020-10-05,Gaya,COVID-19,261,0
+2020-10-12,Gaya,COVID-19,170,1
+2020-10-19,Gaya,COVID-19,252,2
+2020-10-26,Gaya,COVID-19,205,1
+2020-11-02,Gaya,COVID-19,239,0
+2020-11-09,Gaya,COVID-19,123,0
+2020-11-16,Gaya,COVID-19,108,1
+2020-11-23,Gaya,COVID-19,135,3
+2020-11-30,Gaya,COVID-19,80,3
+2020-12-07,Gaya,COVID-19,148,2
+2020-12-14,Gaya,COVID-19,119,1
+2020-12-21,Gaya,COVID-19,67,0
+2020-12-28,Gaya,COVID-19,61,1
+2021-01-04,Gaya,COVID-19,66,0
+2021-01-11,Gaya,COVID-19,26,0
+2021-01-18,Gaya,COVID-19,40,0
+2021-01-25,Gaya,COVID-19,81,0
+2021-02-01,Gaya,COVID-19,43,0
+2021-02-08,Gaya,COVID-19,32,0
+2021-02-15,Gaya,COVID-19,19,0
+2021-02-22,Gaya,COVID-19,13,0
+2021-03-01,Gaya,COVID-19,4,0
+2021-03-08,Gaya,COVID-19,3,0
+2021-03-15,Gaya,COVID-19,18,1
+2021-03-22,Gaya,COVID-19,57,0
+2021-03-29,Gaya,COVID-19,139,0
+2021-04-05,Gaya,COVID-19,1204,4
+2021-04-12,Gaya,COVID-19,3158,6
+2021-04-19,Gaya,COVID-19,6061,29
+2021-04-26,Gaya,COVID-19,6421,24
+2021-05-03,Gaya,COVID-19,4119,14
+2021-05-10,Gaya,COVID-19,2283,25
+2021-05-17,Gaya,COVID-19,1445,17
+2021-05-24,Gaya,COVID-19,528,6
+2021-05-31,Gaya,COVID-19,128,1
+2021-06-07,Gaya,COVID-19,95,90
+2021-06-14,Gaya,COVID-19,41,1
+2021-06-21,Gaya,COVID-19,30,0
+2021-06-28,Gaya,COVID-19,19,0
+2021-07-05,Gaya,COVID-19,13,1
+2021-07-12,Gaya,COVID-19,12,0
+2021-07-19,Gaya,COVID-19,10,0
+2021-07-26,Gaya,COVID-19,11,0
+2021-08-02,Gaya,COVID-19,12,0
+2021-08-09,Gaya,COVID-19,11,0
+2021-08-16,Gaya,COVID-19,3,0
+2021-08-23,Gaya,COVID-19,0,0
+2021-08-30,Gaya,COVID-19,1,0
+2021-09-06,Gaya,COVID-19,2,0
+2021-09-13,Gaya,COVID-19,1,0
+2021-09-20,Gaya,COVID-19,2,0
+2021-09-27,Gaya,COVID-19,1,1
+2021-10-04,Gaya,COVID-19,0,0
+2021-10-11,Gaya,COVID-19,1,0
+2021-10-18,Gaya,COVID-19,1,0
+2021-10-25,Gaya,COVID-19,0,0
+2020-04-27,Guntur,COVID-19,105,0
+2020-05-04,Guntur,COVID-19,63,0
+2020-05-11,Guntur,COVID-19,35,0
+2020-05-18,Guntur,COVID-19,9,0
+2020-05-25,Guntur,COVID-19,63,0
+2020-06-01,Guntur,COVID-19,69,1
+2020-06-08,Guntur,COVID-19,65,0
+2020-06-15,Guntur,COVID-19,145,2
+2020-06-22,Guntur,COVID-19,425,6
+2020-06-29,Guntur,COVID-19,634,2
+2020-07-06,Guntur,COVID-19,1192,10
+2020-07-13,Guntur,COVID-19,1879,20
+2020-07-20,Guntur,COVID-19,5105,49
+2020-07-27,Guntur,COVID-19,6305,51
+2020-08-03,Guntur,COVID-19,5410,74
+2020-08-10,Guntur,COVID-19,4421,67
+2020-08-17,Guntur,COVID-19,4253,41
+2020-08-24,Guntur,COVID-19,4871,38
+2020-08-31,Guntur,COVID-19,4872,50
+2020-09-07,Guntur,COVID-19,5203,44
+2020-09-14,Guntur,COVID-19,4108,31
+2020-09-21,Guntur,COVID-19,3798,25
+2020-09-28,Guntur,COVID-19,3544,25
+2020-10-05,Guntur,COVID-19,3054,16
+2020-10-12,Guntur,COVID-19,2506,24
+2020-10-19,Guntur,COVID-19,2703,24
+2020-10-26,Guntur,COVID-19,2556,13
+2020-11-02,Guntur,COVID-19,1989,10
+2020-11-09,Guntur,COVID-19,1400,7
+2020-11-16,Guntur,COVID-19,1065,6
+2020-11-23,Guntur,COVID-19,786,5
+2020-11-30,Guntur,COVID-19,550,4
+2020-12-07,Guntur,COVID-19,547,4
+2020-12-14,Guntur,COVID-19,338,3
+2020-12-21,Guntur,COVID-19,284,3
+2020-12-28,Guntur,COVID-19,291,3
+2021-01-04,Guntur,COVID-19,276,1
+2021-01-11,Guntur,COVID-19,149,1
+2021-01-18,Guntur,COVID-19,116,2
+2021-01-25,Guntur,COVID-19,106,0
+2021-02-01,Guntur,COVID-19,68,1
+2021-02-08,Guntur,COVID-19,43,0
+2021-02-15,Guntur,COVID-19,47,0
+2021-02-22,Guntur,COVID-19,71,0
+2021-03-01,Guntur,COVID-19,65,0
+2021-03-08,Guntur,COVID-19,113,1
+2021-03-15,Guntur,COVID-19,362,1
+2021-03-22,Guntur,COVID-19,847,2
+2021-03-29,Guntur,COVID-19,1943,5
+2021-04-05,Guntur,COVID-19,2980,6
+2021-04-12,Guntur,COVID-19,4527,6
+2021-04-19,Guntur,COVID-19,9312,15
+2021-04-26,Guntur,COVID-19,13171,25
+2021-05-03,Guntur,COVID-19,11469,47
+2021-05-10,Guntur,COVID-19,12741,59
+2021-05-17,Guntur,COVID-19,9767,60
+2021-05-24,Guntur,COVID-19,6100,44
+2021-05-31,Guntur,COVID-19,4840,43
+2021-06-07,Guntur,COVID-19,3271,30
+2021-06-14,Guntur,COVID-19,2421,40
+2021-06-21,Guntur,COVID-19,1856,26
+2021-06-28,Guntur,COVID-19,1782,23
+2021-07-05,Guntur,COVID-19,1531,11
+2021-07-12,Guntur,COVID-19,1288,13
+2021-07-19,Guntur,COVID-19,990,8
+2021-07-26,Guntur,COVID-19,1191,9
+2021-08-02,Guntur,COVID-19,1179,14
+2021-08-09,Guntur,COVID-19,1176,7
+2021-08-16,Guntur,COVID-19,814,9
+2021-08-23,Guntur,COVID-19,828,5
+2021-08-30,Guntur,COVID-19,874,6
+2021-09-06,Guntur,COVID-19,817,5
+2021-09-13,Guntur,COVID-19,818,7
+2021-09-20,Guntur,COVID-19,791,8
+2021-09-27,Guntur,COVID-19,664,11
+2021-10-04,Guntur,COVID-19,592,8
+2021-10-11,Guntur,COVID-19,509,3
+2021-10-18,Guntur,COVID-19,434,5
+2021-10-25,Guntur,COVID-19,272,4
+2020-04-27,Indore,COVID-19,392,19
+2020-05-04,Indore,COVID-19,290,13
+2020-05-11,Indore,COVID-19,612,11
+2020-05-18,Indore,COVID-19,538,14
+2020-05-25,Indore,COVID-19,478,18
+2020-06-01,Indore,COVID-19,263,24
+2020-06-08,Indore,COVID-19,314,14
+2020-06-15,Indore,COVID-19,266,27
+2020-06-22,Indore,COVID-19,286,25
+2020-06-29,Indore,COVID-19,218,22
+2020-07-06,Indore,COVID-19,427,21
+2020-07-13,Indore,COVID-19,775,27
+2020-07-20,Indore,COVID-19,823,12
+2020-07-27,Indore,COVID-19,697,11
+2020-08-03,Indore,COVID-19,961,18
+2020-08-10,Indore,COVID-19,1288,9
+2020-08-17,Indore,COVID-19,1357,18
+2020-08-24,Indore,COVID-19,1559,29
+2020-08-31,Indore,COVID-19,1871,29
+2020-09-07,Indore,COVID-19,2191,40
+2020-09-14,Indore,COVID-19,2736,41
+2020-09-21,Indore,COVID-19,3089,46
+2020-09-28,Indore,COVID-19,3321,47
+2020-10-05,Indore,COVID-19,3139,43
+2020-10-12,Indore,COVID-19,2556,22
+2020-10-19,Indore,COVID-19,1694,20
+2020-10-26,Indore,COVID-19,802,5
+2020-11-02,Indore,COVID-19,498,12
+2020-11-09,Indore,COVID-19,977,20
+2020-11-16,Indore,COVID-19,2067,18
+2020-11-23,Indore,COVID-19,3965,24
+2020-11-30,Indore,COVID-19,3825,26
+2020-12-07,Indore,COVID-19,3246,29
+2020-12-14,Indore,COVID-19,2866,26
+2020-12-21,Indore,COVID-19,2347,22
+2020-12-28,Indore,COVID-19,1565,25
+2021-01-04,Indore,COVID-19,1064,26
+2021-01-11,Indore,COVID-19,473,8
+2021-01-18,Indore,COVID-19,283,6
+2021-01-25,Indore,COVID-19,195,0
+2021-02-01,Indore,COVID-19,228,0
+2021-02-08,Indore,COVID-19,280,2
+2021-02-15,Indore,COVID-19,758,5
+2021-02-22,Indore,COVID-19,861,2
+2021-03-01,Indore,COVID-19,1103,2
+2021-03-08,Indore,COVID-19,1432,7
+2021-03-15,Indore,COVID-19,2001,2
+2021-03-22,Indore,COVID-19,3638,11
+2021-03-29,Indore,COVID-19,4645,16
+2021-04-05,Indore,COVID-19,6075,28
+2021-04-12,Indore,COVID-19,10806,48
+2021-04-19,Indore,COVID-19,12434,52
+2021-04-26,Indore,COVID-19,12742,56
+2021-05-03,Indore,COVID-19,12339,49
+2021-05-10,Indore,COVID-19,11046,57
+2021-05-17,Indore,COVID-19,7423,46
+2021-05-24,Indore,COVID-19,4124,31
+2021-05-31,Indore,COVID-19,2145,17
+2021-06-07,Indore,COVID-19,949,15
+2021-06-14,Indore,COVID-19,225,6
+2021-06-21,Indore,COVID-19,77,14
+2021-06-28,Indore,COVID-19,57,1
+2021-07-05,Indore,COVID-19,46,0
+2021-07-12,Indore,COVID-19,14,0
+2021-07-19,Indore,COVID-19,22,0
+2021-07-26,Indore,COVID-19,27,0
+2021-08-02,Indore,COVID-19,14,0
+2021-08-09,Indore,COVID-19,19,0
+2021-08-16,Indore,COVID-19,17,0
+2021-08-23,Indore,COVID-19,10,0
+2021-08-30,Indore,COVID-19,22,0
+2021-09-06,Indore,COVID-19,9,0
+2021-09-13,Indore,COVID-19,12,0
+2021-09-20,Indore,COVID-19,55,0
+2021-09-27,Indore,COVID-19,14,0
+2021-10-04,Indore,COVID-19,17,0
+2021-10-11,Indore,COVID-19,8,0
+2021-10-18,Indore,COVID-19,7,0
+2021-10-25,Indore,COVID-19,39,0
+2020-04-27,Jaipur,COVID-19,185,19
+2020-05-04,Jaipur,COVID-19,226,17
+2020-05-11,Jaipur,COVID-19,357,9
+2020-05-18,Jaipur,COVID-19,239,12
+2020-05-25,Jaipur,COVID-19,176,13
+2020-06-01,Jaipur,COVID-19,235,21
+2020-06-08,Jaipur,COVID-19,306,21
+2020-06-15,Jaipur,COVID-19,325,16
+2020-06-22,Jaipur,COVID-19,404,8
+2020-06-29,Jaipur,COVID-19,265,6
+2020-07-06,Jaipur,COVID-19,385,10
+2020-07-13,Jaipur,COVID-19,410,6
+2020-07-20,Jaipur,COVID-19,553,3
+2020-07-27,Jaipur,COVID-19,800,18
+2020-08-03,Jaipur,COVID-19,806,19
+2020-08-10,Jaipur,COVID-19,895,13
+2020-08-17,Jaipur,COVID-19,1392,22
+2020-08-24,Jaipur,COVID-19,1734,19
+2020-08-31,Jaipur,COVID-19,2215,13
+2020-09-07,Jaipur,COVID-19,2271,13
+2020-09-14,Jaipur,COVID-19,2468,11
+2020-09-21,Jaipur,COVID-19,2759,8
+2020-09-28,Jaipur,COVID-19,2965,7
+2020-10-05,Jaipur,COVID-19,2968,11
+2020-10-12,Jaipur,COVID-19,2724,14
+2020-10-19,Jaipur,COVID-19,2478,13
+2020-10-26,Jaipur,COVID-19,2364,12
+2020-11-02,Jaipur,COVID-19,2298,9
+2020-11-09,Jaipur,COVID-19,3013,12
+2020-11-16,Jaipur,COVID-19,3677,16
+2020-11-23,Jaipur,COVID-19,4325,18
+2020-11-30,Jaipur,COVID-19,4167,25
+2020-12-07,Jaipur,COVID-19,2642,19
+2020-12-14,Jaipur,COVID-19,1840,16
+2020-12-21,Jaipur,COVID-19,1123,7
+2020-12-28,Jaipur,COVID-19,703,7
+2021-01-04,Jaipur,COVID-19,585,5
+2021-01-11,Jaipur,COVID-19,403,2
+2021-01-18,Jaipur,COVID-19,262,3
+2021-01-25,Jaipur,COVID-19,165,0
+2021-02-01,Jaipur,COVID-19,165,2
+2021-02-08,Jaipur,COVID-19,124,1
+2021-02-15,Jaipur,COVID-19,150,1
+2021-02-22,Jaipur,COVID-19,182,1
+2021-03-01,Jaipur,COVID-19,217,0
+2021-03-08,Jaipur,COVID-19,238,0
+2021-03-15,Jaipur,COVID-19,453,0
+2021-03-22,Jaipur,COVID-19,839,3
+2021-03-29,Jaipur,COVID-19,1462,1
+2021-04-05,Jaipur,COVID-19,4222,11
+2021-04-12,Jaipur,COVID-19,8771,22
+2021-04-19,Jaipur,COVID-19,18745,71
+2021-04-26,Jaipur,COVID-19,24296,224
+2021-05-03,Jaipur,COVID-19,25942,325
+2021-05-10,Jaipur,COVID-19,21830,363
+2021-05-17,Jaipur,COVID-19,13188,208
+2021-05-24,Jaipur,COVID-19,4693,119
+2021-05-31,Jaipur,COVID-19,1576,66
+2021-06-07,Jaipur,COVID-19,652,26
+2021-06-14,Jaipur,COVID-19,315,7
+2021-06-21,Jaipur,COVID-19,149,2
+2021-06-28,Jaipur,COVID-19,149,3
+2021-07-05,Jaipur,COVID-19,120,0
+2021-07-12,Jaipur,COVID-19,58,0
+2021-07-19,Jaipur,COVID-19,55,0
+2021-07-26,Jaipur,COVID-19,34,0
+2021-08-02,Jaipur,COVID-19,44,0
+2021-08-09,Jaipur,COVID-19,36,0
+2021-08-16,Jaipur,COVID-19,22,0
+2021-08-23,Jaipur,COVID-19,32,0
+2021-08-30,Jaipur,COVID-19,22,0
+2021-09-06,Jaipur,COVID-19,16,0
+2021-09-13,Jaipur,COVID-19,24,0
+2021-09-20,Jaipur,COVID-19,13,0
+2021-09-27,Jaipur,COVID-19,9,0
+2021-10-04,Jaipur,COVID-19,14,0
+2021-10-11,Jaipur,COVID-19,9,0
+2021-10-18,Jaipur,COVID-19,6,0
+2021-10-25,Jaipur,COVID-19,16,0
+2020-04-27,Jodhpur,COVID-19,268,3
+2020-05-04,Jodhpur,COVID-19,241,8
+2020-05-11,Jodhpur,COVID-19,163,0
+2020-05-18,Jodhpur,COVID-19,188,1
+2020-05-25,Jodhpur,COVID-19,306,2
+2020-06-01,Jodhpur,COVID-19,313,2
+2020-06-08,Jodhpur,COVID-19,338,6
+2020-06-15,Jodhpur,COVID-19,233,3
+2020-06-22,Jodhpur,COVID-19,270,11
+2020-06-29,Jodhpur,COVID-19,321,18
+2020-07-06,Jodhpur,COVID-19,814,6
+2020-07-13,Jodhpur,COVID-19,835,3
+2020-07-20,Jodhpur,COVID-19,1412,11
+2020-07-27,Jodhpur,COVID-19,1032,5
+2020-08-03,Jodhpur,COVID-19,915,1
+2020-08-10,Jodhpur,COVID-19,1032,2
+2020-08-17,Jodhpur,COVID-19,1395,0
+2020-08-24,Jodhpur,COVID-19,1537,11
+2020-08-31,Jodhpur,COVID-19,1383,12
+2020-09-07,Jodhpur,COVID-19,1695,11
+2020-09-14,Jodhpur,COVID-19,1941,11
+2020-09-21,Jodhpur,COVID-19,2153,10
+2020-09-28,Jodhpur,COVID-19,2366,6
+2020-10-05,Jodhpur,COVID-19,2418,8
+2020-10-12,Jodhpur,COVID-19,2042,10
+2020-10-19,Jodhpur,COVID-19,1913,11
+2020-10-26,Jodhpur,COVID-19,1705,8
+2020-11-02,Jodhpur,COVID-19,1491,9
+2020-11-09,Jodhpur,COVID-19,2279,10
+2020-11-16,Jodhpur,COVID-19,2654,12
+2020-11-23,Jodhpur,COVID-19,3168,18
+2020-11-30,Jodhpur,COVID-19,1939,19
+2020-12-07,Jodhpur,COVID-19,1130,16
+2020-12-14,Jodhpur,COVID-19,687,9
+2020-12-21,Jodhpur,COVID-19,532,7
+2020-12-28,Jodhpur,COVID-19,527,6
+2021-01-04,Jodhpur,COVID-19,317,5
+2021-01-11,Jodhpur,COVID-19,235,3
+2021-01-18,Jodhpur,COVID-19,117,2
+2021-01-25,Jodhpur,COVID-19,62,1
+2021-02-01,Jodhpur,COVID-19,66,1
+2021-02-08,Jodhpur,COVID-19,95,2
+2021-02-15,Jodhpur,COVID-19,98,0
+2021-02-22,Jodhpur,COVID-19,101,1
+2021-03-01,Jodhpur,COVID-19,123,1
+2021-03-08,Jodhpur,COVID-19,109,1
+2021-03-15,Jodhpur,COVID-19,198,0
+2021-03-22,Jodhpur,COVID-19,723,0
+2021-03-29,Jodhpur,COVID-19,1010,0
+2021-04-05,Jodhpur,COVID-19,2982,13
+2021-04-12,Jodhpur,COVID-19,7169,44
+2021-04-19,Jodhpur,COVID-19,11767,95
+2021-04-26,Jodhpur,COVID-19,14260,204
+2021-05-03,Jodhpur,COVID-19,14391,166
+2021-05-10,Jodhpur,COVID-19,7911,110
+2021-05-17,Jodhpur,COVID-19,4071,76
+2021-05-24,Jodhpur,COVID-19,1530,43
+2021-05-31,Jodhpur,COVID-19,536,25
+2021-06-07,Jodhpur,COVID-19,204,13
+2021-06-14,Jodhpur,COVID-19,102,4
+2021-06-21,Jodhpur,COVID-19,84,2
+2021-06-28,Jodhpur,COVID-19,42,0
+2021-07-05,Jodhpur,COVID-19,32,0
+2021-07-12,Jodhpur,COVID-19,19,0
+2021-07-19,Jodhpur,COVID-19,8,0
+2021-07-26,Jodhpur,COVID-19,9,0
+2021-08-02,Jodhpur,COVID-19,3,0
+2021-08-09,Jodhpur,COVID-19,0,0
+2021-08-16,Jodhpur,COVID-19,6,0
+2021-08-23,Jodhpur,COVID-19,1,0
+2021-08-30,Jodhpur,COVID-19,4,0
+2021-09-06,Jodhpur,COVID-19,3,0
+2021-09-13,Jodhpur,COVID-19,5,0
+2021-09-20,Jodhpur,COVID-19,7,0
+2021-09-27,Jodhpur,COVID-19,6,0
+2021-10-04,Jodhpur,COVID-19,2,0
+2021-10-11,Jodhpur,COVID-19,2,0
+2021-10-18,Jodhpur,COVID-19,2,0
+2021-10-25,Jodhpur,COVID-19,0,0
+2020-04-27,Kanpur,COVID-19,86,1
+2020-05-04,Kanpur,COVID-19,45,2
+2020-05-11,Kanpur,COVID-19,15,2
+2020-05-18,Kanpur,COVID-19,12,3
+2020-05-25,Kanpur,COVID-19,41,0
+2020-06-01,Kanpur,COVID-19,147,4
+2020-06-08,Kanpur,COVID-19,189,10
+2020-06-15,Kanpur,COVID-19,257,12
+2020-06-22,Kanpur,COVID-19,139,8
+2020-06-29,Kanpur,COVID-19,244,13
+2020-07-06,Kanpur,COVID-19,389,28
+2020-07-13,Kanpur,COVID-19,703,34
+2020-07-20,Kanpur,COVID-19,1280,52
+2020-07-27,Kanpur,COVID-19,2113,41
+2020-08-03,Kanpur,COVID-19,2485,51
+2020-08-10,Kanpur,COVID-19,2057,35
+2020-08-17,Kanpur,COVID-19,2116,55
+2020-08-24,Kanpur,COVID-19,2051,75
+2020-08-31,Kanpur,COVID-19,2549,52
+2020-09-07,Kanpur,COVID-19,2932,46
+2020-09-14,Kanpur,COVID-19,2711,62
+2020-09-21,Kanpur,COVID-19,1704,49
+2020-09-28,Kanpur,COVID-19,1274,41
+2020-10-05,Kanpur,COVID-19,954,24
+2020-10-12,Kanpur,COVID-19,587,8
+2020-10-19,Kanpur,COVID-19,301,13
+2020-10-26,Kanpur,COVID-19,380,9
+2020-11-02,Kanpur,COVID-19,472,5
+2020-11-09,Kanpur,COVID-19,562,15
+2020-11-16,Kanpur,COVID-19,821,10
+2020-11-23,Kanpur,COVID-19,732,14
+2020-11-30,Kanpur,COVID-19,540,14
+2020-12-07,Kanpur,COVID-19,387,9
+2020-12-14,Kanpur,COVID-19,381,9
+2020-12-21,Kanpur,COVID-19,318,12
+2020-12-28,Kanpur,COVID-19,213,1
+2021-01-04,Kanpur,COVID-19,199,6
+2021-01-11,Kanpur,COVID-19,127,6
+2021-01-18,Kanpur,COVID-19,87,2
+2021-01-25,Kanpur,COVID-19,93,0
+2021-02-01,Kanpur,COVID-19,47,2
+2021-02-08,Kanpur,COVID-19,56,0
+2021-02-15,Kanpur,COVID-19,22,0
+2021-02-22,Kanpur,COVID-19,25,0
+2021-03-01,Kanpur,COVID-19,37,0
+2021-03-08,Kanpur,COVID-19,49,1
+2021-03-15,Kanpur,COVID-19,96,1
+2021-03-22,Kanpur,COVID-19,203,3
+2021-03-29,Kanpur,COVID-19,853,10
+2021-04-05,Kanpur,COVID-19,3289,31
+2021-04-12,Kanpur,COVID-19,9538,58
+2021-04-19,Kanpur,COVID-19,12619,120
+2021-04-26,Kanpur,COVID-19,12604,129
+2021-05-03,Kanpur,COVID-19,6581,259
+2021-05-10,Kanpur,COVID-19,2242,134
+2021-05-17,Kanpur,COVID-19,791,72
+2021-05-24,Kanpur,COVID-19,351,34
+2021-05-31,Kanpur,COVID-19,252,64
+2021-06-07,Kanpur,COVID-19,102,95
+2021-06-14,Kanpur,COVID-19,60,11
+2021-06-21,Kanpur,COVID-19,61,39
+2021-06-28,Kanpur,COVID-19,47,1
+2021-07-05,Kanpur,COVID-19,25,0
+2021-07-12,Kanpur,COVID-19,17,4
+2021-07-19,Kanpur,COVID-19,14,0
+2021-07-26,Kanpur,COVID-19,32,0
+2021-08-02,Kanpur,COVID-19,15,0
+2021-08-09,Kanpur,COVID-19,4,0
+2021-08-16,Kanpur,COVID-19,11,0
+2021-08-23,Kanpur,COVID-19,4,7
+2021-08-30,Kanpur,COVID-19,7,0
+2021-09-06,Kanpur,COVID-19,3,0
+2021-09-13,Kanpur,COVID-19,4,0
+2021-09-20,Kanpur,COVID-19,3,0
+2021-09-27,Kanpur,COVID-19,0,0
+2021-10-04,Kanpur,COVID-19,1,0
+2021-10-11,Kanpur,COVID-19,0,0
+2021-10-18,Kanpur,COVID-19,2,0
+2021-10-25,Kanpur,COVID-19,3,0
+2020-04-27,Kochi,COVID-19,0,0
+2020-05-04,Kochi,COVID-19,2,0
+2020-05-11,Kochi,COVID-19,1,0
+2020-05-18,Kochi,COVID-19,6,0
+2020-05-25,Kochi,COVID-19,16,0
+2020-06-01,Kochi,COVID-19,26,0
+2020-06-08,Kochi,COVID-19,32,0
+2020-06-15,Kochi,COVID-19,56,0
+2020-06-22,Kochi,COVID-19,75,0
+2020-06-29,Kochi,COVID-19,78,0
+2020-07-06,Kochi,COVID-19,191,2
+2020-07-13,Kochi,COVID-19,471,1
+2020-07-20,Kochi,COVID-19,553,2
+2020-07-27,Kochi,COVID-19,521,6
+2020-08-03,Kochi,COVID-19,671,4
+2020-08-10,Kochi,COVID-19,813,9
+2020-08-17,Kochi,COVID-19,1180,6
+2020-08-24,Kochi,COVID-19,1235,1
+2020-08-31,Kochi,COVID-19,1412,5
+2020-09-07,Kochi,COVID-19,1760,11
+2020-09-14,Kochi,COVID-19,2432,6
+2020-09-21,Kochi,COVID-19,4227,7
+2020-09-28,Kochi,COVID-19,6305,12
+2020-10-05,Kochi,COVID-19,6464,18
+2020-10-12,Kochi,COVID-19,5962,17
+2020-10-19,Kochi,COVID-19,6221,25
+2020-10-26,Kochi,COVID-19,6055,20
+2020-11-02,Kochi,COVID-19,5673,24
+2020-11-09,Kochi,COVID-19,4587,11
+2020-11-16,Kochi,COVID-19,4047,15
+2020-11-23,Kochi,COVID-19,3862,22
+2020-11-30,Kochi,COVID-19,3619,23
+2020-12-07,Kochi,COVID-19,3728,19
+2020-12-14,Kochi,COVID-19,4395,15
+2020-12-21,Kochi,COVID-19,4154,23
+2020-12-28,Kochi,COVID-19,4727,17
+2021-01-04,Kochi,COVID-19,5083,20
+2021-01-11,Kochi,COVID-19,5525,17
+2021-01-18,Kochi,COVID-19,6318,9
+2021-01-25,Kochi,COVID-19,5483,16
+2021-02-01,Kochi,COVID-19,5053,13
+2021-02-08,Kochi,COVID-19,4263,10
+2021-02-15,Kochi,COVID-19,3777,8
+2021-02-22,Kochi,COVID-19,2710,9
+2021-03-01,Kochi,COVID-19,1802,8
+2021-03-08,Kochi,COVID-19,1336,2
+2021-03-15,Kochi,COVID-19,1363,14
+2021-03-22,Kochi,COVID-19,1355,6
+2021-03-29,Kochi,COVID-19,2024,7
+2021-04-05,Kochi,COVID-19,4387,7
+2021-04-12,Kochi,COVID-19,10847,12
+2021-04-19,Kochi,COVID-19,25705,12
+2021-04-26,Kochi,COVID-19,30587,11
+2021-05-03,Kochi,COVID-19,37005,35
+2021-05-10,Kochi,COVID-19,29537,60
+2021-05-17,Kochi,COVID-19,22594,92
+2021-05-24,Kochi,COVID-19,17991,173
+2021-05-31,Kochi,COVID-19,12821,79
+2021-06-07,Kochi,COVID-19,10747,126
+2021-06-14,Kochi,COVID-19,10127,111
+2021-06-21,Kochi,COVID-19,9213,79
+2021-06-28,Kochi,COVID-19,8211,63
+2021-07-05,Kochi,COVID-19,9113,130
+2021-07-12,Kochi,COVID-19,10451,118
+2021-07-19,Kochi,COVID-19,12174,71
+2021-07-26,Kochi,COVID-19,14885,64
+2021-08-02,Kochi,COVID-19,15604,93
+2021-08-09,Kochi,COVID-19,15941,73
+2021-08-16,Kochi,COVID-19,14924,88
+2021-08-23,Kochi,COVID-19,23247,77
+2021-08-30,Kochi,COVID-19,23761,84
+2021-09-06,Kochi,COVID-19,20105,110
+2021-09-13,Kochi,COVID-19,16712,95
+2021-09-20,Kochi,COVID-19,16090,97
+2021-09-27,Kochi,COVID-19,11965,70
+2021-10-04,Kochi,COVID-19,10261,68
+2021-10-11,Kochi,COVID-19,8747,67
+2021-10-18,Kochi,COVID-19,9728,187
+2021-10-25,Kochi,COVID-19,7647,742
+2020-04-27,Kolkata,COVID-19,451,87
+2020-05-04,Kolkata,COVID-19,313,39
+2020-05-11,Kolkata,COVID-19,363,34
+2020-05-18,Kolkata,COVID-19,354,20
+2020-05-25,Kolkata,COVID-19,460,29
+2020-06-01,Kolkata,COVID-19,633,45
+2020-06-08,Kolkata,COVID-19,914,39
+2020-06-15,Kolkata,COVID-19,981,36
+2020-06-22,Kolkata,COVID-19,920,37
+2020-06-29,Kolkata,COVID-19,1535,52
+2020-07-06,Kolkata,COVID-19,2500,81
+2020-07-13,Kolkata,COVID-19,3736,77
+2020-07-20,Kolkata,COVID-19,4857,110
+2020-07-27,Kolkata,COVID-19,4861,113
+2020-08-03,Kolkata,COVID-19,4794,149
+2020-08-10,Kolkata,COVID-19,4463,122
+2020-08-17,Kolkata,COVID-19,3938,104
+2020-08-24,Kolkata,COVID-19,3456,106
+2020-08-31,Kolkata,COVID-19,3371,96
+2020-09-07,Kolkata,COVID-19,3504,97
+2020-09-14,Kolkata,COVID-19,3539,108
+2020-09-21,Kolkata,COVID-19,4304,88
+2020-09-28,Kolkata,COVID-19,4766,98
+2020-10-05,Kolkata,COVID-19,5246,110
+2020-10-12,Kolkata,COVID-19,5401,107
+2020-10-19,Kolkata,COVID-19,6072,127
+2020-10-26,Kolkata,COVID-19,6266,111
+2020-11-02,Kolkata,COVID-19,6018,101
+2020-11-09,Kolkata,COVID-19,5824,98
+2020-11-16,Kolkata,COVID-19,5885,84
+2020-11-23,Kolkata,COVID-19,6088,91
+2020-11-30,Kolkata,COVID-19,5558,79
+2020-12-07,Kolkata,COVID-19,4687,107
+2020-12-14,Kolkata,COVID-19,3579,81
+2020-12-21,Kolkata,COVID-19,2416,66
+2020-12-28,Kolkata,COVID-19,1773,43
+2021-01-04,Kolkata,COVID-19,1518,41
+2021-01-11,Kolkata,COVID-19,1194,31
+2021-01-18,Kolkata,COVID-19,645,16
+2021-01-25,Kolkata,COVID-19,477,14
+2021-02-01,Kolkata,COVID-19,336,7
+2021-02-08,Kolkata,COVID-19,367,9
+2021-02-15,Kolkata,COVID-19,397,6
+2021-02-22,Kolkata,COVID-19,475,5
+2021-03-01,Kolkata,COVID-19,503,1
+2021-03-08,Kolkata,COVID-19,573,5
+2021-03-15,Kolkata,COVID-19,769,5
+2021-03-22,Kolkata,COVID-19,1429,8
+2021-03-29,Kolkata,COVID-19,2944,10
+2021-04-05,Kolkata,COVID-19,5719,23
+2021-04-12,Kolkata,COVID-19,11641,53
+2021-04-19,Kolkata,COVID-19,19233,107
+2021-04-26,Kolkata,COVID-19,27047,165
+2021-05-03,Kolkata,COVID-19,27606,200
+2021-05-10,Kolkata,COVID-19,27191,251
+2021-05-17,Kolkata,COVID-19,24659,262
+2021-05-24,Kolkata,COVID-19,15389,237
+2021-05-31,Kolkata,COVID-19,6712,194
+2021-06-07,Kolkata,COVID-19,3419,134
+2021-06-14,Kolkata,COVID-19,2175,83
+2021-06-21,Kolkata,COVID-19,1233,55
+2021-06-28,Kolkata,COVID-19,933,38
+2021-07-05,Kolkata,COVID-19,536,16
+2021-07-12,Kolkata,COVID-19,527,9
+2021-07-19,Kolkata,COVID-19,408,9
+2021-07-26,Kolkata,COVID-19,454,8
+2021-08-02,Kolkata,COVID-19,481,6
+2021-08-09,Kolkata,COVID-19,507,8
+2021-08-16,Kolkata,COVID-19,501,7
+2021-08-23,Kolkata,COVID-19,687,8
+2021-08-30,Kolkata,COVID-19,768,12
+2021-09-06,Kolkata,COVID-19,829,8
+2021-09-13,Kolkata,COVID-19,861,15
+2021-09-20,Kolkata,COVID-19,863,16
+2021-09-27,Kolkata,COVID-19,941,20
+2021-10-04,Kolkata,COVID-19,1061,17
+2021-10-11,Kolkata,COVID-19,1044,16
+2021-10-18,Kolkata,COVID-19,1636,20
+2021-10-25,Kolkata,COVID-19,1843,25
+2020-04-27,Kozhikode,COVID-19,0,0
+2020-05-04,Kozhikode,COVID-19,0,0
+2020-05-11,Kozhikode,COVID-19,9,0
+2020-05-18,Kozhikode,COVID-19,13,0
+2020-05-25,Kozhikode,COVID-19,20,0
+2020-06-01,Kozhikode,COVID-19,36,1
+2020-06-08,Kozhikode,COVID-19,55,0
+2020-06-15,Kozhikode,COVID-19,49,0
+2020-06-22,Kozhikode,COVID-19,43,0
+2020-06-29,Kozhikode,COVID-19,68,1
+2020-07-06,Kozhikode,COVID-19,86,0
+2020-07-13,Kozhikode,COVID-19,261,0
+2020-07-20,Kozhikode,COVID-19,472,3
+2020-07-27,Kozhikode,COVID-19,473,3
+2020-08-03,Kozhikode,COVID-19,734,5
+2020-08-10,Kozhikode,COVID-19,783,2
+2020-08-17,Kozhikode,COVID-19,910,10
+2020-08-24,Kozhikode,COVID-19,1424,4
+2020-08-31,Kozhikode,COVID-19,1282,4
+2020-09-07,Kozhikode,COVID-19,1886,9
+2020-09-14,Kozhikode,COVID-19,3007,5
+2020-09-21,Kozhikode,COVID-19,4487,18
+2020-09-28,Kozhikode,COVID-19,7020,11
+2020-10-05,Kozhikode,COVID-19,7389,12
+2020-10-12,Kozhikode,COVID-19,6779,23
+2020-10-19,Kozhikode,COVID-19,6058,11
+2020-10-26,Kozhikode,COVID-19,5379,14
+2020-11-02,Kozhikode,COVID-19,5506,12
+2020-11-09,Kozhikode,COVID-19,4895,9
+2020-11-16,Kozhikode,COVID-19,4445,19
+2020-11-23,Kozhikode,COVID-19,4513,10
+2020-11-30,Kozhikode,COVID-19,4300,30
+2020-12-07,Kozhikode,COVID-19,4069,19
+2020-12-14,Kozhikode,COVID-19,3823,32
+2020-12-21,Kozhikode,COVID-19,3917,19
+2020-12-28,Kozhikode,COVID-19,3623,16
+2021-01-04,Kozhikode,COVID-19,3742,18
+2021-01-11,Kozhikode,COVID-19,4290,29
+2021-01-18,Kozhikode,COVID-19,4532,19
+2021-01-25,Kozhikode,COVID-19,4429,23
+2021-02-01,Kozhikode,COVID-19,4415,20
+2021-02-08,Kozhikode,COVID-19,3893,13
+2021-02-15,Kozhikode,COVID-19,3503,12
+2021-02-22,Kozhikode,COVID-19,3057,12
+2021-03-01,Kozhikode,COVID-19,2507,12
+2021-03-08,Kozhikode,COVID-19,1922,15
+2021-03-15,Kozhikode,COVID-19,1636,14
+2021-03-22,Kozhikode,COVID-19,1899,7
+2021-03-29,Kozhikode,COVID-19,2687,19
+2021-04-05,Kozhikode,COVID-19,4542,19
+2021-04-12,Kozhikode,COVID-19,9661,21
+2021-04-19,Kozhikode,COVID-19,22084,31
+2021-04-26,Kozhikode,COVID-19,32280,46
+2021-05-03,Kozhikode,COVID-19,31573,54
+2021-05-10,Kozhikode,COVID-19,22345,78
+2021-05-17,Kozhikode,COVID-19,15111,119
+2021-05-24,Kozhikode,COVID-19,10806,88
+2021-05-31,Kozhikode,COVID-19,8503,86
+2021-06-07,Kozhikode,COVID-19,6966,106
+2021-06-14,Kozhikode,COVID-19,6017,61
+2021-06-21,Kozhikode,COVID-19,6438,52
+2021-06-28,Kozhikode,COVID-19,8240,102
+2021-07-05,Kozhikode,COVID-19,10036,69
+2021-07-12,Kozhikode,COVID-19,11406,83
+2021-07-19,Kozhikode,COVID-19,12949,82
+2021-07-26,Kozhikode,COVID-19,15697,110
+2021-08-02,Kozhikode,COVID-19,15919,102
+2021-08-09,Kozhikode,COVID-19,16418,106
+2021-08-16,Kozhikode,COVID-19,15383,109
+2021-08-23,Kozhikode,COVID-19,21851,110
+2021-08-30,Kozhikode,COVID-19,21424,125
+2021-09-06,Kozhikode,COVID-19,16640,156
+2021-09-13,Kozhikode,COVID-19,12629,112
+2021-09-20,Kozhikode,COVID-19,10447,94
+2021-09-27,Kozhikode,COVID-19,8360,76
+2021-10-04,Kozhikode,COVID-19,6688,60
+2021-10-11,Kozhikode,COVID-19,5631,26
+2021-10-18,Kozhikode,COVID-19,5566,63
+2021-10-25,Kozhikode,COVID-19,5386,513
+2020-04-27,Lucknow,COVID-19,32,0
+2020-05-04,Lucknow,COVID-19,24,0
+2020-05-11,Lucknow,COVID-19,45,0
+2020-05-18,Lucknow,COVID-19,32,1
+2020-05-25,Lucknow,COVID-19,59,1
+2020-06-01,Lucknow,COVID-19,66,2
+2020-06-08,Lucknow,COVID-19,144,4
+2020-06-15,Lucknow,COVID-19,217,3
+2020-06-22,Lucknow,COVID-19,273,6
+2020-06-29,Lucknow,COVID-19,338,6
+2020-07-06,Lucknow,COVID-19,957,6
+2020-07-13,Lucknow,COVID-19,1628,17
+2020-07-20,Lucknow,COVID-19,2298,27
+2020-07-27,Lucknow,COVID-19,2379,41
+2020-08-03,Lucknow,COVID-19,4074,32
+2020-08-10,Lucknow,COVID-19,4712,64
+2020-08-17,Lucknow,COVID-19,4373,75
+2020-08-24,Lucknow,COVID-19,5011,60
+2020-08-31,Lucknow,COVID-19,5643,91
+2020-09-07,Lucknow,COVID-19,6689,79
+2020-09-14,Lucknow,COVID-19,6951,75
+2020-09-21,Lucknow,COVID-19,5059,84
+2020-09-28,Lucknow,COVID-19,3714,56
+2020-10-05,Lucknow,COVID-19,2804,45
+2020-10-12,Lucknow,COVID-19,2095,42
+2020-10-19,Lucknow,COVID-19,1990,39
+2020-10-26,Lucknow,COVID-19,1714,29
+2020-11-02,Lucknow,COVID-19,1802,30
+2020-11-09,Lucknow,COVID-19,1768,21
+2020-11-16,Lucknow,COVID-19,2157,26
+2020-11-23,Lucknow,COVID-19,2224,28
+2020-11-30,Lucknow,COVID-19,1928,38
+2020-12-07,Lucknow,COVID-19,1631,27
+2020-12-14,Lucknow,COVID-19,1482,26
+2020-12-21,Lucknow,COVID-19,1152,22
+2020-12-28,Lucknow,COVID-19,1234,12
+2021-01-04,Lucknow,COVID-19,974,17
+2021-01-11,Lucknow,COVID-19,833,21
+2021-01-18,Lucknow,COVID-19,396,11
+2021-01-25,Lucknow,COVID-19,283,14
+2021-02-01,Lucknow,COVID-19,170,3
+2021-02-08,Lucknow,COVID-19,136,5
+2021-02-15,Lucknow,COVID-19,73,0
+2021-02-22,Lucknow,COVID-19,117,0
+2021-03-01,Lucknow,COVID-19,110,1
+2021-03-08,Lucknow,COVID-19,147,2
+2021-03-15,Lucknow,COVID-19,553,3
+2021-03-22,Lucknow,COVID-19,1890,10
+2021-03-29,Lucknow,COVID-19,5365,34
+2021-04-05,Lucknow,COVID-19,17472,96
+2021-04-12,Lucknow,COVID-19,38010,171
+2021-04-19,Lucknow,COVID-19,38437,151
+2021-04-26,Lucknow,COVID-19,27488,204
+2021-05-03,Lucknow,COVID-19,16005,230
+2021-05-10,Lucknow,COVID-19,6392,158
+2021-05-17,Lucknow,COVID-19,2739,133
+2021-05-24,Lucknow,COVID-19,1065,53
+2021-05-31,Lucknow,COVID-19,257,66
+2021-06-07,Lucknow,COVID-19,306,0
+2021-06-14,Lucknow,COVID-19,144,60
+2021-06-21,Lucknow,COVID-19,8,80
+2021-06-28,Lucknow,COVID-19,97,14
+2021-07-05,Lucknow,COVID-19,87,0
+2021-07-12,Lucknow,COVID-19,71,0
+2021-07-19,Lucknow,COVID-19,37,0
+2021-07-26,Lucknow,COVID-19,22,0
+2021-08-02,Lucknow,COVID-19,63,0
+2021-08-09,Lucknow,COVID-19,19,0
+2021-08-16,Lucknow,COVID-19,13,0
+2021-08-23,Lucknow,COVID-19,18,0
+2021-08-30,Lucknow,COVID-19,21,0
+2021-09-06,Lucknow,COVID-19,10,0
+2021-09-13,Lucknow,COVID-19,19,0
+2021-09-20,Lucknow,COVID-19,17,0
+2021-09-27,Lucknow,COVID-19,15,0
+2021-10-04,Lucknow,COVID-19,24,0
+2021-10-11,Lucknow,COVID-19,15,0
+2021-10-18,Lucknow,COVID-19,18,0
+2021-10-25,Lucknow,COVID-19,10,0
+2020-04-27,Ludhiana,COVID-19,93,0
+2020-05-04,Ludhiana,COVID-19,14,2
+2020-05-11,Ludhiana,COVID-19,19,1
+2020-05-18,Ludhiana,COVID-19,29,0
+2020-05-25,Ludhiana,COVID-19,16,2
+2020-06-01,Ludhiana,COVID-19,53,1
+2020-06-08,Ludhiana,COVID-19,112,0
+2020-06-15,Ludhiana,COVID-19,196,4
+2020-06-22,Ludhiana,COVID-19,231,6
+2020-06-29,Ludhiana,COVID-19,298,4
+2020-07-06,Ludhiana,COVID-19,297,7
+2020-07-13,Ludhiana,COVID-19,467,15
+2020-07-20,Ludhiana,COVID-19,572,13
+2020-07-27,Ludhiana,COVID-19,1109,48
+2020-08-03,Ludhiana,COVID-19,1679,66
+2020-08-10,Ludhiana,COVID-19,1671,69
+2020-08-17,Ludhiana,COVID-19,2296,71
+2020-08-24,Ludhiana,COVID-19,1607,82
+2020-08-31,Ludhiana,COVID-19,1086,104
+2020-09-07,Ludhiana,COVID-19,1636,78
+2020-09-14,Ludhiana,COVID-19,2740,86
+2020-09-21,Ludhiana,COVID-19,1238,54
+2020-09-28,Ludhiana,COVID-19,1025,53
+2020-10-05,Ludhiana,COVID-19,672,29
+2020-10-12,Ludhiana,COVID-19,499,20
+2020-10-19,Ludhiana,COVID-19,349,10
+2020-10-26,Ludhiana,COVID-19,338,11
+2020-11-02,Ludhiana,COVID-19,435,8
+2020-11-09,Ludhiana,COVID-19,605,13
+2020-11-16,Ludhiana,COVID-19,644,21
+2020-11-23,Ludhiana,COVID-19,690,23
+2020-11-30,Ludhiana,COVID-19,718,11
+2020-12-07,Ludhiana,COVID-19,491,20
+2020-12-14,Ludhiana,COVID-19,435,13
+2020-12-21,Ludhiana,COVID-19,271,9
+2020-12-28,Ludhiana,COVID-19,221,10
+2021-01-04,Ludhiana,COVID-19,231,4
+2021-01-11,Ludhiana,COVID-19,196,9
+2021-01-18,Ludhiana,COVID-19,232,11
+2021-01-25,Ludhiana,COVID-19,268,9
+2021-02-01,Ludhiana,COVID-19,266,5
+2021-02-08,Ludhiana,COVID-19,277,7
+2021-02-15,Ludhiana,COVID-19,324,5
+2021-02-22,Ludhiana,COVID-19,452,11
+2021-03-01,Ludhiana,COVID-19,716,7
+2021-03-08,Ludhiana,COVID-19,1001,14
+2021-03-15,Ludhiana,COVID-19,1892,33
+2021-03-22,Ludhiana,COVID-19,2685,35
+2021-03-29,Ludhiana,COVID-19,2573,51
+2021-04-05,Ludhiana,COVID-19,2988,38
+2021-04-12,Ludhiana,COVID-19,4092,36
+2021-04-19,Ludhiana,COVID-19,6540,56
+2021-04-26,Ludhiana,COVID-19,7987,111
+2021-05-03,Ludhiana,COVID-19,9405,140
+2021-05-10,Ludhiana,COVID-19,8800,170
+2021-05-17,Ludhiana,COVID-19,5223,154
+2021-05-24,Ludhiana,COVID-19,2874,117
+2021-05-31,Ludhiana,COVID-19,1562,38
+2021-06-07,Ludhiana,COVID-19,811,34
+2021-06-14,Ludhiana,COVID-19,373,13
+2021-06-21,Ludhiana,COVID-19,252,7
+2021-06-28,Ludhiana,COVID-19,148,5
+2021-07-05,Ludhiana,COVID-19,109,2
+2021-07-12,Ludhiana,COVID-19,83,3
+2021-07-19,Ludhiana,COVID-19,35,0
+2021-07-26,Ludhiana,COVID-19,37,0
+2021-08-02,Ludhiana,COVID-19,47,2
+2021-08-09,Ludhiana,COVID-19,75,0
+2021-08-16,Ludhiana,COVID-19,32,0
+2021-08-23,Ludhiana,COVID-19,5,2
+2021-08-30,Ludhiana,COVID-19,22,0
+2021-09-06,Ludhiana,COVID-19,23,1
+2021-09-13,Ludhiana,COVID-19,16,2
+2021-09-20,Ludhiana,COVID-19,14,1
+2021-09-27,Ludhiana,COVID-19,8,1
+2021-10-04,Ludhiana,COVID-19,14,1
+2021-10-11,Ludhiana,COVID-19,15,1
+2021-10-18,Ludhiana,COVID-19,19,1
+2021-10-25,Ludhiana,COVID-19,16,1
+2020-04-27,Madurai,COVID-19,15,0
+2020-05-04,Madurai,COVID-19,28,0
+2020-05-11,Madurai,COVID-19,42,0
+2020-05-18,Madurai,COVID-19,72,0
+2020-05-25,Madurai,COVID-19,46,1
+2020-06-01,Madurai,COVID-19,34,0
+2020-06-08,Madurai,COVID-19,114,1
+2020-06-15,Madurai,COVID-19,279,4
+2020-06-22,Madurai,COVID-19,1290,17
+2020-06-29,Madurai,COVID-19,2090,37
+2020-07-06,Madurai,COVID-19,1993,54
+2020-07-13,Madurai,COVID-19,2173,39
+2020-07-20,Madurai,COVID-19,1554,55
+2020-07-27,Madurai,COVID-19,1547,43
+2020-08-03,Madurai,COVID-19,653,35
+2020-08-10,Madurai,COVID-19,759,33
+2020-08-17,Madurai,COVID-19,669,14
+2020-08-24,Madurai,COVID-19,597,22
+2020-08-31,Madurai,COVID-19,745,9
+2020-09-07,Madurai,COVID-19,535,9
+2020-09-14,Madurai,COVID-19,568,3
+2020-09-21,Madurai,COVID-19,481,8
+2020-09-28,Madurai,COVID-19,555,7
+2020-10-05,Madurai,COVID-19,572,5
+2020-10-12,Madurai,COVID-19,532,7
+2020-10-19,Madurai,COVID-19,430,9
+2020-10-26,Madurai,COVID-19,330,5
+2020-11-02,Madurai,COVID-19,273,5
+2020-11-09,Madurai,COVID-19,267,5
+2020-11-16,Madurai,COVID-19,191,7
+2020-11-23,Madurai,COVID-19,182,3
+2020-11-30,Madurai,COVID-19,180,2
+2020-12-07,Madurai,COVID-19,248,3
+2020-12-14,Madurai,COVID-19,183,4
+2020-12-21,Madurai,COVID-19,150,2
+2020-12-28,Madurai,COVID-19,140,3
+2021-01-04,Madurai,COVID-19,125,2
+2021-01-11,Madurai,COVID-19,99,0
+2021-01-18,Madurai,COVID-19,107,2
+2021-01-25,Madurai,COVID-19,80,0
+2021-02-01,Madurai,COVID-19,81,2
+2021-02-08,Madurai,COVID-19,73,1
+2021-02-15,Madurai,COVID-19,36,0
+2021-02-22,Madurai,COVID-19,48,0
+2021-03-01,Madurai,COVID-19,53,0
+2021-03-08,Madurai,COVID-19,66,1
+2021-03-15,Madurai,COVID-19,107,1
+2021-03-22,Madurai,COVID-19,224,2
+2021-03-29,Madurai,COVID-19,395,3
+2021-04-05,Madurai,COVID-19,900,4
+2021-04-12,Madurai,COVID-19,1574,7
+2021-04-19,Madurai,COVID-19,3376,18
+2021-04-26,Madurai,COVID-19,4462,28
+2021-05-03,Madurai,COVID-19,6620,69
+2021-05-10,Madurai,COVID-19,8141,81
+2021-05-17,Madurai,COVID-19,8567,124
+2021-05-24,Madurai,COVID-19,8481,90
+2021-05-31,Madurai,COVID-19,3723,86
+2021-06-07,Madurai,COVID-19,2167,55
+2021-06-14,Madurai,COVID-19,1202,39
+2021-06-21,Madurai,COVID-19,767,16
+2021-06-28,Madurai,COVID-19,544,36
+2021-07-05,Madurai,COVID-19,383,20
+2021-07-12,Madurai,COVID-19,206,0
+2021-07-19,Madurai,COVID-19,178,2
+2021-07-26,Madurai,COVID-19,139,3
+2021-08-02,Madurai,COVID-19,156,2
+2021-08-09,Madurai,COVID-19,125,1
+2021-08-16,Madurai,COVID-19,87,1
+2021-08-23,Madurai,COVID-19,85,5
+2021-08-30,Madurai,COVID-19,100,3
+2021-09-06,Madurai,COVID-19,113,2
+2021-09-13,Madurai,COVID-19,127,4
+2021-09-20,Madurai,COVID-19,193,1
+2021-09-27,Madurai,COVID-19,185,0
+2021-10-04,Madurai,COVID-19,160,3
+2021-10-11,Madurai,COVID-19,132,2
+2021-10-18,Madurai,COVID-19,137,0
+2021-10-25,Madurai,COVID-19,99,3
+2020-04-27,Mumbai,COVID-19,3393,139
+2020-05-04,Mumbai,COVID-19,4939,165
+2020-05-11,Mumbai,COVID-19,6411,226
+2020-05-18,Mumbai,COVID-19,10392,254
+2020-05-25,Mumbai,COVID-19,9144,291
+2020-06-01,Mumbai,COVID-19,9088,359
+2020-06-08,Mumbai,COVID-19,9452,544
+2020-06-15,Mumbai,COVID-19,8262,1489
+2020-06-22,Mumbai,COVID-19,9051,700
+2020-06-29,Mumbai,COVID-19,8985,528
+2020-07-06,Mumbai,COVID-19,8464,389
+2020-07-13,Mumbai,COVID-19,8400,426
+2020-07-20,Mumbai,COVID-19,7773,379
+2020-07-27,Mumbai,COVID-19,7275,354
+2020-08-03,Mumbai,COVID-19,6946,352
+2020-08-10,Mumbai,COVID-19,5344,334
+2020-08-17,Mumbai,COVID-19,7627,289
+2020-08-24,Mumbai,COVID-19,8273,204
+2020-08-31,Mumbai,COVID-19,10996,243
+2020-09-07,Mumbai,COVID-19,14119,281
+2020-09-14,Mumbai,COVID-19,14698,319
+2020-09-21,Mumbai,COVID-19,14407,325
+2020-09-28,Mumbai,COVID-19,14806,314
+2020-10-05,Mumbai,COVID-19,15794,325
+2020-10-12,Mumbai,COVID-19,12489,352
+2020-10-19,Mumbai,COVID-19,9346,320
+2020-10-26,Mumbai,COVID-19,7124,213
+2020-11-02,Mumbai,COVID-19,6140,127
+2020-11-09,Mumbai,COVID-19,5165,128
+2020-11-16,Mumbai,COVID-19,6004,102
+2020-11-23,Mumbai,COVID-19,7107,190
+2020-11-30,Mumbai,COVID-19,3232,31
+2020-12-07,Mumbai,COVID-19,4583,81
+2020-12-14,Mumbai,COVID-19,0,19
+2020-12-21,Mumbai,COVID-19,4064,80
+2020-12-28,Mumbai,COVID-19,4327,59
+2021-01-04,Mumbai,COVID-19,3651,51
+2021-01-11,Mumbai,COVID-19,3865,58
+2021-01-18,Mumbai,COVID-19,3293,60
+2021-01-25,Mumbai,COVID-19,2925,52
+2021-02-01,Mumbai,COVID-19,2906,36
+2021-02-08,Mumbai,COVID-19,2195,27
+2021-02-15,Mumbai,COVID-19,5052,27
+2021-02-22,Mumbai,COVID-19,6789,29
+2021-03-01,Mumbai,COVID-19,7652,29
+2021-03-08,Mumbai,COVID-19,10393,31
+2021-03-15,Mumbai,COVID-19,18713,51
+2021-03-22,Mumbai,COVID-19,36049,67
+2021-03-29,Mumbai,COVID-19,53957,126
+2021-04-05,Mumbai,COVID-19,67817,244
+2021-04-12,Mumbai,COVID-19,58988,331
+2021-04-19,Mumbai,COVID-19,48158,436
+2021-04-26,Mumbai,COVID-19,28353,504
+2021-05-03,Mumbai,COVID-19,19633,487
+2021-05-10,Mumbai,COVID-19,12200,443
+2021-05-17,Mumbai,COVID-19,9080,341
+2021-05-24,Mumbai,COVID-19,7712,232
+2021-05-31,Mumbai,COVID-19,6021,174
+2021-06-07,Mumbai,COVID-19,5017,212
+2021-06-14,Mumbai,COVID-19,4353,115
+2021-06-21,Mumbai,COVID-19,336,98
+2021-06-28,Mumbai,COVID-19,4326,148
+2021-07-05,Mumbai,COVID-19,3019,83
+2021-07-12,Mumbai,COVID-19,3464,75
+2021-07-19,Mumbai,COVID-19,2960,135
+2021-07-26,Mumbai,COVID-19,989,62
+2021-08-02,Mumbai,COVID-19,2390,52
+2021-08-09,Mumbai,COVID-19,1834,30
+2021-08-16,Mumbai,COVID-19,1833,0
+2021-08-23,Mumbai,COVID-19,2335,27
+2021-08-30,Mumbai,COVID-19,2842,19
+2021-09-06,Mumbai,COVID-19,0,29
+2021-09-13,Mumbai,COVID-19,3046,31
+2021-09-20,Mumbai,COVID-19,3136,31
+2021-09-27,Mumbai,COVID-19,3152,41
+2021-10-04,Mumbai,COVID-19,4251,33
+2021-10-11,Mumbai,COVID-19,3019,22
+2021-10-18,Mumbai,COVID-19,2848,33
+2021-10-25,Mumbai,COVID-19,2242,34
+2020-04-27,Mysuru,COVID-19,1,0
+2020-05-04,Mysuru,COVID-19,0,0
+2020-05-11,Mysuru,COVID-19,0,0
+2020-05-18,Mysuru,COVID-19,2,0
+2020-05-25,Mysuru,COVID-19,4,0
+2020-06-01,Mysuru,COVID-19,3,0
+2020-06-08,Mysuru,COVID-19,17,0
+2020-06-15,Mysuru,COVID-19,53,0
+2020-06-22,Mysuru,COVID-19,86,2
+2020-06-29,Mysuru,COVID-19,181,3
+2020-07-06,Mysuru,COVID-19,381,26
+2020-07-13,Mysuru,COVID-19,809,39
+2020-07-20,Mysuru,COVID-19,1243,42
+2020-07-27,Mysuru,COVID-19,1953,49
+2020-08-03,Mysuru,COVID-19,2491,74
+2020-08-10,Mysuru,COVID-19,3224,69
+2020-08-17,Mysuru,COVID-19,1861,16
+2020-08-24,Mysuru,COVID-19,5148,118
+2020-08-31,Mysuru,COVID-19,4536,65
+2020-09-07,Mysuru,COVID-19,3671,88
+2020-09-14,Mysuru,COVID-19,4033,100
+2020-09-21,Mysuru,COVID-19,3516,31
+2020-09-28,Mysuru,COVID-19,4028,88
+2020-10-05,Mysuru,COVID-19,4736,76
+2020-10-12,Mysuru,COVID-19,2978,37
+2020-10-19,Mysuru,COVID-19,1663,24
+2020-10-26,Mysuru,COVID-19,1126,12
+2020-11-02,Mysuru,COVID-19,924,15
+2020-11-09,Mysuru,COVID-19,729,7
+2020-11-16,Mysuru,COVID-19,539,8
+2020-11-23,Mysuru,COVID-19,614,10
+2020-11-30,Mysuru,COVID-19,408,2
+2020-12-07,Mysuru,COVID-19,368,3
+2020-12-14,Mysuru,COVID-19,394,2
+2020-12-21,Mysuru,COVID-19,419,4
+2020-12-28,Mysuru,COVID-19,315,7
+2021-01-04,Mysuru,COVID-19,251,2
+2021-01-11,Mysuru,COVID-19,212,3
+2021-01-18,Mysuru,COVID-19,225,1
+2021-01-25,Mysuru,COVID-19,206,3
+2021-02-01,Mysuru,COVID-19,141,1
+2021-02-08,Mysuru,COVID-19,207,0
+2021-02-15,Mysuru,COVID-19,129,2
+2021-02-22,Mysuru,COVID-19,185,1
+2021-03-01,Mysuru,COVID-19,105,4
+2021-03-08,Mysuru,COVID-19,243,2
+2021-03-15,Mysuru,COVID-19,366,5
+2021-03-22,Mysuru,COVID-19,636,8
+2021-03-29,Mysuru,COVID-19,1077,12
+2021-04-05,Mysuru,COVID-19,1687,22
+2021-04-12,Mysuru,COVID-19,3540,31
+2021-04-19,Mysuru,COVID-19,4941,39
+2021-04-26,Mysuru,COVID-19,15362,67
+2021-05-03,Mysuru,COVID-19,16693,107
+2021-05-10,Mysuru,COVID-19,13380,78
+2021-05-17,Mysuru,COVID-19,14608,91
+2021-05-24,Mysuru,COVID-19,14909,115
+2021-05-31,Mysuru,COVID-19,9241,111
+2021-06-07,Mysuru,COVID-19,6911,137
+2021-06-14,Mysuru,COVID-19,4287,154
+2021-06-21,Mysuru,COVID-19,3427,132
+2021-06-28,Mysuru,COVID-19,2276,58
+2021-07-05,Mysuru,COVID-19,1990,34
+2021-07-12,Mysuru,COVID-19,1374,40
+2021-07-19,Mysuru,COVID-19,967,16
+2021-07-26,Mysuru,COVID-19,985,12
+2021-08-02,Mysuru,COVID-19,826,20
+2021-08-09,Mysuru,COVID-19,688,9
+2021-08-16,Mysuru,COVID-19,645,16
+2021-08-23,Mysuru,COVID-19,618,8
+2021-08-30,Mysuru,COVID-19,613,9
+2021-09-06,Mysuru,COVID-19,381,8
+2021-09-13,Mysuru,COVID-19,419,2
+2021-09-20,Mysuru,COVID-19,477,7
+2021-09-27,Mysuru,COVID-19,394,6
+2021-10-04,Mysuru,COVID-19,323,8
+2021-10-11,Mysuru,COVID-19,252,7
+2021-10-18,Mysuru,COVID-19,195,4
+2021-10-25,Mysuru,COVID-19,234,7
+2020-04-27,Nagpur,COVID-19,45,1
+2020-05-04,Nagpur,COVID-19,99,0
+2020-05-11,Nagpur,COVID-19,106,0
+2020-05-18,Nagpur,COVID-19,114,5
+2020-05-25,Nagpur,COVID-19,103,3
+2020-06-01,Nagpur,COVID-19,173,1
+2020-06-08,Nagpur,COVID-19,266,1
+2020-06-15,Nagpur,COVID-19,312,1
+2020-06-22,Nagpur,COVID-19,96,1
+2020-06-29,Nagpur,COVID-19,298,1
+2020-07-06,Nagpur,COVID-19,303,6
+2020-07-13,Nagpur,COVID-19,520,10
+2020-07-20,Nagpur,COVID-19,971,12
+2020-07-27,Nagpur,COVID-19,1919,34
+2020-08-03,Nagpur,COVID-19,3153,153
+2020-08-10,Nagpur,COVID-19,4979,130
+2020-08-17,Nagpur,COVID-19,6104,144
+2020-08-24,Nagpur,COVID-19,7573,211
+2020-08-31,Nagpur,COVID-19,10903,185
+2020-09-07,Nagpur,COVID-19,12741,456
+2020-09-14,Nagpur,COVID-19,13356,320
+2020-09-21,Nagpur,COVID-19,10584,285
+2020-09-28,Nagpur,COVID-19,6917,216
+2020-10-05,Nagpur,COVID-19,5155,153
+2020-10-12,Nagpur,COVID-19,9439,292
+2020-10-19,Nagpur,COVID-19,3705,68
+2020-10-26,Nagpur,COVID-19,2371,49
+2020-11-02,Nagpur,COVID-19,4440,84
+2020-11-09,Nagpur,COVID-19,1881,57
+2020-11-16,Nagpur,COVID-19,2233,41
+2020-11-23,Nagpur,COVID-19,2678,59
+2020-11-30,Nagpur,COVID-19,2962,61
+2020-12-07,Nagpur,COVID-19,2704,54
+2020-12-14,Nagpur,COVID-19,2237,40
+2020-12-21,Nagpur,COVID-19,2364,59
+2020-12-28,Nagpur,COVID-19,2625,28
+2021-01-04,Nagpur,COVID-19,3139,41
+2021-01-11,Nagpur,COVID-19,2424,36
+2021-01-18,Nagpur,COVID-19,1934,27
+2021-01-25,Nagpur,COVID-19,1851,34
+2021-02-01,Nagpur,COVID-19,1805,16
+2021-02-08,Nagpur,COVID-19,2628,52
+2021-02-15,Nagpur,COVID-19,4496,36
+2021-02-22,Nagpur,COVID-19,6937,57
+2021-03-01,Nagpur,COVID-19,8400,19
+2021-03-08,Nagpur,COVID-19,13397,44
+2021-03-15,Nagpur,COVID-19,22999,80
+2021-03-22,Nagpur,COVID-19,26067,129
+2021-03-29,Nagpur,COVID-19,23626,278
+2021-04-05,Nagpur,COVID-19,38019,247
+2021-04-12,Nagpur,COVID-19,47615,181
+2021-04-19,Nagpur,COVID-19,53575,332
+2021-04-26,Nagpur,COVID-19,48000,390
+2021-05-03,Nagpur,COVID-19,30966,403
+2021-05-10,Nagpur,COVID-19,14320,530
+2021-05-17,Nagpur,COVID-19,7650,241
+2021-05-24,Nagpur,COVID-19,3127,170
+2021-05-31,Nagpur,COVID-19,1583,505
+2021-06-07,Nagpur,COVID-19,1110,888
+2021-06-14,Nagpur,COVID-19,0,413
+2021-06-21,Nagpur,COVID-19,276,80
+2021-06-28,Nagpur,COVID-19,249,25
+2021-07-05,Nagpur,COVID-19,141,11
+2021-07-12,Nagpur,COVID-19,122,14
+2021-07-19,Nagpur,COVID-19,12,630
+2021-07-26,Nagpur,COVID-19,73,4
+2021-08-02,Nagpur,COVID-19,37,2
+2021-08-09,Nagpur,COVID-19,37,1
+2021-08-16,Nagpur,COVID-19,20,0
+2021-08-23,Nagpur,COVID-19,31,25
+2021-08-30,Nagpur,COVID-19,42,0
+2021-09-06,Nagpur,COVID-19,75,0
+2021-09-13,Nagpur,COVID-19,74,0
+2021-09-20,Nagpur,COVID-19,79,0
+2021-09-27,Nagpur,COVID-19,55,1
+2021-10-04,Nagpur,COVID-19,44,0
+2021-10-11,Nagpur,COVID-19,20,0
+2021-10-18,Nagpur,COVID-19,44,0
+2021-10-25,Nagpur,COVID-19,35,0
+2020-04-27,Patna,COVID-19,11,0
+2020-05-04,Patna,COVID-19,17,1
+2020-05-11,Patna,COVID-19,103,1
+2020-05-18,Patna,COVID-19,36,0
+2020-05-25,Patna,COVID-19,51,0
+2020-06-01,Patna,COVID-19,28,0
+2020-06-08,Patna,COVID-19,50,0
+2020-06-15,Patna,COVID-19,81,0
+2020-06-22,Patna,COVID-19,177,4
+2020-06-29,Patna,COVID-19,416,6
+2020-07-06,Patna,COVID-19,865,3
+2020-07-13,Patna,COVID-19,1828,13
+2020-07-20,Patna,COVID-19,2818,9
+2020-07-27,Patna,COVID-19,3310,8
+2020-08-03,Patna,COVID-19,3664,36
+2020-08-10,Patna,COVID-19,3133,20
+2020-08-17,Patna,COVID-19,2265,15
+2020-08-24,Patna,COVID-19,2003,45
+2020-08-31,Patna,COVID-19,1644,16
+2020-09-07,Patna,COVID-19,1460,11
+2020-09-14,Patna,COVID-19,1576,9
+2020-09-21,Patna,COVID-19,1687,6
+2020-09-28,Patna,COVID-19,1601,12
+2020-10-05,Patna,COVID-19,1871,14
+2020-10-12,Patna,COVID-19,1882,16
+2020-10-19,Patna,COVID-19,1927,14
+2020-10-26,Patna,COVID-19,1667,9
+2020-11-02,Patna,COVID-19,1473,11
+2020-11-09,Patna,COVID-19,1503,19
+2020-11-16,Patna,COVID-19,1292,14
+2020-11-23,Patna,COVID-19,1544,13
+2020-11-30,Patna,COVID-19,1397,11
+2020-12-07,Patna,COVID-19,1601,6
+2020-12-14,Patna,COVID-19,1600,18
+2020-12-21,Patna,COVID-19,1581,14
+2020-12-28,Patna,COVID-19,1266,7
+2021-01-04,Patna,COVID-19,1185,16
+2021-01-11,Patna,COVID-19,851,4
+2021-01-18,Patna,COVID-19,474,7
+2021-01-25,Patna,COVID-19,301,8
+2021-02-01,Patna,COVID-19,196,10
+2021-02-08,Patna,COVID-19,129,6
+2021-02-15,Patna,COVID-19,111,8
+2021-02-22,Patna,COVID-19,104,3
+2021-03-01,Patna,COVID-19,83,1
+2021-03-08,Patna,COVID-19,131,1
+2021-03-15,Patna,COVID-19,190,5
+2021-03-22,Patna,COVID-19,513,8
+2021-03-29,Patna,COVID-19,1433,8
+2021-04-05,Patna,COVID-19,5713,7
+2021-04-12,Patna,COVID-19,11650,38
+2021-04-19,Patna,COVID-19,17682,106
+2021-04-26,Patna,COVID-19,17758,170
+2021-05-03,Patna,COVID-19,17599,162
+2021-05-10,Patna,COVID-19,9324,113
+2021-05-17,Patna,COVID-19,7320,81
+2021-05-24,Patna,COVID-19,2220,58
+2021-05-31,Patna,COVID-19,910,18
+2021-06-07,Patna,COVID-19,380,1092
+2021-06-14,Patna,COVID-19,299,7
+2021-06-21,Patna,COVID-19,252,4
+2021-06-28,Patna,COVID-19,220,1
+2021-07-05,Patna,COVID-19,99,3
+2021-07-12,Patna,COVID-19,82,3
+2021-07-19,Patna,COVID-19,67,1
+2021-07-26,Patna,COVID-19,42,0
+2021-08-02,Patna,COVID-19,37,0
+2021-08-09,Patna,COVID-19,32,1
+2021-08-16,Patna,COVID-19,21,0
+2021-08-23,Patna,COVID-19,22,1
+2021-08-30,Patna,COVID-19,17,1
+2021-09-06,Patna,COVID-19,18,1
+2021-09-13,Patna,COVID-19,15,0
+2021-09-20,Patna,COVID-19,6,0
+2021-09-27,Patna,COVID-19,8,0
+2021-10-04,Patna,COVID-19,7,0
+2021-10-11,Patna,COVID-19,14,0
+2021-10-18,Patna,COVID-19,17,0
+2021-10-25,Patna,COVID-19,14,0
+2020-04-27,Pune,COVID-19,344,30
+2020-05-04,Pune,COVID-19,1283,49
+2020-05-11,Pune,COVID-19,1142,42
+2020-05-18,Pune,COVID-19,1861,66
+2020-05-25,Pune,COVID-19,2237,66
+2020-06-01,Pune,COVID-19,1786,77
+2020-06-08,Pune,COVID-19,2479,74
+2020-06-15,Pune,COVID-19,3697,121
+2020-06-22,Pune,COVID-19,4989,113
+2020-06-29,Pune,COVID-19,7272,158
+2020-07-06,Pune,COVID-19,10983,225
+2020-07-13,Pune,COVID-19,15499,262
+2020-07-20,Pune,COVID-19,21579,434
+2020-07-27,Pune,COVID-19,18708,433
+2020-08-03,Pune,COVID-19,18093,502
+2020-08-10,Pune,COVID-19,17602,465
+2020-08-17,Pune,COVID-19,19601,548
+2020-08-24,Pune,COVID-19,22967,319
+2020-08-31,Pune,COVID-19,26129,369
+2020-09-07,Pune,COVID-19,33537,384
+2020-09-14,Pune,COVID-19,28295,451
+2020-09-21,Pune,COVID-19,24399,406
+2020-09-28,Pune,COVID-19,17604,302
+2020-10-05,Pune,COVID-19,12636,276
+2020-10-12,Pune,COVID-19,7868,254
+2020-10-19,Pune,COVID-19,6214,102
+2020-10-26,Pune,COVID-19,4863,99
+2020-11-02,Pune,COVID-19,3864,357
+2020-11-09,Pune,COVID-19,3294,96
+2020-11-16,Pune,COVID-19,4556,133
+2020-11-23,Pune,COVID-19,6132,154
+2020-11-30,Pune,COVID-19,5346,128
+2020-12-07,Pune,COVID-19,4401,55
+2020-12-14,Pune,COVID-19,4645,56
+2020-12-21,Pune,COVID-19,3678,43
+2020-12-28,Pune,COVID-19,3637,45
+2021-01-04,Pune,COVID-19,4267,58
+2021-01-11,Pune,COVID-19,3618,37
+2021-01-18,Pune,COVID-19,3285,36
+2021-01-25,Pune,COVID-19,3077,66
+2021-02-01,Pune,COVID-19,2916,45
+2021-02-08,Pune,COVID-19,3228,0
+2021-02-15,Pune,COVID-19,5763,22
+2021-02-22,Pune,COVID-19,9395,28
+2021-03-01,Pune,COVID-19,11341,30
+2021-03-08,Pune,COVID-19,18400,52
+2021-03-15,Pune,COVID-19,31564,51
+2021-03-22,Pune,COVID-19,45329,85
+2021-03-29,Pune,COVID-19,60303,154
+2021-04-05,Pune,COVID-19,74828,172
+2021-04-12,Pune,COVID-19,74233,212
+2021-04-19,Pune,COVID-19,70826,202
+2021-04-26,Pune,COVID-19,68254,687
+2021-05-03,Pune,COVID-19,61225,342
+2021-05-10,Pune,COVID-19,47561,327
+2021-05-17,Pune,COVID-19,25483,1038
+2021-05-24,Pune,COVID-19,16941,999
+2021-05-31,Pune,COVID-19,10608,935
+2021-06-07,Pune,COVID-19,9026,1839
+2021-06-14,Pune,COVID-19,8413,986
+2021-06-21,Pune,COVID-19,7775,449
+2021-06-28,Pune,COVID-19,8610,261
+2021-07-05,Pune,COVID-19,7848,626
+2021-07-12,Pune,COVID-19,7394,141
+2021-07-19,Pune,COVID-19,7362,733
+2021-07-26,Pune,COVID-19,7240,116
+2021-08-02,Pune,COVID-19,6696,137
+2021-08-09,Pune,COVID-19,6960,104
+2021-08-16,Pune,COVID-19,6206,113
+2021-08-23,Pune,COVID-19,7051,334
+2021-08-30,Pune,COVID-19,6493,116
+2021-09-06,Pune,COVID-19,6193,46
+2021-09-13,Pune,COVID-19,5371,39
+2021-09-20,Pune,COVID-19,4684,26
+2021-09-27,Pune,COVID-19,4179,39
+2021-10-04,Pune,COVID-19,3668,54
+2021-10-11,Pune,COVID-19,2964,31
+2021-10-18,Pune,COVID-19,2390,36
+2021-10-25,Pune,COVID-19,1536,20
+2020-04-27,Raipur,COVID-19,0,0
+2020-05-04,Raipur,COVID-19,1,0
+2020-05-11,Raipur,COVID-19,0,0
+2020-05-18,Raipur,COVID-19,1,0
+2020-05-25,Raipur,COVID-19,7,1
+2020-06-01,Raipur,COVID-19,67,0
+2020-06-08,Raipur,COVID-19,52,0
+2020-06-15,Raipur,COVID-19,79,0
+2020-06-22,Raipur,COVID-19,53,0
+2020-06-29,Raipur,COVID-19,161,1
+2020-07-06,Raipur,COVID-19,310,1
+2020-07-13,Raipur,COVID-19,435,3
+2020-07-20,Raipur,COVID-19,1015,13
+2020-07-27,Raipur,COVID-19,925,10
+2020-08-03,Raipur,COVID-19,976,16
+2020-08-10,Raipur,COVID-19,1348,31
+2020-08-17,Raipur,COVID-19,1929,29
+2020-08-24,Raipur,COVID-19,3611,39
+2020-08-31,Raipur,COVID-19,5236,56
+2020-09-07,Raipur,COVID-19,5638,61
+2020-09-14,Raipur,COVID-19,5861,58
+2020-09-21,Raipur,COVID-19,4528,74
+2020-09-28,Raipur,COVID-19,2958,57
+2020-10-05,Raipur,COVID-19,2239,41
+2020-10-12,Raipur,COVID-19,1653,27
+2020-10-19,Raipur,COVID-19,1340,21
+2020-10-26,Raipur,COVID-19,1052,56
+2020-11-02,Raipur,COVID-19,990,26
+2020-11-09,Raipur,COVID-19,907,12
+2020-11-16,Raipur,COVID-19,1515,9
+2020-11-23,Raipur,COVID-19,1447,11
+2020-11-30,Raipur,COVID-19,1405,18
+2020-12-07,Raipur,COVID-19,1380,16
+2020-12-14,Raipur,COVID-19,1618,10
+2020-12-21,Raipur,COVID-19,1192,9
+2020-12-28,Raipur,COVID-19,1251,20
+2021-01-04,Raipur,COVID-19,1169,13
+2021-01-11,Raipur,COVID-19,797,11
+2021-01-18,Raipur,COVID-19,567,14
+2021-01-25,Raipur,COVID-19,0,11
+2021-02-01,Raipur,COVID-19,765,11
+2021-02-08,Raipur,COVID-19,450,7
+2021-02-15,Raipur,COVID-19,525,9
+2021-02-22,Raipur,COVID-19,455,5
+2021-03-01,Raipur,COVID-19,557,3
+2021-03-08,Raipur,COVID-19,1007,7
+2021-03-15,Raipur,COVID-19,2235,20
+2021-03-22,Raipur,COVID-19,3835,39
+2021-03-29,Raipur,COVID-19,8693,77
+2021-04-05,Raipur,COVID-19,19407,250
+2021-04-12,Raipur,COVID-19,24948,429
+2021-04-19,Raipur,COVID-19,17711,436
+2021-04-26,Raipur,COVID-19,9315,413
+2021-05-03,Raipur,COVID-19,5941,326
+2021-05-10,Raipur,COVID-19,3684,173
+2021-05-17,Raipur,COVID-19,2009,87
+2021-05-24,Raipur,COVID-19,842,32
+2021-05-31,Raipur,COVID-19,566,13
+2021-06-07,Raipur,COVID-19,493,8
+2021-06-14,Raipur,COVID-19,184,5
+2021-06-21,Raipur,COVID-19,120,5
+2021-06-28,Raipur,COVID-19,136,1
+2021-07-05,Raipur,COVID-19,153,2
+2021-07-12,Raipur,COVID-19,121,3
+2021-07-19,Raipur,COVID-19,80,2
+2021-07-26,Raipur,COVID-19,103,0
+2021-08-02,Raipur,COVID-19,66,1
+2021-08-09,Raipur,COVID-19,23,0
+2021-08-16,Raipur,COVID-19,35,0
+2021-08-23,Raipur,COVID-19,26,0
+2021-08-30,Raipur,COVID-19,19,0
+2021-09-06,Raipur,COVID-19,17,0
+2021-09-13,Raipur,COVID-19,8,0
+2021-09-20,Raipur,COVID-19,14,0
+2021-09-27,Raipur,COVID-19,18,0
+2021-10-04,Raipur,COVID-19,15,0
+2021-10-11,Raipur,COVID-19,15,0
+2021-10-18,Raipur,COVID-19,29,0
+2021-10-25,Raipur,COVID-19,33,0
+2020-04-27,Ranchi,COVID-19,28,0
+2020-05-04,Ranchi,COVID-19,10,0
+2020-05-11,Ranchi,COVID-19,11,0
+2020-05-18,Ranchi,COVID-19,11,0
+2020-05-25,Ranchi,COVID-19,15,0
+2020-06-01,Ranchi,COVID-19,16,2
+2020-06-08,Ranchi,COVID-19,28,0
+2020-06-15,Ranchi,COVID-19,24,1
+2020-06-22,Ranchi,COVID-19,9,0
+2020-06-29,Ranchi,COVID-19,60,0
+2020-07-06,Ranchi,COVID-19,120,3
+2020-07-13,Ranchi,COVID-19,372,2
+2020-07-20,Ranchi,COVID-19,807,8
+2020-07-27,Ranchi,COVID-19,819,8
+2020-08-03,Ranchi,COVID-19,1249,6
+2020-08-10,Ranchi,COVID-19,846,10
+2020-08-17,Ranchi,COVID-19,1457,8
+2020-08-24,Ranchi,COVID-19,1574,12
+2020-08-31,Ranchi,COVID-19,3290,9
+2020-09-07,Ranchi,COVID-19,2391,20
+2020-09-14,Ranchi,COVID-19,2515,10
+2020-09-21,Ranchi,COVID-19,2278,5
+2020-09-28,Ranchi,COVID-19,2442,22
+2020-10-05,Ranchi,COVID-19,2104,17
+2020-10-12,Ranchi,COVID-19,1615,16
+2020-10-19,Ranchi,COVID-19,886,10
+2020-10-26,Ranchi,COVID-19,724,5
+2020-11-02,Ranchi,COVID-19,671,4
+2020-11-09,Ranchi,COVID-19,416,6
+2020-11-16,Ranchi,COVID-19,488,6
+2020-11-23,Ranchi,COVID-19,507,4
+2020-11-30,Ranchi,COVID-19,521,8
+2020-12-07,Ranchi,COVID-19,585,3
+2020-12-14,Ranchi,COVID-19,679,3
+2020-12-21,Ranchi,COVID-19,559,3
+2020-12-28,Ranchi,COVID-19,587,6
+2021-01-04,Ranchi,COVID-19,647,5
+2021-01-11,Ranchi,COVID-19,441,1
+2021-01-18,Ranchi,COVID-19,340,6
+2021-01-25,Ranchi,COVID-19,262,5
+2021-02-01,Ranchi,COVID-19,175,3
+2021-02-08,Ranchi,COVID-19,166,3
+2021-02-15,Ranchi,COVID-19,159,2
+2021-02-22,Ranchi,COVID-19,216,3
+2021-03-01,Ranchi,COVID-19,188,3
+2021-03-08,Ranchi,COVID-19,208,0
+2021-03-15,Ranchi,COVID-19,320,3
+2021-03-22,Ranchi,COVID-19,904,4
+2021-03-29,Ranchi,COVID-19,2330,11
+2021-04-05,Ranchi,COVID-19,5262,42
+2021-04-12,Ranchi,COVID-19,8357,58
+2021-04-19,Ranchi,COVID-19,10402,222
+2021-04-26,Ranchi,COVID-19,10157,350
+2021-05-03,Ranchi,COVID-19,6920,277
+2021-05-10,Ranchi,COVID-19,3586,195
+2021-05-17,Ranchi,COVID-19,1733,90
+2021-05-24,Ranchi,COVID-19,904,51
+2021-05-31,Ranchi,COVID-19,352,20
+2021-06-07,Ranchi,COVID-19,178,8
+2021-06-14,Ranchi,COVID-19,89,4
+2021-06-21,Ranchi,COVID-19,81,0
+2021-06-28,Ranchi,COVID-19,58,1
+2021-07-05,Ranchi,COVID-19,41,0
+2021-07-12,Ranchi,COVID-19,65,0
+2021-07-19,Ranchi,COVID-19,31,0
+2021-07-26,Ranchi,COVID-19,37,0
+2021-08-02,Ranchi,COVID-19,36,0
+2021-08-09,Ranchi,COVID-19,84,0
+2021-08-16,Ranchi,COVID-19,49,0
+2021-08-23,Ranchi,COVID-19,65,0
+2021-08-30,Ranchi,COVID-19,53,0
+2021-09-06,Ranchi,COVID-19,62,0
+2021-09-13,Ranchi,COVID-19,25,0
+2021-09-20,Ranchi,COVID-19,42,0
+2021-09-27,Ranchi,COVID-19,32,0
+2021-10-04,Ranchi,COVID-19,34,0
+2021-10-11,Ranchi,COVID-19,52,0
+2021-10-18,Ranchi,COVID-19,22,0
+2021-10-25,Ranchi,COVID-19,182,0
+2020-04-27,Srinagar,COVID-19,21,1
+2020-05-04,Srinagar,COVID-19,30,1
+2020-05-11,Srinagar,COVID-19,20,2
+2020-05-18,Srinagar,COVID-19,22,1
+2020-05-25,Srinagar,COVID-19,102,1
+2020-06-01,Srinagar,COVID-19,176,4
+2020-06-08,Srinagar,COVID-19,67,2
+2020-06-15,Srinagar,COVID-19,150,6
+2020-06-22,Srinagar,COVID-19,202,3
+2020-06-29,Srinagar,COVID-19,276,9
+2020-07-06,Srinagar,COVID-19,557,13
+2020-07-13,Srinagar,COVID-19,1193,17
+2020-07-20,Srinagar,COVID-19,1101,27
+2020-07-27,Srinagar,COVID-19,1151,42
+2020-08-03,Srinagar,COVID-19,1002,22
+2020-08-10,Srinagar,COVID-19,760,21
+2020-08-17,Srinagar,COVID-19,1160,22
+2020-08-24,Srinagar,COVID-19,1111,24
+2020-08-31,Srinagar,COVID-19,979,18
+2020-09-07,Srinagar,COVID-19,1513,14
+2020-09-14,Srinagar,COVID-19,1379,13
+2020-09-21,Srinagar,COVID-19,1328,23
+2020-09-28,Srinagar,COVID-19,1148,14
+2020-10-05,Srinagar,COVID-19,1117,15
+2020-10-12,Srinagar,COVID-19,1047,16
+2020-10-19,Srinagar,COVID-19,958,12
+2020-10-26,Srinagar,COVID-19,867,14
+2020-11-02,Srinagar,COVID-19,891,17
+2020-11-09,Srinagar,COVID-19,1013,21
+2020-11-16,Srinagar,COVID-19,924,7
+2020-11-23,Srinagar,COVID-19,625,13
+2020-11-30,Srinagar,COVID-19,713,11
+2020-12-07,Srinagar,COVID-19,571,6
+2020-12-14,Srinagar,COVID-19,457,9
+2020-12-21,Srinagar,COVID-19,398,4
+2020-12-28,Srinagar,COVID-19,339,4
+2021-01-04,Srinagar,COVID-19,143,1
+2021-01-11,Srinagar,COVID-19,221,2
+2021-01-18,Srinagar,COVID-19,201,0
+2021-01-25,Srinagar,COVID-19,194,3
+2021-02-01,Srinagar,COVID-19,145,2
+2021-02-08,Srinagar,COVID-19,172,2
+2021-02-15,Srinagar,COVID-19,248,1
+2021-02-22,Srinagar,COVID-19,242,0
+2021-03-01,Srinagar,COVID-19,271,1
+2021-03-08,Srinagar,COVID-19,281,2
+2021-03-15,Srinagar,COVID-19,469,1
+2021-03-22,Srinagar,COVID-19,614,5
+2021-03-29,Srinagar,COVID-19,1153,4
+2021-04-05,Srinagar,COVID-19,2104,6
+2021-04-12,Srinagar,COVID-19,2779,6
+2021-04-19,Srinagar,COVID-19,4072,22
+2021-04-26,Srinagar,COVID-19,6886,45
+2021-05-03,Srinagar,COVID-19,7486,60
+2021-05-10,Srinagar,COVID-19,4896,69
+2021-05-17,Srinagar,COVID-19,4129,49
+2021-05-24,Srinagar,COVID-19,2751,35
+2021-05-31,Srinagar,COVID-19,1995,32
+2021-06-07,Srinagar,COVID-19,1323,16
+2021-06-14,Srinagar,COVID-19,920,4
+2021-06-21,Srinagar,COVID-19,620,7
+2021-06-28,Srinagar,COVID-19,524,4
+2021-07-05,Srinagar,COVID-19,371,3
+2021-07-12,Srinagar,COVID-19,281,0
+2021-07-19,Srinagar,COVID-19,243,0
+2021-07-26,Srinagar,COVID-19,234,0
+2021-08-02,Srinagar,COVID-19,213,2
+2021-08-09,Srinagar,COVID-19,188,0
+2021-08-16,Srinagar,COVID-19,158,0
+2021-08-23,Srinagar,COVID-19,347,0
+2021-08-30,Srinagar,COVID-19,349,2
+2021-09-06,Srinagar,COVID-19,435,1
+2021-09-13,Srinagar,COVID-19,524,1
+2021-09-20,Srinagar,COVID-19,445,1
+2021-09-27,Srinagar,COVID-19,325,1
+2021-10-04,Srinagar,COVID-19,294,2
+2021-10-11,Srinagar,COVID-19,247,0
+2021-10-18,Srinagar,COVID-19,288,2
+2021-10-25,Srinagar,COVID-19,305,2
+2020-04-27,Surat,COVID-19,160,15
+2020-05-04,Surat,COVID-19,209,9
+2020-05-11,Surat,COVID-19,199,12
+2020-05-18,Surat,COVID-19,226,10
+2020-05-25,Surat,COVID-19,300,8
+2020-06-01,Surat,COVID-19,478,11
+2020-06-08,Surat,COVID-19,481,20
+2020-06-15,Surat,COVID-19,654,23
+2020-06-22,Surat,COVID-19,1191,27
+2020-06-29,Surat,COVID-19,1544,32
+2020-07-06,Surat,COVID-19,1860,32
+2020-07-13,Surat,COVID-19,1866,44
+2020-07-20,Surat,COVID-19,1978,100
+2020-07-27,Surat,COVID-19,1896,77
+2020-08-03,Surat,COVID-19,1657,66
+2020-08-10,Surat,COVID-19,1689,50
+2020-08-17,Surat,COVID-19,1707,40
+2020-08-24,Surat,COVID-19,1790,31
+2020-08-31,Surat,COVID-19,1926,34
+2020-09-07,Surat,COVID-19,1929,36
+2020-09-14,Surat,COVID-19,1966,33
+2020-09-21,Surat,COVID-19,2026,27
+2020-09-28,Surat,COVID-19,2037,26
+2020-10-05,Surat,COVID-19,1884,23
+2020-10-12,Surat,COVID-19,1749,18
+2020-10-19,Surat,COVID-19,1631,16
+2020-10-26,Surat,COVID-19,1558,10
+2020-11-02,Surat,COVID-19,1431,13
+2020-11-09,Surat,COVID-19,1297,7
+2020-11-16,Surat,COVID-19,1558,14
+2020-11-23,Surat,COVID-19,1983,18
+2020-11-30,Surat,COVID-19,1753,16
+2020-12-07,Surat,COVID-19,1388,19
+2020-12-14,Surat,COVID-19,1185,16
+2020-12-21,Surat,COVID-19,1113,13
+2020-12-28,Surat,COVID-19,988,6
+2021-01-04,Surat,COVID-19,870,4
+2021-01-11,Surat,COVID-19,722,3
+2021-01-18,Surat,COVID-19,649,1
+2021-01-25,Surat,COVID-19,404,2
+2021-02-01,Surat,COVID-19,260,0
+2021-02-08,Surat,COVID-19,267,0
+2021-02-15,Surat,COVID-19,322,0
+2021-02-22,Surat,COVID-19,511,0
+2021-03-01,Surat,COVID-19,741,0
+2021-03-08,Surat,COVID-19,1270,2
+2021-03-15,Surat,COVID-19,2746,8
+2021-03-22,Surat,COVID-19,4550,19
+2021-03-29,Surat,COVID-19,4735,30
+2021-04-05,Surat,COVID-19,7082,87
+2021-04-12,Surat,COVID-19,12929,175
+2021-04-19,Surat,COVID-19,16713,187
+2021-04-26,Surat,COVID-19,14535,153
+2021-05-03,Surat,COVID-19,9607,85
+2021-05-10,Surat,COVID-19,6556,91
+2021-05-17,Surat,COVID-19,3215,61
+2021-05-24,Surat,COVID-19,2180,35
+2021-05-31,Surat,COVID-19,1184,18
+2021-06-07,Surat,COVID-19,694,11
+2021-06-14,Surat,COVID-19,409,9
+2021-06-21,Surat,COVID-19,175,3
+2021-06-28,Surat,COVID-19,111,1
+2021-07-05,Surat,COVID-19,79,2
+2021-07-12,Surat,COVID-19,44,1
+2021-07-19,Surat,COVID-19,42,0
+2021-07-26,Surat,COVID-19,33,0
+2021-08-02,Surat,COVID-19,28,0
+2021-08-09,Surat,COVID-19,28,0
+2021-08-16,Surat,COVID-19,21,0
+2021-08-23,Surat,COVID-19,21,1
+2021-08-30,Surat,COVID-19,22,0
+2021-09-06,Surat,COVID-19,35,0
+2021-09-13,Surat,COVID-19,32,0
+2021-09-20,Surat,COVID-19,40,0
+2021-09-27,Surat,COVID-19,52,0
+2021-10-04,Surat,COVID-19,44,0
+2021-10-11,Surat,COVID-19,38,0
+2021-10-18,Surat,COVID-19,27,0
+2021-10-25,Surat,COVID-19,38,1
+2020-04-27,Thiruvananthapuram,COVID-19,2,0
+2020-05-04,Thiruvananthapuram,COVID-19,0,0
+2020-05-11,Thiruvananthapuram,COVID-19,0,0
+2020-05-18,Thiruvananthapuram,COVID-19,20,0
+2020-05-25,Thiruvananthapuram,COVID-19,24,1
+2020-06-01,Thiruvananthapuram,COVID-19,41,1
+2020-06-08,Thiruvananthapuram,COVID-19,24,0
+2020-06-15,Thiruvananthapuram,COVID-19,35,1
+2020-06-22,Thiruvananthapuram,COVID-19,41,0
+2020-06-29,Thiruvananthapuram,COVID-19,82,1
+2020-07-06,Thiruvananthapuram,COVID-19,458,1
+2020-07-13,Thiruvananthapuram,COVID-19,1401,2
+2020-07-20,Thiruvananthapuram,COVID-19,1363,3
+2020-07-27,Thiruvananthapuram,COVID-19,1622,3
+2020-08-03,Thiruvananthapuram,COVID-19,2006,4
+2020-08-10,Thiruvananthapuram,COVID-19,2347,16
+2020-08-17,Thiruvananthapuram,COVID-19,3209,26
+2020-08-24,Thiruvananthapuram,COVID-19,2636,27
+2020-08-31,Thiruvananthapuram,COVID-19,2588,26
+2020-09-07,Thiruvananthapuram,COVID-19,3376,35
+2020-09-14,Thiruvananthapuram,COVID-19,5125,23
+2020-09-21,Thiruvananthapuram,COVID-19,5658,43
+2020-09-28,Thiruvananthapuram,COVID-19,6527,42
+2020-10-05,Thiruvananthapuram,COVID-19,6457,53
+2020-10-12,Thiruvananthapuram,COVID-19,4794,37
+2020-10-19,Thiruvananthapuram,COVID-19,4992,34
+2020-10-26,Thiruvananthapuram,COVID-19,4468,29
+2020-11-02,Thiruvananthapuram,COVID-19,4179,39
+2020-11-09,Thiruvananthapuram,COVID-19,2982,41
+2020-11-16,Thiruvananthapuram,COVID-19,2694,34
+2020-11-23,Thiruvananthapuram,COVID-19,2617,18
+2020-11-30,Thiruvananthapuram,COVID-19,2497,22
+2020-12-07,Thiruvananthapuram,COVID-19,1894,26
+2020-12-14,Thiruvananthapuram,COVID-19,2273,25
+2020-12-21,Thiruvananthapuram,COVID-19,2109,28
+2020-12-28,Thiruvananthapuram,COVID-19,2300,17
+2021-01-04,Thiruvananthapuram,COVID-19,2255,21
+2021-01-11,Thiruvananthapuram,COVID-19,2227,18
+2021-01-18,Thiruvananthapuram,COVID-19,2981,22
+2021-01-25,Thiruvananthapuram,COVID-19,2663,20
+2021-02-01,Thiruvananthapuram,COVID-19,2935,29
+2021-02-08,Thiruvananthapuram,COVID-19,2644,23
+2021-02-15,Thiruvananthapuram,COVID-19,2192,18
+2021-02-22,Thiruvananthapuram,COVID-19,1612,18
+2021-03-01,Thiruvananthapuram,COVID-19,1241,14
+2021-03-08,Thiruvananthapuram,COVID-19,1081,12
+2021-03-15,Thiruvananthapuram,COVID-19,1161,7
+2021-03-22,Thiruvananthapuram,COVID-19,1288,9
+2021-03-29,Thiruvananthapuram,COVID-19,1354,11
+2021-04-05,Thiruvananthapuram,COVID-19,2730,12
+2021-04-12,Thiruvananthapuram,COVID-19,5199,24
+2021-04-19,Thiruvananthapuram,COVID-19,13383,32
+2021-04-26,Thiruvananthapuram,COVID-19,22384,46
+2021-05-03,Thiruvananthapuram,COVID-19,26284,109
+2021-05-10,Thiruvananthapuram,COVID-19,26205,147
+2021-05-17,Thiruvananthapuram,COVID-19,23439,189
+2021-05-24,Thiruvananthapuram,COVID-19,19475,260
+2021-05-31,Thiruvananthapuram,COVID-19,15226,367
+2021-06-07,Thiruvananthapuram,COVID-19,13123,268
+2021-06-14,Thiruvananthapuram,COVID-19,11069,195
+2021-06-21,Thiruvananthapuram,COVID-19,9271,190
+2021-06-28,Thiruvananthapuram,COVID-19,8493,144
+2021-07-05,Thiruvananthapuram,COVID-19,7212,133
+2021-07-12,Thiruvananthapuram,COVID-19,6744,90
+2021-07-19,Thiruvananthapuram,COVID-19,7233,90
+2021-07-26,Thiruvananthapuram,COVID-19,7251,84
+2021-08-02,Thiruvananthapuram,COVID-19,7020,74
+2021-08-09,Thiruvananthapuram,COVID-19,6737,78
+2021-08-16,Thiruvananthapuram,COVID-19,6036,59
+2021-08-23,Thiruvananthapuram,COVID-19,12706,55
+2021-08-30,Thiruvananthapuram,COVID-19,14994,77
+2021-09-06,Thiruvananthapuram,COVID-19,14645,101
+2021-09-13,Thiruvananthapuram,COVID-19,13492,88
+2021-09-20,Thiruvananthapuram,COVID-19,12730,93
+2021-09-27,Thiruvananthapuram,COVID-19,10077,61
+2021-10-04,Thiruvananthapuram,COVID-19,9368,107
+2021-10-11,Thiruvananthapuram,COVID-19,7626,96
+2021-10-18,Thiruvananthapuram,COVID-19,8279,728
+2021-10-25,Thiruvananthapuram,COVID-19,7056,118
+2020-04-27,Tirupati,COVID-19,8,0
+2020-05-04,Tirupati,COVID-19,31,0
+2020-05-11,Tirupati,COVID-19,65,0
+2020-05-18,Tirupati,COVID-19,31,1
+2020-05-25,Tirupati,COVID-19,49,1
+2020-06-01,Tirupati,COVID-19,42,2
+2020-06-08,Tirupati,COVID-19,54,0
+2020-06-15,Tirupati,COVID-19,209,2
+2020-06-22,Tirupati,COVID-19,329,0
+2020-06-29,Tirupati,COVID-19,433,6
+2020-07-06,Tirupati,COVID-19,1344,9
+2020-07-13,Tirupati,COVID-19,1979,25
+2020-07-20,Tirupati,COVID-19,2795,31
+2020-07-27,Tirupati,COVID-19,4666,40
+2020-08-03,Tirupati,COVID-19,4989,54
+2020-08-10,Tirupati,COVID-19,6362,64
+2020-08-17,Tirupati,COVID-19,6371,93
+2020-08-24,Tirupati,COVID-19,5883,78
+2020-08-31,Tirupati,COVID-19,6848,67
+2020-09-07,Tirupati,COVID-19,6837,52
+2020-09-14,Tirupati,COVID-19,5455,62
+2020-09-21,Tirupati,COVID-19,4967,48
+2020-09-28,Tirupati,COVID-19,5541,40
+2020-10-05,Tirupati,COVID-19,4961,30
+2020-10-12,Tirupati,COVID-19,3333,36
+2020-10-19,Tirupati,COVID-19,2905,24
+2020-10-26,Tirupati,COVID-19,2205,19
+2020-11-02,Tirupati,COVID-19,2001,12
+2020-11-09,Tirupati,COVID-19,1296,12
+2020-11-16,Tirupati,COVID-19,1032,14
+2020-11-23,Tirupati,COVID-19,549,4
+2020-11-30,Tirupati,COVID-19,623,8
+2020-12-07,Tirupati,COVID-19,580,1
+2020-12-14,Tirupati,COVID-19,615,3
+2020-12-21,Tirupati,COVID-19,475,2
+2020-12-28,Tirupati,COVID-19,368,3
+2021-01-04,Tirupati,COVID-19,271,2
+2021-01-11,Tirupati,COVID-19,210,1
+2021-01-18,Tirupati,COVID-19,159,0
+2021-01-25,Tirupati,COVID-19,91,1
+2021-02-01,Tirupati,COVID-19,90,0
+2021-02-08,Tirupati,COVID-19,84,0
+2021-02-15,Tirupati,COVID-19,107,1
+2021-02-22,Tirupati,COVID-19,166,1
+2021-03-01,Tirupati,COVID-19,211,4
+2021-03-08,Tirupati,COVID-19,377,4
+2021-03-15,Tirupati,COVID-19,319,0
+2021-03-22,Tirupati,COVID-19,937,6
+2021-03-29,Tirupati,COVID-19,1513,9
+2021-04-05,Tirupati,COVID-19,3321,15
+2021-04-12,Tirupati,COVID-19,6094,31
+2021-04-19,Tirupati,COVID-19,9718,30
+2021-04-26,Tirupati,COVID-19,15125,41
+2021-05-03,Tirupati,COVID-19,14840,38
+2021-05-10,Tirupati,COVID-19,17000,67
+2021-05-17,Tirupati,COVID-19,18073,87
+2021-05-24,Tirupati,COVID-19,14796,100
+2021-05-31,Tirupati,COVID-19,10562,95
+2021-06-07,Tirupati,COVID-19,7750,78
+2021-06-14,Tirupati,COVID-19,6070,77
+2021-06-21,Tirupati,COVID-19,4300,57
+2021-06-28,Tirupati,COVID-19,3477,42
+2021-07-05,Tirupati,COVID-19,2620,30
+2021-07-12,Tirupati,COVID-19,2502,22
+2021-07-19,Tirupati,COVID-19,2063,28
+2021-07-26,Tirupati,COVID-19,2225,28
+2021-08-02,Tirupati,COVID-19,2252,29
+2021-08-09,Tirupati,COVID-19,1461,31
+2021-08-16,Tirupati,COVID-19,1196,15
+2021-08-23,Tirupati,COVID-19,1418,27
+2021-08-30,Tirupati,COVID-19,1527,19
+2021-09-06,Tirupati,COVID-19,1466,13
+2021-09-13,Tirupati,COVID-19,1391,16
+2021-09-20,Tirupati,COVID-19,1200,14
+2021-09-27,Tirupati,COVID-19,1122,19
+2021-10-04,Tirupati,COVID-19,723,4
+2021-10-11,Tirupati,COVID-19,631,12
+2021-10-18,Tirupati,COVID-19,657,4
+2021-10-25,Tirupati,COVID-19,516,6
+2020-04-27,Varanasi,COVID-19,27,0
+2020-05-04,Varanasi,COVID-19,19,0
+2020-05-11,Varanasi,COVID-19,14,0
+2020-05-18,Varanasi,COVID-19,52,3
+2020-05-25,Varanasi,COVID-19,40,0
+2020-06-01,Varanasi,COVID-19,53,1
+2020-06-08,Varanasi,COVID-19,40,1
+2020-06-15,Varanasi,COVID-19,53,5
+2020-06-22,Varanasi,COVID-19,109,5
+2020-06-29,Varanasi,COVID-19,204,11
+2020-07-06,Varanasi,COVID-19,209,6
+2020-07-13,Varanasi,COVID-19,478,9
+2020-07-20,Varanasi,COVID-19,793,11
+2020-07-27,Varanasi,COVID-19,987,24
+2020-08-03,Varanasi,COVID-19,1501,24
+2020-08-10,Varanasi,COVID-19,1091,21
+2020-08-17,Varanasi,COVID-19,1194,23
+2020-08-24,Varanasi,COVID-19,1102,18
+2020-08-31,Varanasi,COVID-19,1354,20
+2020-09-07,Varanasi,COVID-19,1404,23
+2020-09-14,Varanasi,COVID-19,1344,20
+2020-09-21,Varanasi,COVID-19,1306,21
+2020-09-28,Varanasi,COVID-19,1326,23
+2020-10-05,Varanasi,COVID-19,940,25
+2020-10-12,Varanasi,COVID-19,784,15
+2020-10-19,Varanasi,COVID-19,689,11
+2020-10-26,Varanasi,COVID-19,580,15
+2020-11-02,Varanasi,COVID-19,530,10
+2020-11-09,Varanasi,COVID-19,515,8
+2020-11-16,Varanasi,COVID-19,620,9
+2020-11-23,Varanasi,COVID-19,664,13
+2020-11-30,Varanasi,COVID-19,727,13
+2020-12-07,Varanasi,COVID-19,639,19
+2020-12-14,Varanasi,COVID-19,472,10
+2020-12-21,Varanasi,COVID-19,436,10
+2020-12-28,Varanasi,COVID-19,383,11
+2021-01-04,Varanasi,COVID-19,323,7
+2021-01-11,Varanasi,COVID-19,175,6
+2021-01-18,Varanasi,COVID-19,115,1
+2021-01-25,Varanasi,COVID-19,62,3
+2021-02-01,Varanasi,COVID-19,57,0
+2021-02-08,Varanasi,COVID-19,29,0
+2021-02-15,Varanasi,COVID-19,30,0
+2021-02-22,Varanasi,COVID-19,35,0
+2021-03-01,Varanasi,COVID-19,35,0
+2021-03-08,Varanasi,COVID-19,63,0
+2021-03-15,Varanasi,COVID-19,146,0
+2021-03-22,Varanasi,COVID-19,327,1
+2021-03-29,Varanasi,COVID-19,1364,8
+2021-04-05,Varanasi,COVID-19,6005,14
+2021-04-12,Varanasi,COVID-19,12335,36
+2021-04-19,Varanasi,COVID-19,15020,74
+2021-04-26,Varanasi,COVID-19,11775,101
+2021-05-03,Varanasi,COVID-19,6566,62
+2021-05-10,Varanasi,COVID-19,4483,53
+2021-05-17,Varanasi,COVID-19,1932,85
+2021-05-24,Varanasi,COVID-19,961,53
+2021-05-31,Varanasi,COVID-19,369,10
+2021-06-07,Varanasi,COVID-19,156,7
+2021-06-14,Varanasi,COVID-19,93,10
+2021-06-21,Varanasi,COVID-19,103,0
+2021-06-28,Varanasi,COVID-19,55,0
+2021-07-05,Varanasi,COVID-19,44,1
+2021-07-12,Varanasi,COVID-19,31,0
+2021-07-19,Varanasi,COVID-19,20,0
+2021-07-26,Varanasi,COVID-19,17,0
+2021-08-02,Varanasi,COVID-19,21,0
+2021-08-09,Varanasi,COVID-19,11,0
+2021-08-16,Varanasi,COVID-19,4,0
+2021-08-23,Varanasi,COVID-19,4,0
+2021-08-30,Varanasi,COVID-19,7,0
+2021-09-06,Varanasi,COVID-19,2,0
+2021-09-13,Varanasi,COVID-19,4,0
+2021-09-20,Varanasi,COVID-19,2,0
+2021-09-27,Varanasi,COVID-19,0,0
+2021-10-04,Varanasi,COVID-19,0,0
+2021-10-11,Varanasi,COVID-19,2,0
+2021-10-18,Varanasi,COVID-19,0,0
+2021-10-25,Varanasi,COVID-19,2,0
+2020-04-27,Vijayawada,COVID-19,89,0
+2020-05-04,Vijayawada,COVID-19,73,5
+2020-05-11,Vijayawada,COVID-19,28,2
+2020-05-18,Vijayawada,COVID-19,29,1
+2020-05-25,Vijayawada,COVID-19,74,2
+2020-06-01,Vijayawada,COVID-19,81,5
+2020-06-08,Vijayawada,COVID-19,150,4
+2020-06-15,Vijayawada,COVID-19,347,9
+2020-06-22,Vijayawada,COVID-19,283,22
+2020-06-29,Vijayawada,COVID-19,412,11
+2020-07-06,Vijayawada,COVID-19,761,11
+2020-07-13,Vijayawada,COVID-19,1044,21
+2020-07-20,Vijayawada,COVID-19,2032,43
+2020-07-27,Vijayawada,COVID-19,1999,31
+2020-08-03,Vijayawada,COVID-19,2713,37
+2020-08-10,Vijayawada,COVID-19,2052,14
+2020-08-17,Vijayawada,COVID-19,1531,20
+2020-08-24,Vijayawada,COVID-19,2250,30
+2020-08-31,Vijayawada,COVID-19,2357,32
+2020-09-07,Vijayawada,COVID-19,2792,39
+2020-09-14,Vijayawada,COVID-19,2756,42
+2020-09-21,Vijayawada,COVID-19,2457,41
+2020-09-28,Vijayawada,COVID-19,2699,34
+2020-10-05,Vijayawada,COVID-19,2764,29
+2020-10-12,Vijayawada,COVID-19,2648,31
+2020-10-19,Vijayawada,COVID-19,2550,24
+2020-10-26,Vijayawada,COVID-19,2504,22
+2020-11-02,Vijayawada,COVID-19,2152,19
+2020-11-09,Vijayawada,COVID-19,1393,20
+2020-11-16,Vijayawada,COVID-19,1280,13
+2020-11-23,Vijayawada,COVID-19,865,14
+2020-11-30,Vijayawada,COVID-19,779,11
+2020-12-07,Vijayawada,COVID-19,563,7
+2020-12-14,Vijayawada,COVID-19,503,3
+2020-12-21,Vijayawada,COVID-19,381,7
+2020-12-28,Vijayawada,COVID-19,343,2
+2021-01-04,Vijayawada,COVID-19,272,5
+2021-01-11,Vijayawada,COVID-19,152,5
+2021-01-18,Vijayawada,COVID-19,155,0
+2021-01-25,Vijayawada,COVID-19,171,0
+2021-02-01,Vijayawada,COVID-19,105,3
+2021-02-08,Vijayawada,COVID-19,54,0
+2021-02-15,Vijayawada,COVID-19,52,2
+2021-02-22,Vijayawada,COVID-19,48,0
+2021-03-01,Vijayawada,COVID-19,82,0
+2021-03-08,Vijayawada,COVID-19,150,1
+2021-03-15,Vijayawada,COVID-19,193,0
+2021-03-22,Vijayawada,COVID-19,590,2
+2021-03-29,Vijayawada,COVID-19,1128,1
+2021-04-05,Vijayawada,COVID-19,1754,6
+2021-04-12,Vijayawada,COVID-19,2314,13
+2021-04-19,Vijayawada,COVID-19,3688,42
+2021-04-26,Vijayawada,COVID-19,4318,33
+2021-05-03,Vijayawada,COVID-19,6821,35
+2021-05-10,Vijayawada,COVID-19,6311,50
+2021-05-17,Vijayawada,COVID-19,7154,59
+2021-05-24,Vijayawada,COVID-19,4908,45
+2021-05-31,Vijayawada,COVID-19,4549,37
+2021-06-07,Vijayawada,COVID-19,2763,27
+2021-06-14,Vijayawada,COVID-19,2841,31
+2021-06-21,Vijayawada,COVID-19,2348,38
+2021-06-28,Vijayawada,COVID-19,1750,31
+2021-07-05,Vijayawada,COVID-19,1628,21
+2021-07-12,Vijayawada,COVID-19,1626,14
+2021-07-19,Vijayawada,COVID-19,1474,19
+2021-07-26,Vijayawada,COVID-19,1837,28
+2021-08-02,Vijayawada,COVID-19,1603,27
+2021-08-09,Vijayawada,COVID-19,947,21
+2021-08-16,Vijayawada,COVID-19,845,19
+2021-08-23,Vijayawada,COVID-19,1007,22
+2021-08-30,Vijayawada,COVID-19,924,25
+2021-09-06,Vijayawada,COVID-19,898,15
+2021-09-13,Vijayawada,COVID-19,981,16
+2021-09-20,Vijayawada,COVID-19,821,14
+2021-09-27,Vijayawada,COVID-19,501,13
+2021-10-04,Vijayawada,COVID-19,454,13
+2021-10-11,Vijayawada,COVID-19,405,11
+2021-10-18,Vijayawada,COVID-19,393,11
+2021-10-25,Vijayawada,COVID-19,422,9
+2020-04-27,Visakhapatnam,COVID-19,7,0
+2020-05-04,Visakhapatnam,COVID-19,34,1
+2020-05-11,Visakhapatnam,COVID-19,12,0
+2020-05-18,Visakhapatnam,COVID-19,6,0
+2020-05-25,Visakhapatnam,COVID-19,20,0
+2020-06-01,Visakhapatnam,COVID-19,27,0
+2020-06-08,Visakhapatnam,COVID-19,88,0
+2020-06-15,Visakhapatnam,COVID-19,84,0
+2020-06-22,Visakhapatnam,COVID-19,205,2
+2020-06-29,Visakhapatnam,COVID-19,216,3
+2020-07-06,Visakhapatnam,COVID-19,656,9
+2020-07-13,Visakhapatnam,COVID-19,721,22
+2020-07-20,Visakhapatnam,COVID-19,4683,36
+2020-07-27,Visakhapatnam,COVID-19,6366,47
+2020-08-03,Visakhapatnam,COVID-19,6346,43
+2020-08-10,Visakhapatnam,COVID-19,5315,43
+2020-08-17,Visakhapatnam,COVID-19,4996,38
+2020-08-24,Visakhapatnam,COVID-19,6256,39
+2020-08-31,Visakhapatnam,COVID-19,4727,37
+2020-09-07,Visakhapatnam,COVID-19,3061,38
+2020-09-14,Visakhapatnam,COVID-19,3002,32
+2020-09-21,Visakhapatnam,COVID-19,2507,32
+2020-09-28,Visakhapatnam,COVID-19,1692,25
+2020-10-05,Visakhapatnam,COVID-19,1467,26
+2020-10-12,Visakhapatnam,COVID-19,1290,16
+2020-10-19,Visakhapatnam,COVID-19,1318,12
+2020-10-26,Visakhapatnam,COVID-19,774,9
+2020-11-02,Visakhapatnam,COVID-19,877,7
+2020-11-09,Visakhapatnam,COVID-19,520,8
+2020-11-16,Visakhapatnam,COVID-19,411,7
+2020-11-23,Visakhapatnam,COVID-19,446,8
+2020-11-30,Visakhapatnam,COVID-19,286,4
+2020-12-07,Visakhapatnam,COVID-19,198,3
+2020-12-14,Visakhapatnam,COVID-19,229,2
+2020-12-21,Visakhapatnam,COVID-19,189,0
+2020-12-28,Visakhapatnam,COVID-19,194,3
+2021-01-04,Visakhapatnam,COVID-19,178,3
+2021-01-11,Visakhapatnam,COVID-19,100,3
+2021-01-18,Visakhapatnam,COVID-19,116,3
+2021-01-25,Visakhapatnam,COVID-19,121,0
+2021-02-01,Visakhapatnam,COVID-19,94,2
+2021-02-08,Visakhapatnam,COVID-19,67,1
+2021-02-15,Visakhapatnam,COVID-19,46,2
+2021-02-22,Visakhapatnam,COVID-19,58,1
+2021-03-01,Visakhapatnam,COVID-19,97,0
+2021-03-08,Visakhapatnam,COVID-19,125,1
+2021-03-15,Visakhapatnam,COVID-19,191,0
+2021-03-22,Visakhapatnam,COVID-19,761,4
+2021-03-29,Visakhapatnam,COVID-19,1307,6
+2021-04-05,Visakhapatnam,COVID-19,2199,8
+2021-04-12,Visakhapatnam,COVID-19,3227,11
+2021-04-19,Visakhapatnam,COVID-19,5802,17
+2021-04-26,Visakhapatnam,COVID-19,9327,40
+2021-05-03,Visakhapatnam,COVID-19,14755,72
+2021-05-10,Visakhapatnam,COVID-19,14516,73
+2021-05-17,Visakhapatnam,COVID-19,14319,67
+2021-05-24,Visakhapatnam,COVID-19,9967,64
+2021-05-31,Visakhapatnam,COVID-19,5221,42
+2021-06-07,Visakhapatnam,COVID-19,3181,41
+2021-06-14,Visakhapatnam,COVID-19,1832,22
+2021-06-21,Visakhapatnam,COVID-19,1313,13
+2021-06-28,Visakhapatnam,COVID-19,955,10
+2021-07-05,Visakhapatnam,COVID-19,891,6
+2021-07-12,Visakhapatnam,COVID-19,987,6
+2021-07-19,Visakhapatnam,COVID-19,810,5
+2021-07-26,Visakhapatnam,COVID-19,801,6
+2021-08-02,Visakhapatnam,COVID-19,601,6
+2021-08-09,Visakhapatnam,COVID-19,560,10
+2021-08-16,Visakhapatnam,COVID-19,555,4
+2021-08-23,Visakhapatnam,COVID-19,515,3
+2021-08-30,Visakhapatnam,COVID-19,450,2
+2021-09-06,Visakhapatnam,COVID-19,477,4
+2021-09-13,Visakhapatnam,COVID-19,387,4
+2021-09-20,Visakhapatnam,COVID-19,322,5
+2021-09-27,Visakhapatnam,COVID-19,264,1
+2021-10-04,Visakhapatnam,COVID-19,286,2
+2021-10-11,Visakhapatnam,COVID-19,273,2
+2021-10-18,Visakhapatnam,COVID-19,198,2
+2021-10-25,Visakhapatnam,COVID-19,237,1
+2012-04-30,Ahmedabad,Chikungunya,24,0
+2018-08-06,Bengaluru,Chikungunya,22,0
+2019-06-03,Bengaluru,Chikungunya,40,0
+2019-11-18,Bengaluru,Chikungunya,46,0
+2019-12-02,Bengaluru,Chikungunya,42,0
+2011-11-07,Bhopal,Chikungunya,6,0
+2009-11-23,Coimbatore,Chikungunya,47,0
+2011-08-29,Coimbatore,Chikungunya,10,0
+2011-09-12,Coimbatore,Chikungunya,12,0
+2016-08-15,Guwahati,Chikungunya,33,0
+2016-10-24,Guwahati,Chikungunya,33,0
+2010-03-22,Jaipur,Chikungunya,30,0
+2014-08-11,Kochi,Chikungunya,32,0
+2009-10-19,Kolkata,Chikungunya,803,0
+2011-09-05,Kolkata,Chikungunya,590,0
+2009-07-27,Kozhikode,Chikungunya,82,0
+2014-10-06,Madurai,Chikungunya,22,0
+2017-08-14,Madurai,Chikungunya,72,0
+2018-03-05,Madurai,Chikungunya,49,0
+2018-05-07,Madurai,Chikungunya,26,0
+2018-05-28,Madurai,Chikungunya,30,0
+2018-07-02,Madurai,Chikungunya,20,0
+2018-07-09,Madurai,Chikungunya,64,0
+2018-07-30,Madurai,Chikungunya,120,0
+2019-03-25,Madurai,Chikungunya,39,0
+2019-05-27,Madurai,Chikungunya,79,0
+2019-08-05,Madurai,Chikungunya,32,0
+2019-10-14,Madurai,Chikungunya,80,0
+2019-10-28,Madurai,Chikungunya,49,0
+2019-11-11,Madurai,Chikungunya,26,0
+2010-02-15,Mumbai,Chikungunya,61,0
+2021-01-25,Mumbai,Chikungunya,2,0
+2021-08-09,Mumbai,Chikungunya,6,0
+2014-06-23,Mysuru,Chikungunya,15,0
+2014-07-07,Mysuru,Chikungunya,66,0
+2014-09-15,Nagpur,Chikungunya,15,1
+2017-08-14,Nagpur,Chikungunya,38,0
+2016-04-04,Pune,Chikungunya,24,0
+2016-04-18,Pune,Chikungunya,24,0
+2016-05-16,Pune,Chikungunya,137,0
+2017-06-12,Pune,Chikungunya,128,0
+2017-09-04,Pune,Chikungunya,10,0
+2018-04-09,Pune,Chikungunya,18,0
+2018-10-01,Pune,Chikungunya,33,0
+2020-10-26,Pune,Chikungunya,7,0
+2021-02-08,Pune,Chikungunya,25,0
+2021-05-31,Pune,Chikungunya,6,0
+2021-06-07,Pune,Chikungunya,42,0
+2021-07-19,Pune,Chikungunya,5,0
+2021-08-09,Pune,Chikungunya,7,0
+2019-11-11,Thiruvananthapuram,Chikungunya,18,0
+2020-11-30,Thiruvananthapuram,Chikungunya,11,0
+2021-05-10,Thiruvananthapuram,Chikungunya,10,0
+2021-06-14,Thiruvananthapuram,Chikungunya,16,0
+2013-03-11,Tirupati,Chikungunya,12,0
+2011-12-12,Visakhapatnam,Chikungunya,12,0
+2013-10-28,Visakhapatnam,Chikungunya,10,0
+2014-08-18,Visakhapatnam,Chikungunya,23,0
+2010-08-16,Ahmedabad,Cholera,4,0
+2013-06-03,Ahmedabad,Cholera,51,0
+2015-02-23,Ahmedabad,Cholera,24,1
+2012-11-05,Amritsar,Cholera,17,0
+2012-06-18,Bengaluru,Cholera,9,0
+2017-10-23,Bengaluru,Cholera,19,0
+2017-12-25,Bengaluru,Cholera,19,2
+2022-05-30,Bengaluru,Cholera,169,1
+2018-06-18,Bhopal,Cholera,19,1
+2014-07-07,Bhubaneswar,Cholera,10,0
+2011-08-01,Chandigarh,Cholera,5,0
+2012-06-18,Chandigarh,Cholera,6,0
+2015-07-20,Chandigarh,Cholera,2,0
+2015-07-27,Chandigarh,Cholera,2,0
+2015-08-03,Chandigarh,Cholera,59,0
+2015-09-14,Chandigarh,Cholera,3,0
+2016-06-06,Chandigarh,Cholera,122,0
+2017-06-12,Chandigarh,Cholera,3,0
+2021-07-26,Chandigarh,Cholera,19,0
+2009-12-21,Dehradun,Cholera,4,0
+2013-07-08,Delhi,Cholera,50,1
+2013-08-26,Delhi,Cholera,50,1
+2016-07-04,Delhi,Cholera,26,0
+2018-07-30,Delhi,Cholera,12,0
+2019-06-10,Delhi,Cholera,4,0
+2019-07-22,Delhi,Cholera,5,0
+2013-07-29,Guwahati,Cholera,14,0
+2010-09-20,Indore,Cholera,2,0
+2011-07-11,Indore,Cholera,1,0
+2015-07-27,Indore,Cholera,6,0
+2015-08-10,Indore,Cholera,3,0
+2015-08-17,Indore,Cholera,5,0
+2016-05-16,Indore,Cholera,3,0
+2010-07-12,Jaipur,Cholera,2516,0
+2015-12-14,Jaipur,Cholera,7,0
+2016-04-04,Jaipur,Cholera,59,2
+2016-08-08,Jaipur,Cholera,546,0
+2010-05-10,Kolkata,Cholera,180,3
+2011-07-11,Kolkata,Cholera,78,0
+2013-09-02,Kolkata,Cholera,164,0
+2019-05-06,Kolkata,Cholera,108,2
+2022-04-11,Kolkata,Cholera,53,0
+2017-07-31,Kozhikode,Cholera,6,0
+2021-12-06,Kozhikode,Cholera,1,0
+2021-08-09,Lucknow,Cholera,138,1
+2021-09-27,Lucknow,Cholera,13,0
+2010-07-05,Ludhiana,Cholera,4,0
+2011-07-18,Ludhiana,Cholera,7,0
+2013-09-02,Ludhiana,Cholera,15,0
+2014-07-21,Ludhiana,Cholera,63,3
+2014-08-11,Ludhiana,Cholera,10,0
+2015-08-03,Ludhiana,Cholera,414,4
+2017-06-19,Ludhiana,Cholera,86,0
+2017-07-10,Ludhiana,Cholera,171,1
+2017-07-24,Ludhiana,Cholera,106,0
+2017-08-14,Ludhiana,Cholera,459,1
+2018-07-16,Ludhiana,Cholera,141,2
+2018-08-27,Ludhiana,Cholera,38,0
+2018-09-10,Ludhiana,Cholera,12,0
+2012-02-20,Madurai,Cholera,12,0
+2011-04-18,Mumbai,Cholera,17,0
+2013-10-14,Mumbai,Cholera,59,1
+2010-04-19,Mysuru,Cholera,5,0
+2010-05-31,Mysuru,Cholera,17,0
+2011-04-18,Mysuru,Cholera,21,0
+2011-05-30,Mysuru,Cholera,33,0
+2011-06-06,Mysuru,Cholera,17,0
+2012-03-12,Mysuru,Cholera,12,0
+2012-04-02,Mysuru,Cholera,181,0
+2012-04-30,Mysuru,Cholera,36,0
+2012-05-07,Mysuru,Cholera,44,0
+2013-04-08,Mysuru,Cholera,129,0
+2014-05-12,Mysuru,Cholera,32,0
+2015-11-16,Mysuru,Cholera,65,0
+2016-02-01,Mysuru,Cholera,33,0
+2016-02-29,Mysuru,Cholera,80,0
+2016-04-11,Mysuru,Cholera,30,0
+2016-04-18,Mysuru,Cholera,22,0
+2012-08-27,Nagpur,Cholera,161,0
+2015-06-15,Nagpur,Cholera,22,0
+2016-07-11,Nagpur,Cholera,858,2
+2013-05-27,Panaji,Cholera,97,1
+2011-07-18,Pune,Cholera,46,0
+2011-08-29,Pune,Cholera,7,1
+2013-09-23,Pune,Cholera,8,0
+2016-07-04,Surat,Cholera,21,0
+2017-12-18,Surat,Cholera,65,0
+2021-09-20,Surat,Cholera,28,0
+2021-10-04,Surat,Cholera,15,0
+2014-06-02,Bengaluru,Dengue,18,0
+2014-09-08,Bengaluru,Dengue,20,0
+2015-06-01,Bengaluru,Dengue,16,0
+2015-06-08,Bengaluru,Dengue,16,0
+2019-07-01,Bengaluru,Dengue,13,0
+2009-10-26,Chandigarh,Dengue,8,0
+2010-08-30,Chandigarh,Dengue,103,0
+2010-10-04,Chandigarh,Dengue,25,0
+2012-09-03,Chandigarh,Dengue,2466,0
+2015-08-24,Chandigarh,Dengue,210,0
+2015-08-31,Chandigarh,Dengue,1824,0
+2016-08-29,Chandigarh,Dengue,17,0
+2017-08-07,Chandigarh,Dengue,1015,0
+2018-08-27,Chandigarh,Dengue,18,0
+2020-11-09,Chandigarh,Dengue,11,0
+2020-12-07,Chandigarh,Dengue,13,0
+2009-12-21,Coimbatore,Dengue,99,0
+2010-09-13,Dehradun,Dengue,19,0
+2016-07-18,Dehradun,Dengue,41,0
+2013-07-08,Delhi,Dengue,6979,10
+2014-12-29,Delhi,Dengue,1255,4
+2015-06-29,Delhi,Dengue,72136,166
+2017-09-18,Delhi,Dengue,22,0
+2018-08-06,Delhi,Dengue,48,0
+2019-10-21,Delhi,Dengue,12,0
+2015-06-29,Gaya,Dengue,1204,0
+2013-07-22,Guwahati,Dengue,130,0
+2015-07-13,Guwahati,Dengue,1242,2
+2016-04-18,Guwahati,Dengue,520,1
+2016-12-26,Guwahati,Dengue,33,0
+2009-08-31,Indore,Dengue,78,0
+2009-10-19,Indore,Dengue,73,0
+2009-10-26,Indore,Dengue,11,0
+2009-11-02,Indore,Dengue,75,0
+2012-09-24,Kanpur,Dengue,742,0
+2015-07-27,Kanpur,Dengue,38,1
+2010-03-08,Kochi,Dengue,9,0
+2011-06-27,Kochi,Dengue,3,0
+2015-03-23,Kochi,Dengue,18,0
+2015-05-11,Kochi,Dengue,14,0
+2015-06-15,Kochi,Dengue,18,0
+2015-06-29,Kochi,Dengue,25,0
+2016-02-22,Kochi,Dengue,16,0
+2016-03-07,Kochi,Dengue,22,0
+2016-04-11,Kochi,Dengue,9,0
+2016-04-18,Kochi,Dengue,16,0
+2016-05-16,Kochi,Dengue,12,0
+2016-05-23,Kochi,Dengue,9,0
+2016-06-27,Kochi,Dengue,12,0
+2016-07-11,Kochi,Dengue,13,0
+2016-08-29,Kochi,Dengue,16,0
+2016-09-26,Kochi,Dengue,23,0
+2016-12-05,Kochi,Dengue,16,0
+2017-03-27,Kochi,Dengue,56,0
+2017-05-22,Kochi,Dengue,14,0
+2018-04-09,Kochi,Dengue,37,0
+2018-05-21,Kochi,Dengue,39,0
+2019-04-29,Kochi,Dengue,30,0
+2019-05-20,Kochi,Dengue,36,0
+2019-06-17,Kochi,Dengue,24,0
+2019-08-19,Kochi,Dengue,15,0
+2019-10-14,Kochi,Dengue,36,0
+2019-10-28,Kochi,Dengue,17,0
+2020-03-30,Kochi,Dengue,17,0
+2020-04-13,Kochi,Dengue,43,0
+2020-05-25,Kochi,Dengue,20,0
+2021-05-03,Kochi,Dengue,24,1
+2022-03-28,Kochi,Dengue,16,0
+2022-04-18,Kochi,Dengue,69,0
+2011-10-17,Kolkata,Dengue,84,0
+2021-10-11,Kolkata,Dengue,290,0
+2015-04-20,Kozhikode,Dengue,11,0
+2015-05-04,Kozhikode,Dengue,48,1
+2016-04-18,Kozhikode,Dengue,22,0
+2016-05-16,Kozhikode,Dengue,16,0
+2017-02-27,Kozhikode,Dengue,40,0
+2017-03-20,Kozhikode,Dengue,65,0
+2017-04-03,Kozhikode,Dengue,32,0
+2017-05-22,Kozhikode,Dengue,65,0
+2018-06-11,Kozhikode,Dengue,37,0
+2019-04-08,Kozhikode,Dengue,23,0
+2019-04-15,Kozhikode,Dengue,20,0
+2019-12-02,Kozhikode,Dengue,25,0
+2020-01-20,Kozhikode,Dengue,30,0
+2020-05-25,Kozhikode,Dengue,33,0
+2021-04-05,Kozhikode,Dengue,43,0
+2021-05-03,Kozhikode,Dengue,64,0
+2021-05-10,Kozhikode,Dengue,64,0
+2021-05-17,Kozhikode,Dengue,24,0
+2012-09-03,Madurai,Dengue,79,5
+2013-03-04,Madurai,Dengue,11,0
+2014-09-15,Madurai,Dengue,38,0
+2017-07-31,Madurai,Dengue,49,0
+2017-09-25,Madurai,Dengue,77,0
+2019-11-11,Madurai,Dengue,40,0
+2011-07-04,Mumbai,Dengue,43,0
+2012-06-18,Mumbai,Dengue,11,1
+2012-08-06,Mumbai,Dengue,18,0
+2012-10-01,Mumbai,Dengue,10,1
+2012-11-05,Mumbai,Dengue,25,1
+2013-10-21,Mumbai,Dengue,54,0
+2013-11-18,Mumbai,Dengue,52,0
+2014-03-24,Mumbai,Dengue,20,1
+2014-04-14,Mumbai,Dengue,14,0
+2017-01-02,Mumbai,Dengue,86,1
+2017-04-24,Mumbai,Dengue,89,0
+2017-05-01,Mumbai,Dengue,56,0
+2017-09-18,Mumbai,Dengue,7,1
+2017-10-09,Mumbai,Dengue,24,3
+2018-06-25,Mumbai,Dengue,16,0
+2019-01-14,Mumbai,Dengue,9,1
+2019-06-24,Mumbai,Dengue,5,1
+2019-07-01,Mumbai,Dengue,5,1
+2019-07-15,Mumbai,Dengue,61,4
+2019-08-12,Mumbai,Dengue,4,1
+2019-08-26,Mumbai,Dengue,6,1
+2019-09-09,Mumbai,Dengue,25,0
+2020-01-20,Mumbai,Dengue,6,0
+2021-04-26,Mumbai,Dengue,2,1
+2021-08-16,Mumbai,Dengue,5,0
+2021-09-27,Mumbai,Dengue,5,1
+2021-10-25,Mumbai,Dengue,1,1
+2021-11-01,Mumbai,Dengue,1,1
+2013-05-06,Mysuru,Dengue,24,0
+2013-05-13,Mysuru,Dengue,46,0
+2013-05-27,Mysuru,Dengue,91,0
+2013-06-03,Mysuru,Dengue,10,0
+2013-06-17,Mysuru,Dengue,11,0
+2013-08-19,Mysuru,Dengue,30,0
+2021-09-20,Mysuru,Dengue,13,0
+2013-07-15,Nagpur,Dengue,12,0
+2014-08-11,Nagpur,Dengue,36,0
+2014-09-15,Nagpur,Dengue,30,1
+2014-09-29,Nagpur,Dengue,49,2
+2014-10-20,Nagpur,Dengue,16,3
+2014-11-03,Nagpur,Dengue,22,1
+2015-07-27,Nagpur,Dengue,25,0
+2016-09-05,Nagpur,Dengue,37,0
+2016-11-21,Nagpur,Dengue,6,0
+2017-09-11,Nagpur,Dengue,5,0
+2017-10-02,Nagpur,Dengue,529,4
+2018-08-20,Nagpur,Dengue,18,1
+2018-09-10,Nagpur,Dengue,52,1
+2018-09-17,Nagpur,Dengue,15,0
+2019-08-26,Nagpur,Dengue,23,1
+2021-07-05,Nagpur,Dengue,4,1
+2018-05-28,Panaji,Dengue,49,0
+2018-06-04,Panaji,Dengue,43,0
+2019-03-25,Panaji,Dengue,5,0
+2012-09-10,Patna,Dengue,272,1
+2014-10-13,Patna,Dengue,11,1
+2015-06-29,Patna,Dengue,3825,2
+2011-08-22,Pune,Dengue,22,2
+2011-12-19,Pune,Dengue,34,0
+2012-05-07,Pune,Dengue,6,1
+2016-01-04,Pune,Dengue,22,0
+2016-04-04,Pune,Dengue,47,0
+2016-04-18,Pune,Dengue,24,0
+2016-07-18,Pune,Dengue,31,1
+2017-05-08,Pune,Dengue,26,0
+2017-07-24,Pune,Dengue,8,1
+2017-08-14,Pune,Dengue,40,0
+2017-08-28,Pune,Dengue,6,1
+2017-09-25,Pune,Dengue,13,2
+2017-10-23,Pune,Dengue,1,1
+2017-11-06,Pune,Dengue,3,1
+2018-09-17,Pune,Dengue,51,0
+2018-10-01,Pune,Dengue,51,0
+2019-07-29,Pune,Dengue,82,0
+2019-08-05,Pune,Dengue,2,0
+2019-08-26,Pune,Dengue,44,0
+2020-06-01,Pune,Dengue,5,0
+2020-11-16,Pune,Dengue,16,1
+2021-06-07,Pune,Dengue,23,0
+2021-06-21,Pune,Dengue,6,0
+2022-04-18,Pune,Dengue,12,0
+2022-05-16,Pune,Dengue,21,0
+2011-08-15,Raipur,Dengue,3,2
+2011-09-05,Raipur,Dengue,4,0
+2014-09-08,Raipur,Dengue,12,0
+2014-09-15,Raipur,Dengue,17,0
+2015-08-17,Raipur,Dengue,173,0
+2015-07-20,Ranchi,Dengue,169,0
+2011-02-14,Thiruvananthapuram,Dengue,25,0
+2016-10-31,Thiruvananthapuram,Dengue,7,0
+2022-02-21,Thiruvananthapuram,Dengue,9,0
+2022-03-14,Thiruvananthapuram,Dengue,8,0
+2022-05-09,Thiruvananthapuram,Dengue,7,0
+2017-02-27,Tirupati,Dengue,63,0
+2011-08-29,Vijayawada,Dengue,45,0
+2011-09-05,Vijayawada,Dengue,30,0
+2015-07-13,Vijayawada,Dengue,140,0
+2018-05-21,Vijayawada,Dengue,35,0
+2019-06-03,Visakhapatnam,Dengue,14,0
+2011-04-25,Warangal,Dengue,8,0
+2013-04-29,Warangal,Dengue,43,0
+2011-06-27,Gaya,Malaria,53,0
+2012-11-12,Gaya,Malaria,23,0
+2014-09-15,Gaya,Malaria,110,0
+2016-05-09,Gaya,Malaria,367,0
+2014-11-10,Guwahati,Malaria,36,1
+2011-05-09,Jaipur,Malaria,24,0
+2015-11-09,Kozhikode,Malaria,12,0
+2011-05-02,Mumbai,Malaria,20,0
+2011-05-23,Mumbai,Malaria,17,0
+2011-11-14,Mumbai,Malaria,124,0
+2012-07-02,Mumbai,Malaria,87,0
+2012-09-10,Mumbai,Malaria,10,1
+2012-10-08,Mumbai,Malaria,9,1
+2013-06-24,Mumbai,Malaria,11,0
+2013-07-15,Mumbai,Malaria,37,0
+2017-02-06,Mumbai,Malaria,26,1
+2017-06-05,Mumbai,Malaria,15,1
+2017-09-11,Mumbai,Malaria,1,1
+2019-08-19,Mumbai,Malaria,7,1
+2021-01-04,Mumbai,Malaria,2,1
+2021-04-26,Mumbai,Malaria,2,1
+2011-08-08,Patna,Malaria,6,1
+2018-04-02,Patna,Malaria,5,3
+2011-07-11,Raipur,Malaria,12,0
+2010-04-05,Thiruvananthapuram,Malaria,37,0
+2015-07-20,Thiruvananthapuram,Malaria,41,0
+2015-05-25,Warangal,Malaria,24,1

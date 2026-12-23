@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated application data
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit and editor agents
+.streamlit/secrets.toml
+.agents/
+frontend/.agents/
+
+# Test and tooling output
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor files
+.DS_Store
+.vscode/

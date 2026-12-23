@@ -1,0 +1,10 @@
+services:
+  epidash:
+    build: .
+    ports: ["8000:8000", "8501:8501"]
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - EPIDASH_API_KEY=${EPIDASH_API_KEY:-}
+    volumes: ["epidash_data:/app/backend/data"]
+volumes:
+  epidash_data:

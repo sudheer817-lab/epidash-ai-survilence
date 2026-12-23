@@ -1,0 +1,831 @@
+date,district,disease,cases,deaths
+2010-12-13,Ahmedabad,Acute Diarrhoeal Disease,240,0
+2011-02-07,Ahmedabad,Acute Diarrhoeal Disease,10,0
+2012-08-20,Ahmedabad,Acute Diarrhoeal Disease,136,0
+2012-10-01,Ahmedabad,Acute Diarrhoeal Disease,14,0
+2013-04-08,Ahmedabad,Acute Diarrhoeal Disease,67,0
+2013-07-15,Ahmedabad,Acute Diarrhoeal Disease,25,0
+2014-01-06,Ahmedabad,Acute Diarrhoeal Disease,33,0
+2014-07-07,Ahmedabad,Acute Diarrhoeal Disease,37,0
+2019-06-24,Ahmedabad,Acute Diarrhoeal Disease,34,0
+2022-02-14,Ahmedabad,Acute Diarrhoeal Disease,67,0
+2012-04-30,Ahmedabad,Chikungunya,24,0
+2010-08-16,Ahmedabad,Cholera,4,0
+2013-06-03,Ahmedabad,Cholera,51,0
+2015-02-23,Ahmedabad,Cholera,24,1
+2012-09-17,Amritsar,Acute Diarrhoeal Disease,20,0
+2013-07-29,Amritsar,Acute Diarrhoeal Disease,15,0
+2016-05-23,Amritsar,Acute Diarrhoeal Disease,43,0
+2012-11-05,Amritsar,Cholera,17,0
+2010-04-12,Bengaluru,Acute Diarrhoeal Disease,79,1
+2010-10-11,Bengaluru,Acute Diarrhoeal Disease,16,0
+2011-06-13,Bengaluru,Acute Diarrhoeal Disease,52,0
+2012-05-14,Bengaluru,Acute Diarrhoeal Disease,14,0
+2013-05-20,Bengaluru,Acute Diarrhoeal Disease,25,0
+2013-07-15,Bengaluru,Acute Diarrhoeal Disease,56,0
+2013-12-23,Bengaluru,Acute Diarrhoeal Disease,64,0
+2015-10-05,Bengaluru,Acute Diarrhoeal Disease,30,0
+2016-03-07,Bengaluru,Acute Diarrhoeal Disease,4,1
+2018-05-21,Bengaluru,Acute Diarrhoeal Disease,54,0
+2021-10-18,Bengaluru,Acute Diarrhoeal Disease,171,0
+2018-08-06,Bengaluru,Chikungunya,22,0
+2019-06-03,Bengaluru,Chikungunya,40,0
+2019-11-18,Bengaluru,Chikungunya,46,0
+2019-12-02,Bengaluru,Chikungunya,42,0
+2012-06-18,Bengaluru,Cholera,9,0
+2017-10-23,Bengaluru,Cholera,19,0
+2017-12-25,Bengaluru,Cholera,19,2
+2022-05-30,Bengaluru,Cholera,169,1
+2014-06-02,Bengaluru,Dengue,18,0
+2014-09-08,Bengaluru,Dengue,20,0
+2015-06-01,Bengaluru,Dengue,16,0
+2015-06-08,Bengaluru,Dengue,16,0
+2019-07-01,Bengaluru,Dengue,13,0
+2010-07-26,Bhopal,Acute Diarrhoeal Disease,29,0
+2011-04-11,Bhopal,Acute Diarrhoeal Disease,25,2
+2012-10-22,Bhopal,Acute Diarrhoeal Disease,15,0
+2013-04-15,Bhopal,Acute Diarrhoeal Disease,24,0
+2013-07-08,Bhopal,Acute Diarrhoeal Disease,15,0
+2013-07-29,Bhopal,Acute Diarrhoeal Disease,70,1
+2013-09-02,Bhopal,Acute Diarrhoeal Disease,12,0
+2014-09-01,Bhopal,Acute Diarrhoeal Disease,72,0
+2015-04-13,Bhopal,Acute Diarrhoeal Disease,12,0
+2015-07-27,Bhopal,Acute Diarrhoeal Disease,14,0
+2016-07-18,Bhopal,Acute Diarrhoeal Disease,31,0
+2016-08-15,Bhopal,Acute Diarrhoeal Disease,17,0
+2022-06-06,Bhopal,Acute Diarrhoeal Disease,32,0
+2011-11-07,Bhopal,Chikungunya,6,0
+2018-06-18,Bhopal,Cholera,19,1
+2009-07-13,Bhubaneswar,Acute Diarrhoeal Disease,21,1
+2010-03-01,Bhubaneswar,Acute Diarrhoeal Disease,57,0
+2015-06-29,Bhubaneswar,Acute Diarrhoeal Disease,24,0
+2015-11-30,Bhubaneswar,Acute Diarrhoeal Disease,29,0
+2016-04-25,Bhubaneswar,Acute Diarrhoeal Disease,18,0
+2016-09-19,Bhubaneswar,Acute Diarrhoeal Disease,47,0
+2016-09-26,Bhubaneswar,Acute Diarrhoeal Disease,63,0
+2016-10-10,Bhubaneswar,Acute Diarrhoeal Disease,11,0
+2016-10-31,Bhubaneswar,Acute Diarrhoeal Disease,15,0
+2016-11-14,Bhubaneswar,Acute Diarrhoeal Disease,30,0
+2016-11-28,Bhubaneswar,Acute Diarrhoeal Disease,22,0
+2016-12-12,Bhubaneswar,Acute Diarrhoeal Disease,11,0
+2018-01-29,Bhubaneswar,Acute Diarrhoeal Disease,20,0
+2018-08-06,Bhubaneswar,Acute Diarrhoeal Disease,9,0
+2019-08-26,Bhubaneswar,Acute Diarrhoeal Disease,16,1
+2019-09-16,Bhubaneswar,Acute Diarrhoeal Disease,9,1
+2022-06-06,Bhubaneswar,Acute Diarrhoeal Disease,7,0
+2014-07-07,Bhubaneswar,Cholera,10,0
+2017-01-23,Chandigarh,Acute Diarrhoeal Disease,246,0
+2017-03-06,Chandigarh,Acute Diarrhoeal Disease,64,0
+2018-01-08,Chandigarh,Acute Diarrhoeal Disease,31,0
+2018-06-11,Chandigarh,Acute Diarrhoeal Disease,141,0
+2011-08-01,Chandigarh,Cholera,5,0
+2012-06-18,Chandigarh,Cholera,6,0
+2015-07-20,Chandigarh,Cholera,2,0
+2015-07-27,Chandigarh,Cholera,2,0
+2015-08-03,Chandigarh,Cholera,59,0
+2015-09-14,Chandigarh,Cholera,3,0
+2016-06-06,Chandigarh,Cholera,122,0
+2017-06-12,Chandigarh,Cholera,3,0
+2021-07-26,Chandigarh,Cholera,19,0
+2009-10-26,Chandigarh,Dengue,8,0
+2010-08-30,Chandigarh,Dengue,103,0
+2010-10-04,Chandigarh,Dengue,25,0
+2012-09-03,Chandigarh,Dengue,2466,0
+2015-08-24,Chandigarh,Dengue,210,0
+2015-08-31,Chandigarh,Dengue,1824,0
+2016-08-29,Chandigarh,Dengue,17,0
+2017-08-07,Chandigarh,Dengue,1015,0
+2018-08-27,Chandigarh,Dengue,18,0
+2020-11-09,Chandigarh,Dengue,11,0
+2020-12-07,Chandigarh,Dengue,13,0
+2011-06-06,Coimbatore,Acute Diarrhoeal Disease,66,0
+2011-08-22,Coimbatore,Acute Diarrhoeal Disease,20,0
+2014-06-16,Coimbatore,Acute Diarrhoeal Disease,44,0
+2014-06-23,Coimbatore,Acute Diarrhoeal Disease,17,0
+2014-07-07,Coimbatore,Acute Diarrhoeal Disease,15,0
+2009-11-23,Coimbatore,Chikungunya,47,0
+2011-08-29,Coimbatore,Chikungunya,10,0
+2011-09-12,Coimbatore,Chikungunya,12,0
+2009-12-21,Coimbatore,Dengue,99,0
+2009-08-24,Dehradun,Acute Diarrhoeal Disease,143,0
+2013-04-15,Dehradun,Acute Diarrhoeal Disease,29,0
+2013-06-10,Dehradun,Acute Diarrhoeal Disease,15,0
+2013-07-01,Dehradun,Acute Diarrhoeal Disease,45,2
+2019-07-15,Dehradun,Acute Diarrhoeal Disease,29,0
+2021-09-06,Dehradun,Acute Diarrhoeal Disease,10,1
+2021-09-27,Dehradun,Acute Diarrhoeal Disease,25,0
+2009-12-21,Dehradun,Cholera,4,0
+2010-09-13,Dehradun,Dengue,19,0
+2016-07-18,Dehradun,Dengue,41,0
+2013-06-17,Delhi,Acute Diarrhoeal Disease,190,2
+2014-09-15,Delhi,Acute Diarrhoeal Disease,21,0
+2015-01-19,Delhi,Acute Diarrhoeal Disease,17,0
+2015-07-27,Delhi,Acute Diarrhoeal Disease,21,0
+2016-01-04,Delhi,Acute Diarrhoeal Disease,13,0
+2016-03-21,Delhi,Acute Diarrhoeal Disease,47,0
+2016-10-17,Delhi,Acute Diarrhoeal Disease,25,0
+2013-07-08,Delhi,Cholera,50,1
+2013-08-26,Delhi,Cholera,50,1
+2016-07-04,Delhi,Cholera,26,0
+2018-07-30,Delhi,Cholera,12,0
+2019-06-10,Delhi,Cholera,4,0
+2019-07-22,Delhi,Cholera,5,0
+2013-07-08,Delhi,Dengue,6979,10
+2014-12-29,Delhi,Dengue,1255,4
+2015-06-29,Delhi,Dengue,72136,166
+2017-09-18,Delhi,Dengue,22,0
+2018-08-06,Delhi,Dengue,48,0
+2019-10-21,Delhi,Dengue,12,0
+2011-06-27,Gaya,Acute Diarrhoeal Disease,20,0
+2011-07-18,Gaya,Acute Diarrhoeal Disease,42,0
+2011-07-25,Gaya,Acute Diarrhoeal Disease,12,0
+2011-08-08,Gaya,Acute Diarrhoeal Disease,17,0
+2011-08-15,Gaya,Acute Diarrhoeal Disease,52,0
+2012-06-18,Gaya,Acute Diarrhoeal Disease,54,0
+2012-07-09,Gaya,Acute Diarrhoeal Disease,25,0
+2012-07-16,Gaya,Acute Diarrhoeal Disease,25,0
+2012-07-30,Gaya,Acute Diarrhoeal Disease,31,3
+2012-08-13,Gaya,Acute Diarrhoeal Disease,62,2
+2013-04-15,Gaya,Acute Diarrhoeal Disease,24,0
+2013-06-03,Gaya,Acute Diarrhoeal Disease,72,1
+2014-06-02,Gaya,Acute Diarrhoeal Disease,90,1
+2016-04-25,Gaya,Acute Diarrhoeal Disease,88,0
+2011-08-22,Gaya,Acute Encephalitis Syndrome,201,48
+2012-05-28,Gaya,Acute Encephalitis Syndrome,32,17
+2015-06-29,Gaya,Dengue,1204,0
+2011-06-27,Gaya,Malaria,53,0
+2012-11-12,Gaya,Malaria,23,0
+2014-09-15,Gaya,Malaria,110,0
+2016-05-09,Gaya,Malaria,367,0
+2010-04-26,Guntur,Acute Diarrhoeal Disease,45,0
+2018-01-29,Guntur,Acute Diarrhoeal Disease,7,2
+2018-02-26,Guntur,Acute Diarrhoeal Disease,168,0
+2018-03-05,Guntur,Acute Diarrhoeal Disease,1987,4
+2018-03-26,Guntur,Acute Diarrhoeal Disease,21,0
+2018-04-09,Guntur,Acute Diarrhoeal Disease,19,0
+2018-05-28,Guntur,Acute Diarrhoeal Disease,35,0
+2018-06-11,Guntur,Acute Diarrhoeal Disease,53,0
+2019-05-13,Guntur,Acute Diarrhoeal Disease,23,2
+2019-09-23,Guntur,Acute Diarrhoeal Disease,38,0
+2009-06-29,Guwahati,Acute Diarrhoeal Disease,5,1
+2009-10-12,Guwahati,Acute Diarrhoeal Disease,31,0
+2010-08-09,Guwahati,Acute Diarrhoeal Disease,70,0
+2010-09-20,Guwahati,Acute Diarrhoeal Disease,21,0
+2012-12-03,Guwahati,Acute Diarrhoeal Disease,27,0
+2014-06-02,Guwahati,Acute Diarrhoeal Disease,84,1
+2014-07-07,Guwahati,Acute Diarrhoeal Disease,208,2
+2014-12-15,Guwahati,Acute Diarrhoeal Disease,20,0
+2015-02-09,Guwahati,Acute Diarrhoeal Disease,13,0
+2015-11-30,Guwahati,Acute Diarrhoeal Disease,31,0
+2016-06-06,Guwahati,Acute Diarrhoeal Disease,13,0
+2016-08-29,Guwahati,Acute Diarrhoeal Disease,53,0
+2016-09-19,Guwahati,Acute Diarrhoeal Disease,22,0
+2017-08-21,Guwahati,Acute Diarrhoeal Disease,16,0
+2017-09-04,Guwahati,Acute Diarrhoeal Disease,25,0
+2017-10-09,Guwahati,Acute Diarrhoeal Disease,34,0
+2018-04-02,Guwahati,Acute Diarrhoeal Disease,41,0
+2018-04-30,Guwahati,Acute Diarrhoeal Disease,11,0
+2019-04-29,Guwahati,Acute Diarrhoeal Disease,13,0
+2019-12-30,Guwahati,Acute Diarrhoeal Disease,58,0
+2020-10-19,Guwahati,Acute Diarrhoeal Disease,21,0
+2013-02-04,Guwahati,Acute Encephalitis Syndrome,57,7
+2016-08-15,Guwahati,Chikungunya,33,0
+2016-10-24,Guwahati,Chikungunya,33,0
+2013-07-29,Guwahati,Cholera,14,0
+2013-07-22,Guwahati,Dengue,130,0
+2015-07-13,Guwahati,Dengue,1242,2
+2016-04-18,Guwahati,Dengue,520,1
+2016-12-26,Guwahati,Dengue,33,0
+2014-11-10,Guwahati,Malaria,36,1
+2010-05-03,Hyderabad,Acute Diarrhoeal Disease,242,0
+2011-03-28,Hyderabad,Acute Diarrhoeal Disease,168,0
+2013-07-29,Hyderabad,Acute Diarrhoeal Disease,147,1
+2013-09-09,Hyderabad,Acute Diarrhoeal Disease,80,0
+2015-06-29,Hyderabad,Acute Diarrhoeal Disease,55,0
+2016-07-04,Hyderabad,Acute Diarrhoeal Disease,100,0
+2018-10-22,Hyderabad,Acute Diarrhoeal Disease,27,0
+2022-04-04,Hyderabad,Acute Diarrhoeal Disease,95,0
+2009-08-03,Indore,Acute Diarrhoeal Disease,70,0
+2010-09-20,Indore,Cholera,2,0
+2011-07-11,Indore,Cholera,1,0
+2015-07-27,Indore,Cholera,6,0
+2015-08-10,Indore,Cholera,3,0
+2015-08-17,Indore,Cholera,5,0
+2016-05-16,Indore,Cholera,3,0
+2009-08-31,Indore,Dengue,78,0
+2009-10-19,Indore,Dengue,73,0
+2009-10-26,Indore,Dengue,11,0
+2009-11-02,Indore,Dengue,75,0
+2009-06-15,Jaipur,Acute Diarrhoeal Disease,152,0
+2009-07-20,Jaipur,Acute Diarrhoeal Disease,74,0
+2009-07-27,Jaipur,Acute Diarrhoeal Disease,15,1
+2010-06-21,Jaipur,Acute Diarrhoeal Disease,20,0
+2010-08-09,Jaipur,Acute Diarrhoeal Disease,190,0
+2012-04-02,Jaipur,Acute Diarrhoeal Disease,81,0
+2016-06-06,Jaipur,Acute Diarrhoeal Disease,16,0
+2019-01-28,Jaipur,Acute Diarrhoeal Disease,100,0
+2010-03-22,Jaipur,Chikungunya,30,0
+2010-07-12,Jaipur,Cholera,2516,0
+2015-12-14,Jaipur,Cholera,7,0
+2016-04-04,Jaipur,Cholera,59,2
+2016-08-08,Jaipur,Cholera,546,0
+2011-05-09,Jaipur,Malaria,24,0
+2016-06-06,Jodhpur,Acute Diarrhoeal Disease,24,0
+2012-09-24,Kanpur,Dengue,742,0
+2015-07-27,Kanpur,Dengue,38,1
+2014-04-21,Kochi,Acute Diarrhoeal Disease,15,0
+2015-04-20,Kochi,Acute Diarrhoeal Disease,156,0
+2015-06-15,Kochi,Acute Diarrhoeal Disease,156,0
+2015-11-02,Kochi,Acute Diarrhoeal Disease,260,0
+2015-12-07,Kochi,Acute Diarrhoeal Disease,86,0
+2015-12-28,Kochi,Acute Diarrhoeal Disease,15,0
+2016-10-10,Kochi,Acute Diarrhoeal Disease,17,0
+2016-12-05,Kochi,Acute Diarrhoeal Disease,17,0
+2017-03-27,Kochi,Acute Diarrhoeal Disease,35,0
+2018-05-14,Kochi,Acute Diarrhoeal Disease,37,0
+2020-12-28,Kochi,Acute Diarrhoeal Disease,92,0
+2021-01-25,Kochi,Acute Diarrhoeal Disease,23,0
+2021-02-22,Kochi,Acute Diarrhoeal Disease,26,0
+2021-03-08,Kochi,Acute Diarrhoeal Disease,37,0
+2021-03-22,Kochi,Acute Diarrhoeal Disease,19,0
+2021-04-05,Kochi,Acute Diarrhoeal Disease,50,0
+2021-10-25,Kochi,Acute Diarrhoeal Disease,61,0
+2021-12-06,Kochi,Acute Diarrhoeal Disease,15,0
+2021-12-13,Kochi,Acute Diarrhoeal Disease,24,0
+2021-12-20,Kochi,Acute Diarrhoeal Disease,14,0
+2022-02-21,Kochi,Acute Diarrhoeal Disease,42,0
+2022-03-07,Kochi,Acute Diarrhoeal Disease,16,0
+2022-03-21,Kochi,Acute Diarrhoeal Disease,21,0
+2022-05-09,Kochi,Acute Diarrhoeal Disease,65,0
+2014-08-11,Kochi,Chikungunya,32,0
+2010-03-08,Kochi,Dengue,9,0
+2011-06-27,Kochi,Dengue,3,0
+2015-03-23,Kochi,Dengue,18,0
+2015-05-11,Kochi,Dengue,14,0
+2015-06-15,Kochi,Dengue,18,0
+2015-06-29,Kochi,Dengue,25,0
+2016-02-22,Kochi,Dengue,16,0
+2016-03-07,Kochi,Dengue,22,0
+2016-04-11,Kochi,Dengue,9,0
+2016-04-18,Kochi,Dengue,16,0
+2016-05-16,Kochi,Dengue,12,0
+2016-05-23,Kochi,Dengue,9,0
+2016-06-27,Kochi,Dengue,12,0
+2016-07-11,Kochi,Dengue,13,0
+2016-08-29,Kochi,Dengue,16,0
+2016-09-26,Kochi,Dengue,23,0
+2016-12-05,Kochi,Dengue,16,0
+2017-03-27,Kochi,Dengue,56,0
+2017-05-22,Kochi,Dengue,14,0
+2018-04-09,Kochi,Dengue,37,0
+2018-05-21,Kochi,Dengue,39,0
+2019-04-29,Kochi,Dengue,30,0
+2019-05-20,Kochi,Dengue,36,0
+2019-06-17,Kochi,Dengue,24,0
+2019-08-19,Kochi,Dengue,15,0
+2019-10-14,Kochi,Dengue,36,0
+2019-10-28,Kochi,Dengue,17,0
+2020-03-30,Kochi,Dengue,17,0
+2020-04-13,Kochi,Dengue,43,0
+2020-05-25,Kochi,Dengue,20,0
+2021-05-03,Kochi,Dengue,24,1
+2022-03-28,Kochi,Dengue,16,0
+2022-04-18,Kochi,Dengue,69,0
+2010-04-12,Kolkata,Acute Diarrhoeal Disease,121,0
+2010-06-28,Kolkata,Acute Diarrhoeal Disease,24,0
+2011-05-30,Kolkata,Acute Diarrhoeal Disease,327,3
+2011-09-19,Kolkata,Acute Diarrhoeal Disease,493,0
+2012-02-13,Kolkata,Acute Diarrhoeal Disease,76,0
+2013-07-08,Kolkata,Acute Diarrhoeal Disease,32,3
+2014-09-22,Kolkata,Acute Diarrhoeal Disease,17,0
+2016-04-25,Kolkata,Acute Diarrhoeal Disease,35,0
+2018-03-12,Kolkata,Acute Diarrhoeal Disease,6,0
+2021-04-05,Kolkata,Acute Diarrhoeal Disease,31,0
+2021-09-06,Kolkata,Acute Diarrhoeal Disease,42,0
+2009-10-19,Kolkata,Chikungunya,803,0
+2011-09-05,Kolkata,Chikungunya,590,0
+2010-05-10,Kolkata,Cholera,180,3
+2011-07-11,Kolkata,Cholera,78,0
+2013-09-02,Kolkata,Cholera,164,0
+2019-05-06,Kolkata,Cholera,108,2
+2022-04-11,Kolkata,Cholera,53,0
+2011-10-17,Kolkata,Dengue,84,0
+2021-10-11,Kolkata,Dengue,290,0
+2010-02-08,Kozhikode,Acute Diarrhoeal Disease,13,0
+2012-02-13,Kozhikode,Acute Diarrhoeal Disease,17,0
+2022-05-02,Kozhikode,Acute Diarrhoeal Disease,100,0
+2022-05-23,Kozhikode,Acute Diarrhoeal Disease,42,0
+2009-07-27,Kozhikode,Chikungunya,82,0
+2017-07-31,Kozhikode,Cholera,6,0
+2021-12-06,Kozhikode,Cholera,1,0
+2015-04-20,Kozhikode,Dengue,11,0
+2015-05-04,Kozhikode,Dengue,48,1
+2016-04-18,Kozhikode,Dengue,22,0
+2016-05-16,Kozhikode,Dengue,16,0
+2017-02-27,Kozhikode,Dengue,40,0
+2017-03-20,Kozhikode,Dengue,65,0
+2017-04-03,Kozhikode,Dengue,32,0
+2017-05-22,Kozhikode,Dengue,65,0
+2018-06-11,Kozhikode,Dengue,37,0
+2019-04-08,Kozhikode,Dengue,23,0
+2019-04-15,Kozhikode,Dengue,20,0
+2019-12-02,Kozhikode,Dengue,25,0
+2020-01-20,Kozhikode,Dengue,30,0
+2020-05-25,Kozhikode,Dengue,33,0
+2021-04-05,Kozhikode,Dengue,43,0
+2021-05-03,Kozhikode,Dengue,64,0
+2021-05-10,Kozhikode,Dengue,64,0
+2021-05-17,Kozhikode,Dengue,24,0
+2015-11-09,Kozhikode,Malaria,12,0
+2009-10-19,Lucknow,Acute Diarrhoeal Disease,47,0
+2010-04-19,Lucknow,Acute Diarrhoeal Disease,43,1
+2012-07-09,Lucknow,Acute Diarrhoeal Disease,26,1
+2012-07-16,Lucknow,Acute Diarrhoeal Disease,30,2
+2012-07-23,Lucknow,Acute Diarrhoeal Disease,20,0
+2012-08-06,Lucknow,Acute Diarrhoeal Disease,29,0
+2013-04-08,Lucknow,Acute Diarrhoeal Disease,12,0
+2014-03-31,Lucknow,Acute Diarrhoeal Disease,11,0
+2014-12-22,Lucknow,Acute Diarrhoeal Disease,17,0
+2015-07-06,Lucknow,Acute Diarrhoeal Disease,17,0
+2015-08-31,Lucknow,Acute Diarrhoeal Disease,12,0
+2015-09-14,Lucknow,Acute Diarrhoeal Disease,19,0
+2015-09-28,Lucknow,Acute Diarrhoeal Disease,10,0
+2016-06-20,Lucknow,Acute Diarrhoeal Disease,10,0
+2021-08-16,Lucknow,Acute Diarrhoeal Disease,73,0
+2021-10-11,Lucknow,Acute Diarrhoeal Disease,12,0
+2021-10-25,Lucknow,Acute Diarrhoeal Disease,20,0
+2021-08-09,Lucknow,Cholera,138,1
+2021-09-27,Lucknow,Cholera,13,0
+2009-07-27,Ludhiana,Acute Diarrhoeal Disease,50,1
+2010-01-04,Ludhiana,Acute Diarrhoeal Disease,104,0
+2010-08-23,Ludhiana,Acute Diarrhoeal Disease,94,6
+2012-09-03,Ludhiana,Acute Diarrhoeal Disease,23,0
+2014-05-12,Ludhiana,Acute Diarrhoeal Disease,11,1
+2018-06-18,Ludhiana,Acute Diarrhoeal Disease,154,3
+2010-07-05,Ludhiana,Cholera,4,0
+2011-07-18,Ludhiana,Cholera,7,0
+2013-09-02,Ludhiana,Cholera,15,0
+2014-07-21,Ludhiana,Cholera,63,3
+2014-08-11,Ludhiana,Cholera,10,0
+2015-08-03,Ludhiana,Cholera,414,4
+2017-06-19,Ludhiana,Cholera,86,0
+2017-07-10,Ludhiana,Cholera,171,1
+2017-07-24,Ludhiana,Cholera,106,0
+2017-08-14,Ludhiana,Cholera,459,1
+2018-07-16,Ludhiana,Cholera,141,2
+2018-08-27,Ludhiana,Cholera,38,0
+2018-09-10,Ludhiana,Cholera,12,0
+2011-01-24,Madurai,Acute Diarrhoeal Disease,10,0
+2011-02-07,Madurai,Acute Diarrhoeal Disease,15,1
+2011-05-23,Madurai,Acute Diarrhoeal Disease,9,0
+2012-07-16,Madurai,Acute Diarrhoeal Disease,61,0
+2014-01-20,Madurai,Acute Diarrhoeal Disease,45,0
+2014-07-28,Madurai,Acute Diarrhoeal Disease,20,0
+2015-08-10,Madurai,Acute Diarrhoeal Disease,11,0
+2015-08-24,Madurai,Acute Diarrhoeal Disease,46,0
+2016-10-17,Madurai,Acute Diarrhoeal Disease,35,0
+2017-07-03,Madurai,Acute Diarrhoeal Disease,33,0
+2019-02-11,Madurai,Acute Diarrhoeal Disease,41,0
+2021-10-18,Madurai,Acute Diarrhoeal Disease,21,0
+2014-10-06,Madurai,Chikungunya,22,0
+2017-08-14,Madurai,Chikungunya,72,0
+2018-03-05,Madurai,Chikungunya,49,0
+2018-05-07,Madurai,Chikungunya,26,0
+2018-05-28,Madurai,Chikungunya,30,0
+2018-07-02,Madurai,Chikungunya,20,0
+2018-07-09,Madurai,Chikungunya,64,0
+2018-07-30,Madurai,Chikungunya,120,0
+2019-03-25,Madurai,Chikungunya,39,0
+2019-05-27,Madurai,Chikungunya,79,0
+2019-08-05,Madurai,Chikungunya,32,0
+2019-10-14,Madurai,Chikungunya,80,0
+2019-10-28,Madurai,Chikungunya,49,0
+2019-11-11,Madurai,Chikungunya,26,0
+2012-02-20,Madurai,Cholera,12,0
+2012-09-03,Madurai,Dengue,79,5
+2013-03-04,Madurai,Dengue,11,0
+2014-09-15,Madurai,Dengue,38,0
+2017-07-31,Madurai,Dengue,49,0
+2017-09-25,Madurai,Dengue,77,0
+2019-11-11,Madurai,Dengue,40,0
+2009-09-28,Mumbai,Acute Diarrhoeal Disease,13,0
+2010-06-28,Mumbai,Acute Diarrhoeal Disease,25,0
+2010-09-06,Mumbai,Acute Diarrhoeal Disease,41,1
+2010-10-18,Mumbai,Acute Diarrhoeal Disease,38,0
+2010-10-25,Mumbai,Acute Diarrhoeal Disease,42,0
+2010-12-27,Mumbai,Acute Diarrhoeal Disease,17,0
+2011-06-13,Mumbai,Acute Diarrhoeal Disease,37,0
+2011-07-11,Mumbai,Acute Diarrhoeal Disease,45,0
+2011-09-26,Mumbai,Acute Diarrhoeal Disease,11,0
+2012-07-02,Mumbai,Acute Diarrhoeal Disease,26,0
+2012-07-30,Mumbai,Acute Diarrhoeal Disease,20,0
+2012-10-29,Mumbai,Acute Diarrhoeal Disease,18,0
+2013-07-29,Mumbai,Acute Diarrhoeal Disease,20,0
+2013-10-07,Mumbai,Acute Diarrhoeal Disease,18,0
+2013-10-14,Mumbai,Acute Diarrhoeal Disease,24,0
+2013-11-11,Mumbai,Acute Diarrhoeal Disease,14,0
+2014-10-27,Mumbai,Acute Diarrhoeal Disease,388,0
+2015-02-16,Mumbai,Acute Diarrhoeal Disease,45,0
+2015-06-29,Mumbai,Acute Diarrhoeal Disease,38,0
+2015-09-21,Mumbai,Acute Diarrhoeal Disease,27,0
+2015-12-07,Mumbai,Acute Diarrhoeal Disease,14,0
+2016-06-06,Mumbai,Acute Diarrhoeal Disease,389,0
+2016-06-27,Mumbai,Acute Diarrhoeal Disease,25,0
+2016-07-18,Mumbai,Acute Diarrhoeal Disease,36,0
+2018-10-22,Mumbai,Acute Diarrhoeal Disease,30,0
+2010-02-15,Mumbai,Chikungunya,61,0
+2021-01-25,Mumbai,Chikungunya,2,0
+2021-08-09,Mumbai,Chikungunya,6,0
+2011-04-18,Mumbai,Cholera,17,0
+2013-10-14,Mumbai,Cholera,59,1
+2011-07-04,Mumbai,Dengue,43,0
+2012-06-18,Mumbai,Dengue,11,1
+2012-08-06,Mumbai,Dengue,18,0
+2012-10-01,Mumbai,Dengue,10,1
+2012-11-05,Mumbai,Dengue,25,1
+2013-10-21,Mumbai,Dengue,54,0
+2013-11-18,Mumbai,Dengue,52,0
+2014-03-24,Mumbai,Dengue,20,1
+2014-04-14,Mumbai,Dengue,14,0
+2017-01-02,Mumbai,Dengue,86,1
+2017-04-24,Mumbai,Dengue,89,0
+2017-05-01,Mumbai,Dengue,56,0
+2017-09-18,Mumbai,Dengue,7,1
+2017-10-09,Mumbai,Dengue,24,3
+2018-06-25,Mumbai,Dengue,16,0
+2019-01-14,Mumbai,Dengue,9,1
+2019-06-24,Mumbai,Dengue,5,1
+2019-07-01,Mumbai,Dengue,5,1
+2019-07-15,Mumbai,Dengue,61,4
+2019-08-12,Mumbai,Dengue,4,1
+2019-08-26,Mumbai,Dengue,6,1
+2019-09-09,Mumbai,Dengue,25,0
+2020-01-20,Mumbai,Dengue,6,0
+2021-04-26,Mumbai,Dengue,2,1
+2021-08-16,Mumbai,Dengue,5,0
+2021-09-27,Mumbai,Dengue,5,1
+2021-10-25,Mumbai,Dengue,1,1
+2021-11-01,Mumbai,Dengue,1,1
+2011-05-02,Mumbai,Malaria,20,0
+2011-05-23,Mumbai,Malaria,17,0
+2011-11-14,Mumbai,Malaria,124,0
+2012-07-02,Mumbai,Malaria,87,0
+2012-09-10,Mumbai,Malaria,10,1
+2012-10-08,Mumbai,Malaria,9,1
+2013-06-24,Mumbai,Malaria,11,0
+2013-07-15,Mumbai,Malaria,37,0
+2017-02-06,Mumbai,Malaria,26,1
+2017-06-05,Mumbai,Malaria,15,1
+2017-09-11,Mumbai,Malaria,1,1
+2019-08-19,Mumbai,Malaria,7,1
+2021-01-04,Mumbai,Malaria,2,1
+2021-04-26,Mumbai,Malaria,2,1
+2011-04-11,Mysuru,Acute Diarrhoeal Disease,28,0
+2011-04-18,Mysuru,Acute Diarrhoeal Disease,26,0
+2014-04-07,Mysuru,Acute Diarrhoeal Disease,33,0
+2015-11-23,Mysuru,Acute Diarrhoeal Disease,65,0
+2016-01-04,Mysuru,Acute Diarrhoeal Disease,40,0
+2017-04-24,Mysuru,Acute Diarrhoeal Disease,40,0
+2019-03-25,Mysuru,Acute Diarrhoeal Disease,61,0
+2019-11-04,Mysuru,Acute Diarrhoeal Disease,68,0
+2020-01-13,Mysuru,Acute Diarrhoeal Disease,37,0
+2022-05-30,Mysuru,Acute Diarrhoeal Disease,41,0
+2014-06-23,Mysuru,Chikungunya,15,0
+2014-07-07,Mysuru,Chikungunya,66,0
+2010-04-19,Mysuru,Cholera,5,0
+2010-05-31,Mysuru,Cholera,17,0
+2011-04-18,Mysuru,Cholera,21,0
+2011-05-30,Mysuru,Cholera,33,0
+2011-06-06,Mysuru,Cholera,17,0
+2012-03-12,Mysuru,Cholera,12,0
+2012-04-02,Mysuru,Cholera,181,0
+2012-04-30,Mysuru,Cholera,36,0
+2012-05-07,Mysuru,Cholera,44,0
+2013-04-08,Mysuru,Cholera,129,0
+2014-05-12,Mysuru,Cholera,32,0
+2015-11-16,Mysuru,Cholera,65,0
+2016-02-01,Mysuru,Cholera,33,0
+2016-02-29,Mysuru,Cholera,80,0
+2016-04-11,Mysuru,Cholera,30,0
+2016-04-18,Mysuru,Cholera,22,0
+2013-05-06,Mysuru,Dengue,24,0
+2013-05-13,Mysuru,Dengue,46,0
+2013-05-27,Mysuru,Dengue,91,0
+2013-06-03,Mysuru,Dengue,10,0
+2013-06-17,Mysuru,Dengue,11,0
+2013-08-19,Mysuru,Dengue,30,0
+2021-09-20,Mysuru,Dengue,13,0
+2010-02-22,Nagpur,Acute Diarrhoeal Disease,81,0
+2010-03-08,Nagpur,Acute Diarrhoeal Disease,115,0
+2012-08-27,Nagpur,Acute Diarrhoeal Disease,40,0
+2014-01-20,Nagpur,Acute Diarrhoeal Disease,71,0
+2014-05-26,Nagpur,Acute Diarrhoeal Disease,14,0
+2015-05-04,Nagpur,Acute Diarrhoeal Disease,45,0
+2015-05-25,Nagpur,Acute Diarrhoeal Disease,64,0
+2015-06-01,Nagpur,Acute Diarrhoeal Disease,67,0
+2015-06-15,Nagpur,Acute Diarrhoeal Disease,16,0
+2015-08-17,Nagpur,Acute Diarrhoeal Disease,31,0
+2016-03-14,Nagpur,Acute Diarrhoeal Disease,15,0
+2016-05-09,Nagpur,Acute Diarrhoeal Disease,55,0
+2016-05-23,Nagpur,Acute Diarrhoeal Disease,194,0
+2016-05-30,Nagpur,Acute Diarrhoeal Disease,224,0
+2017-06-19,Nagpur,Acute Diarrhoeal Disease,100,0
+2017-10-30,Nagpur,Acute Diarrhoeal Disease,27,0
+2018-07-09,Nagpur,Acute Diarrhoeal Disease,65,0
+2018-08-13,Nagpur,Acute Diarrhoeal Disease,24,0
+2018-11-26,Nagpur,Acute Diarrhoeal Disease,91,0
+2019-08-05,Nagpur,Acute Diarrhoeal Disease,27,0
+2022-05-30,Nagpur,Acute Diarrhoeal Disease,41,0
+2022-06-13,Nagpur,Acute Diarrhoeal Disease,47,0
+2011-08-08,Nagpur,Acute Encephalitis Syndrome,2,2
+2019-08-12,Nagpur,Acute Encephalitis Syndrome,1,1
+2014-09-15,Nagpur,Chikungunya,15,1
+2017-08-14,Nagpur,Chikungunya,38,0
+2012-08-27,Nagpur,Cholera,161,0
+2015-06-15,Nagpur,Cholera,22,0
+2016-07-11,Nagpur,Cholera,858,2
+2013-07-15,Nagpur,Dengue,12,0
+2014-08-11,Nagpur,Dengue,36,0
+2014-09-15,Nagpur,Dengue,30,1
+2014-09-29,Nagpur,Dengue,49,2
+2014-10-20,Nagpur,Dengue,16,3
+2014-11-03,Nagpur,Dengue,22,1
+2015-07-27,Nagpur,Dengue,25,0
+2016-09-05,Nagpur,Dengue,37,0
+2016-11-21,Nagpur,Dengue,6,0
+2017-09-11,Nagpur,Dengue,5,0
+2017-10-02,Nagpur,Dengue,529,4
+2018-08-20,Nagpur,Dengue,18,1
+2018-09-10,Nagpur,Dengue,52,1
+2018-09-17,Nagpur,Dengue,15,0
+2019-08-26,Nagpur,Dengue,23,1
+2021-07-05,Nagpur,Dengue,4,1
+2013-05-13,Panaji,Acute Diarrhoeal Disease,74,0
+2018-02-05,Panaji,Acute Diarrhoeal Disease,46,0
+2018-09-03,Panaji,Acute Diarrhoeal Disease,35,0
+2019-02-04,Panaji,Acute Diarrhoeal Disease,19,0
+2013-05-27,Panaji,Cholera,97,1
+2018-05-28,Panaji,Dengue,49,0
+2018-06-04,Panaji,Dengue,43,0
+2019-03-25,Panaji,Dengue,5,0
+2010-08-23,Patna,Acute Diarrhoeal Disease,15,1
+2011-07-25,Patna,Acute Diarrhoeal Disease,7,2
+2011-08-29,Patna,Acute Diarrhoeal Disease,16,0
+2012-07-23,Patna,Acute Diarrhoeal Disease,14,1
+2015-07-27,Patna,Acute Diarrhoeal Disease,28,0
+2016-04-11,Patna,Acute Diarrhoeal Disease,38,0
+2016-09-26,Patna,Acute Diarrhoeal Disease,5,1
+2017-08-14,Patna,Acute Diarrhoeal Disease,20,0
+2012-09-10,Patna,Dengue,272,1
+2014-10-13,Patna,Dengue,11,1
+2015-06-29,Patna,Dengue,3825,2
+2011-08-08,Patna,Malaria,6,1
+2018-04-02,Patna,Malaria,5,3
+2010-03-01,Pune,Acute Diarrhoeal Disease,131,0
+2011-05-23,Pune,Acute Diarrhoeal Disease,141,0
+2011-06-20,Pune,Acute Diarrhoeal Disease,311,0
+2013-03-11,Pune,Acute Diarrhoeal Disease,75,0
+2013-10-14,Pune,Acute Diarrhoeal Disease,50,0
+2014-08-25,Pune,Acute Diarrhoeal Disease,36,0
+2015-02-09,Pune,Acute Diarrhoeal Disease,55,0
+2015-03-30,Pune,Acute Diarrhoeal Disease,7,0
+2015-05-11,Pune,Acute Diarrhoeal Disease,10,0
+2015-06-22,Pune,Acute Diarrhoeal Disease,154,0
+2015-07-20,Pune,Acute Diarrhoeal Disease,36,0
+2015-09-21,Pune,Acute Diarrhoeal Disease,35,0
+2015-10-26,Pune,Acute Diarrhoeal Disease,65,0
+2016-05-30,Pune,Acute Diarrhoeal Disease,32,0
+2019-09-23,Pune,Acute Diarrhoeal Disease,45,0
+2022-05-16,Pune,Acute Diarrhoeal Disease,97,0
+2017-10-02,Pune,Acute Encephalitis Syndrome,9,0
+2016-04-04,Pune,Chikungunya,24,0
+2016-04-18,Pune,Chikungunya,24,0
+2016-05-16,Pune,Chikungunya,137,0
+2017-06-12,Pune,Chikungunya,128,0
+2017-09-04,Pune,Chikungunya,10,0
+2018-04-09,Pune,Chikungunya,18,0
+2018-10-01,Pune,Chikungunya,33,0
+2020-10-26,Pune,Chikungunya,7,0
+2021-02-08,Pune,Chikungunya,25,0
+2021-05-31,Pune,Chikungunya,6,0
+2021-06-07,Pune,Chikungunya,42,0
+2021-07-19,Pune,Chikungunya,5,0
+2021-08-09,Pune,Chikungunya,7,0
+2011-07-18,Pune,Cholera,46,0
+2011-08-29,Pune,Cholera,7,1
+2013-09-23,Pune,Cholera,8,0
+2011-08-22,Pune,Dengue,22,2
+2011-12-19,Pune,Dengue,34,0
+2012-05-07,Pune,Dengue,6,1
+2016-01-04,Pune,Dengue,22,0
+2016-04-04,Pune,Dengue,47,0
+2016-04-18,Pune,Dengue,24,0
+2016-07-18,Pune,Dengue,31,1
+2017-05-08,Pune,Dengue,26,0
+2017-07-24,Pune,Dengue,8,1
+2017-08-14,Pune,Dengue,40,0
+2017-08-28,Pune,Dengue,6,1
+2017-09-25,Pune,Dengue,13,2
+2017-10-23,Pune,Dengue,1,1
+2017-11-06,Pune,Dengue,3,1
+2018-09-17,Pune,Dengue,51,0
+2018-10-01,Pune,Dengue,51,0
+2019-07-29,Pune,Dengue,82,0
+2019-08-05,Pune,Dengue,2,0
+2019-08-26,Pune,Dengue,44,0
+2020-06-01,Pune,Dengue,5,0
+2020-11-16,Pune,Dengue,16,1
+2021-06-07,Pune,Dengue,23,0
+2021-06-21,Pune,Dengue,6,0
+2022-04-18,Pune,Dengue,12,0
+2022-05-16,Pune,Dengue,21,0
+2009-08-03,Raipur,Acute Diarrhoeal Disease,11,0
+2011-07-18,Raipur,Acute Diarrhoeal Disease,38,0
+2011-08-08,Raipur,Acute Diarrhoeal Disease,67,0
+2011-08-29,Raipur,Acute Diarrhoeal Disease,103,0
+2011-09-19,Raipur,Acute Diarrhoeal Disease,114,0
+2012-07-09,Raipur,Acute Diarrhoeal Disease,168,0
+2012-08-13,Raipur,Acute Diarrhoeal Disease,54,0
+2013-04-22,Raipur,Acute Diarrhoeal Disease,26,0
+2014-09-15,Raipur,Acute Diarrhoeal Disease,81,0
+2014-09-29,Raipur,Acute Diarrhoeal Disease,41,0
+2015-06-29,Raipur,Acute Diarrhoeal Disease,17,0
+2015-07-06,Raipur,Acute Diarrhoeal Disease,208,0
+2015-07-27,Raipur,Acute Diarrhoeal Disease,117,0
+2015-10-12,Raipur,Acute Diarrhoeal Disease,31,0
+2016-07-11,Raipur,Acute Diarrhoeal Disease,26,0
+2016-08-15,Raipur,Acute Diarrhoeal Disease,31,2
+2019-06-17,Raipur,Acute Diarrhoeal Disease,39,0
+2011-08-15,Raipur,Dengue,3,2
+2011-09-05,Raipur,Dengue,4,0
+2014-09-08,Raipur,Dengue,12,0
+2014-09-15,Raipur,Dengue,17,0
+2015-08-17,Raipur,Dengue,173,0
+2011-07-11,Raipur,Malaria,12,0
+2012-07-09,Ranchi,Acute Diarrhoeal Disease,18,1
+2013-08-19,Ranchi,Acute Diarrhoeal Disease,15,0
+2013-09-16,Ranchi,Acute Diarrhoeal Disease,35,0
+2013-10-07,Ranchi,Acute Diarrhoeal Disease,20,0
+2014-08-11,Ranchi,Acute Diarrhoeal Disease,24,0
+2016-07-18,Ranchi,Acute Diarrhoeal Disease,13,0
+2019-08-19,Ranchi,Acute Diarrhoeal Disease,13,0
+2021-06-28,Ranchi,Acute Diarrhoeal Disease,8,0
+2022-05-16,Ranchi,Acute Diarrhoeal Disease,21,0
+2015-07-20,Ranchi,Dengue,169,0
+2011-07-25,Srinagar,Acute Diarrhoeal Disease,27,0
+2020-10-26,Srinagar,Acute Diarrhoeal Disease,35,0
+2010-05-31,Surat,Acute Diarrhoeal Disease,15,0
+2010-08-09,Surat,Acute Diarrhoeal Disease,24,0
+2010-09-06,Surat,Acute Diarrhoeal Disease,20,0
+2011-01-03,Surat,Acute Diarrhoeal Disease,12,0
+2011-01-31,Surat,Acute Diarrhoeal Disease,17,0
+2011-02-28,Surat,Acute Diarrhoeal Disease,34,0
+2011-03-07,Surat,Acute Diarrhoeal Disease,32,0
+2011-05-30,Surat,Acute Diarrhoeal Disease,15,0
+2011-12-05,Surat,Acute Diarrhoeal Disease,40,0
+2012-03-26,Surat,Acute Diarrhoeal Disease,34,0
+2012-12-10,Surat,Acute Diarrhoeal Disease,26,0
+2013-03-04,Surat,Acute Diarrhoeal Disease,32,0
+2013-08-26,Surat,Acute Diarrhoeal Disease,32,0
+2014-04-07,Surat,Acute Diarrhoeal Disease,38,0
+2014-07-28,Surat,Acute Diarrhoeal Disease,26,0
+2014-11-03,Surat,Acute Diarrhoeal Disease,37,0
+2015-06-08,Surat,Acute Diarrhoeal Disease,77,0
+2015-07-13,Surat,Acute Diarrhoeal Disease,15,0
+2015-08-03,Surat,Acute Diarrhoeal Disease,61,0
+2016-03-28,Surat,Acute Diarrhoeal Disease,16,0
+2016-05-16,Surat,Acute Diarrhoeal Disease,204,0
+2016-07-04,Surat,Acute Diarrhoeal Disease,11,0
+2016-07-18,Surat,Acute Diarrhoeal Disease,31,0
+2017-09-11,Surat,Acute Diarrhoeal Disease,18,0
+2018-02-26,Surat,Acute Diarrhoeal Disease,77,0
+2018-06-18,Surat,Acute Diarrhoeal Disease,12,0
+2018-08-27,Surat,Acute Diarrhoeal Disease,54,0
+2019-08-19,Surat,Acute Diarrhoeal Disease,43,0
+2019-10-14,Surat,Acute Diarrhoeal Disease,88,0
+2021-05-24,Surat,Acute Diarrhoeal Disease,108,6
+2021-12-06,Surat,Acute Diarrhoeal Disease,22,0
+2021-12-13,Surat,Acute Diarrhoeal Disease,10,0
+2016-07-04,Surat,Cholera,21,0
+2017-12-18,Surat,Cholera,65,0
+2021-09-20,Surat,Cholera,28,0
+2021-10-04,Surat,Cholera,15,0
+2017-10-02,Thiruvananthapuram,Acute Diarrhoeal Disease,86,0
+2018-01-01,Thiruvananthapuram,Acute Diarrhoeal Disease,21,0
+2018-01-15,Thiruvananthapuram,Acute Diarrhoeal Disease,112,0
+2022-02-14,Thiruvananthapuram,Acute Diarrhoeal Disease,5,0
+2022-04-18,Thiruvananthapuram,Acute Diarrhoeal Disease,6,0
+2022-05-02,Thiruvananthapuram,Acute Diarrhoeal Disease,10,0
+2022-05-23,Thiruvananthapuram,Acute Diarrhoeal Disease,11,0
+2022-06-06,Thiruvananthapuram,Acute Diarrhoeal Disease,9,0
+2019-11-11,Thiruvananthapuram,Chikungunya,18,0
+2020-11-30,Thiruvananthapuram,Chikungunya,11,0
+2021-05-10,Thiruvananthapuram,Chikungunya,10,0
+2021-06-14,Thiruvananthapuram,Chikungunya,16,0
+2011-02-14,Thiruvananthapuram,Dengue,25,0
+2016-10-31,Thiruvananthapuram,Dengue,7,0
+2022-02-21,Thiruvananthapuram,Dengue,9,0
+2022-03-14,Thiruvananthapuram,Dengue,8,0
+2022-05-09,Thiruvananthapuram,Dengue,7,0
+2010-04-05,Thiruvananthapuram,Malaria,37,0
+2015-07-20,Thiruvananthapuram,Malaria,41,0
+2010-03-29,Tirupati,Acute Diarrhoeal Disease,14,0
+2010-04-26,Tirupati,Acute Diarrhoeal Disease,30,0
+2010-05-17,Tirupati,Acute Diarrhoeal Disease,81,0
+2010-06-14,Tirupati,Acute Diarrhoeal Disease,25,3
+2010-07-26,Tirupati,Acute Diarrhoeal Disease,9,0
+2010-11-08,Tirupati,Acute Diarrhoeal Disease,12,0
+2010-11-15,Tirupati,Acute Diarrhoeal Disease,12,0
+2011-06-20,Tirupati,Acute Diarrhoeal Disease,51,0
+2011-10-31,Tirupati,Acute Diarrhoeal Disease,45,0
+2011-11-21,Tirupati,Acute Diarrhoeal Disease,43,0
+2012-06-04,Tirupati,Acute Diarrhoeal Disease,21,1
+2012-06-25,Tirupati,Acute Diarrhoeal Disease,24,0
+2012-09-10,Tirupati,Acute Diarrhoeal Disease,70,1
+2013-01-28,Tirupati,Acute Diarrhoeal Disease,29,0
+2013-02-11,Tirupati,Acute Diarrhoeal Disease,82,0
+2013-03-18,Tirupati,Acute Diarrhoeal Disease,21,0
+2013-04-15,Tirupati,Acute Diarrhoeal Disease,16,0
+2013-04-29,Tirupati,Acute Diarrhoeal Disease,44,0
+2013-11-18,Tirupati,Acute Diarrhoeal Disease,15,0
+2014-06-16,Tirupati,Acute Diarrhoeal Disease,19,0
+2014-07-21,Tirupati,Acute Diarrhoeal Disease,14,0
+2014-11-24,Tirupati,Acute Diarrhoeal Disease,22,2
+2015-03-23,Tirupati,Acute Diarrhoeal Disease,82,0
+2015-03-30,Tirupati,Acute Diarrhoeal Disease,18,0
+2015-05-04,Tirupati,Acute Diarrhoeal Disease,23,0
+2015-05-25,Tirupati,Acute Diarrhoeal Disease,32,0
+2015-06-08,Tirupati,Acute Diarrhoeal Disease,55,1
+2016-01-25,Tirupati,Acute Diarrhoeal Disease,52,0
+2016-06-20,Tirupati,Acute Diarrhoeal Disease,75,1
+2016-07-25,Tirupati,Acute Diarrhoeal Disease,11,0
+2016-08-01,Tirupati,Acute Diarrhoeal Disease,32,0
+2016-09-26,Tirupati,Acute Diarrhoeal Disease,12,0
+2018-02-05,Tirupati,Acute Diarrhoeal Disease,42,0
+2019-06-17,Tirupati,Acute Diarrhoeal Disease,35,0
+2013-03-11,Tirupati,Chikungunya,12,0
+2017-02-27,Tirupati,Dengue,63,0
+2010-07-26,Varanasi,Acute Diarrhoeal Disease,34,0
+2016-08-15,Varanasi,Acute Diarrhoeal Disease,2,1
+2017-06-19,Varanasi,Acute Diarrhoeal Disease,16,2
+2010-03-29,Vijayawada,Acute Diarrhoeal Disease,19,0
+2011-02-21,Vijayawada,Acute Diarrhoeal Disease,132,0
+2011-04-25,Vijayawada,Acute Diarrhoeal Disease,106,3
+2011-12-12,Vijayawada,Acute Diarrhoeal Disease,48,0
+2013-04-15,Vijayawada,Acute Diarrhoeal Disease,102,0
+2014-03-24,Vijayawada,Acute Diarrhoeal Disease,31,0
+2014-12-08,Vijayawada,Acute Diarrhoeal Disease,25,0
+2015-11-09,Vijayawada,Acute Diarrhoeal Disease,25,0
+2018-04-02,Vijayawada,Acute Diarrhoeal Disease,28,0
+2022-04-25,Vijayawada,Acute Diarrhoeal Disease,30,0
+2011-08-29,Vijayawada,Dengue,45,0
+2011-09-05,Vijayawada,Dengue,30,0
+2015-07-13,Vijayawada,Dengue,140,0
+2018-05-21,Vijayawada,Dengue,35,0
+2009-08-17,Visakhapatnam,Acute Diarrhoeal Disease,26,0
+2010-03-15,Visakhapatnam,Acute Diarrhoeal Disease,36,0
+2010-10-04,Visakhapatnam,Acute Diarrhoeal Disease,27,0
+2010-10-18,Visakhapatnam,Acute Diarrhoeal Disease,56,0
+2010-11-01,Visakhapatnam,Acute Diarrhoeal Disease,20,0
+2011-09-05,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2012-06-04,Visakhapatnam,Acute Diarrhoeal Disease,55,1
+2012-09-10,Visakhapatnam,Acute Diarrhoeal Disease,11,0
+2012-11-05,Visakhapatnam,Acute Diarrhoeal Disease,55,0
+2012-11-12,Visakhapatnam,Acute Diarrhoeal Disease,54,0
+2012-11-26,Visakhapatnam,Acute Diarrhoeal Disease,24,0
+2012-12-03,Visakhapatnam,Acute Diarrhoeal Disease,36,0
+2013-06-03,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2013-10-21,Visakhapatnam,Acute Diarrhoeal Disease,11,0
+2013-11-11,Visakhapatnam,Acute Diarrhoeal Disease,30,0
+2014-04-07,Visakhapatnam,Acute Diarrhoeal Disease,14,2
+2015-06-08,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2015-09-14,Visakhapatnam,Acute Diarrhoeal Disease,52,0
+2015-10-19,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2016-01-04,Visakhapatnam,Acute Diarrhoeal Disease,20,0
+2016-05-23,Visakhapatnam,Acute Diarrhoeal Disease,15,0
+2016-06-20,Visakhapatnam,Acute Diarrhoeal Disease,41,0
+2019-01-28,Visakhapatnam,Acute Diarrhoeal Disease,23,0
+2019-02-25,Visakhapatnam,Acute Diarrhoeal Disease,133,0
+2019-05-13,Visakhapatnam,Acute Diarrhoeal Disease,16,0
+2020-01-27,Visakhapatnam,Acute Diarrhoeal Disease,13,0
+2011-12-12,Visakhapatnam,Chikungunya,12,0
+2013-10-28,Visakhapatnam,Chikungunya,10,0
+2014-08-18,Visakhapatnam,Chikungunya,23,0
+2019-06-03,Visakhapatnam,Dengue,14,0
+2010-04-19,Warangal,Acute Diarrhoeal Disease,30,0
+2010-05-31,Warangal,Acute Diarrhoeal Disease,50,0
+2010-06-28,Warangal,Acute Diarrhoeal Disease,20,0
+2010-07-26,Warangal,Acute Diarrhoeal Disease,30,2
+2010-08-09,Warangal,Acute Diarrhoeal Disease,50,0
+2010-08-16,Warangal,Acute Diarrhoeal Disease,25,0
+2010-09-06,Warangal,Acute Diarrhoeal Disease,51,0
+2010-10-25,Warangal,Acute Diarrhoeal Disease,13,0
+2011-08-01,Warangal,Acute Diarrhoeal Disease,20,0
+2011-08-08,Warangal,Acute Diarrhoeal Disease,54,0
+2011-09-05,Warangal,Acute Diarrhoeal Disease,17,0
+2012-07-16,Warangal,Acute Diarrhoeal Disease,92,0
+2017-12-11,Warangal,Acute Diarrhoeal Disease,44,0
+2020-02-17,Warangal,Acute Diarrhoeal Disease,55,0
+2011-04-25,Warangal,Dengue,8,0
+2013-04-29,Warangal,Dengue,43,0
+2015-05-25,Warangal,Malaria,24,1
