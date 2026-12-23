@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.EPIDASH" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="Theme.EPIDASH" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:statusBarColor">#0B1F33</item>
         <item name="android:navigationBarColor">#0B1F33</item>
         <item name="android:windowLightStatusBar">false</item>
